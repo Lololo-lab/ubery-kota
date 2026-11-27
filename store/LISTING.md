@@ -3,13 +3,13 @@
 ## Русский (ru-RU) — основной язык
 
 **Название (до 30 символов):**
-Убери кота: уютная головоломка
+Тсс! Коты спят: головоломка
 
 **Краткое описание (до 80 символов):**
 Укладывай пледы, собирай ряды и отправляй котиков спать. Только не разбуди!
 
 **Полное описание:**
-🐱 Убери кота — уютная головоломка, в которой нужно уложить спать всех котиков!
+🐱 Тсс! Коты спят — уютная головоломка, в которой нужно уложить спать всех котиков!
 
 Перетаскивай мягкие пледы на поле и собирай целые ряды и столбцы. Когда ряд заполнен, он исчезает, а спящий в нём котик уезжает в тёплую кроватку. Но будь осторожен: если положить плед вплотную к коту, он начнёт просыпаться. Закончатся сны, и котик проснётся!
 
@@ -33,13 +33,13 @@
 
 ## English (en-US) — перевод
 
-**Title:** Tuck the Cats: Cozy Puzzle
+**Title:** Shh! Cats Asleep: Cozy Puzzle
 
 **Short description:**
 Place blankets, clear lines and tuck sleepy cats into bed. Don't wake them!
 
 **Full description:**
-🐱 Tuck the Cats is a cozy block puzzle where every cat needs a good night's sleep!
+🐱 Shh! Cats Asleep is a cozy block puzzle where every cat needs a good night's sleep!
 
 Drag soft blankets onto the board to fill whole rows and columns. A full line disappears and the sleeping cat inside it is carried off to a warm bed. But be careful: put a blanket right next to a cat and it starts to wake up. Run out of dreams and the cat wakes up!
 
@@ -74,4 +74,4 @@ Drag soft blankets onto the board to fill whole rows and columns. A full line di
 ## Файлы графики (папка `store/`)
 - `icon-512.png`: значок приложения 512×512
 - `feature-graphic-1024x500.png`: баннер 1024×500
-- `screenshot-1.png` … `screenshot-6.png`: скриншоты телефона 1080×1920
+- `screenshot-1.png` … `screenshot-7.png`: скриншоты телефона 1080×1920
