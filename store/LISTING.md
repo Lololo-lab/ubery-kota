@@ -15,9 +15,12 @@
 
 ✨ ОСОБЕННОСТИ
 • Простые правила: понятно с первой минуты
-• Сотни уровней с растущей сложностью
+• Карта миров: Спальня, Сад, Зима, Чердак, Пляж, Космос и дальше, сотни уровней
+• Особые уровни: золотые коты, склад коробок и гонка на время, награда ×2
+• Задания дня и сундук с подсказками
 • Бесконечный режим: побей свой рекорд
-• Разные котики: рыжие, серые, чёрные, белые, Соня в колпаке и чуткий Котёнок
+• Разные котики: Соня в колпаке, чуткий Котёнок, Ворчун, Лунатик, Толстячок и золотой кот
+• Помехи: коробки и будильники, которые будят всех котов
 • Комбо, сочные эффекты, мурчание и колыбельная музыка
 • Подсказки: молоток, колыбельная и новые пледы
 • Магазин: пледы, фоны и наряды для котиков (бантик, шарфик, маска для сна, корона)
@@ -45,9 +48,12 @@ Drag soft blankets onto the board to fill whole rows and columns. A full line di
 
 ✨ FEATURES
 • Easy to learn, relaxing to play
-• Hundreds of levels with growing challenge
+• A map of worlds: Bedroom, Garden, Winter, Attic, Beach, Space and beyond, hundreds of levels
+• Special levels: golden cats, a box warehouse and a race against the clock, reward ×2
+• Daily quests and a chest full of boosters
 • Endless mode: beat your best score
-• Lots of cats: ginger, gray, black, white, Sleepyhead in a nightcap and a light-sleeping Kitten
+• Lots of cats: Sleepyhead in a nightcap, a light-sleeping Kitten, Grumpy, Sleepwalker, Chonky and a golden cat
+• Obstacles: boxes and alarm clocks that wake every cat
 • Combos, juicy effects, purring and lullaby music
 • Boosters: hammer, lullaby and new blankets
 • Shop: blankets, backgrounds and outfits for cats (bow, scarf, sleep mask, crown)
@@ -74,4 +80,4 @@ Drag soft blankets onto the board to fill whole rows and columns. A full line di
 ## Файлы графики (папка `store/`)
 - `icon-512.png`: значок приложения 512×512
 - `feature-graphic-1024x500.png`: баннер 1024×500
-- `screenshot-1.png` … `screenshot-7.png`: скриншоты телефона 1080×1920
+- `screenshot-1.png` … `screenshot-8.png`: скриншоты телефона 1080×1920

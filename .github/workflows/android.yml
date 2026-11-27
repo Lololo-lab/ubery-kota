@@ -122,6 +122,16 @@ jobs:
             python3 tools/tap_text.py "Ranking" >> taps.txt
             sleep 3
             adb exec-out screencap -p > s4-nick.png
+            adb shell input keyevent 4
+            sleep 2
+            python3 tools/tap_text.py "Map" >> taps.txt
+            sleep 3
+            adb exec-out screencap -p > s5-map.png
+            adb shell input keyevent 4
+            sleep 2
+            python3 tools/tap_text.py "Quests" >> taps.txt
+            sleep 3
+            adb exec-out screencap -p > s6-quests.png
             adb shell pidof kg.lololo.uberikota > alive.txt || echo "APP NOT RUNNING" > alive.txt
             adb logcat -d > logcat.txt
 
