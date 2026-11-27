@@ -537,6 +537,15 @@ en:{rating:'Ranking',lb_title:'Leaderboard',lb_best:'High scores',lb_level:'Leve
  q_cats:'Tuck in cats: {0}',q_lines:'Clear lines: {0}',q_levels:'Complete levels: {0}',q_stars3:'Three-star levels: {0}',q_endless:'Score {0} in one endless game',q_combo:'Make a ×{0} combo',q_boost:'Use boosters: {0}',q_special:'Complete a special level',
  daily_done:'Gift already claimed. Come back tomorrow! 🎁',day_n:'Day {0}',version:'Version {0}',demo:' · demo',testads:' · test ads'}
 };
+// старые Android (9–10) не знают эмодзи монеты 🪙 — там показываем 💰
+const COIN_OK=(()=>{try{const c=document.createElement('canvas');c.width=c.height=24;const x=c.getContext('2d');x.fillStyle='#000';x.textBaseline='top';x.font='20px sans-serif';x.fillText('🪙',0,0);const d=x.getImageData(0,0,24,24).data;for(let i=0;i<d.length;i+=4){if(d[i+3]>50&&Math.max(d[i],d[i+1],d[i+2])-Math.min(d[i],d[i+1],d[i+2])>40)return true}return false}catch(e){return true}})();
+const fixCoin=x=>COIN_OK||typeof x!=='string'?x:x.split('🪙').join('💰');
+if(!COIN_OK){
+  for(const l in TX)for(const k in TX[l])TX[l][k]=fixCoin(TX[l][k]);
+  const fixNode=n=>{try{if(n.nodeType===3){if(n.nodeValue.indexOf('🪙')>=0)n.nodeValue=fixCoin(n.nodeValue)}else if(n.nodeType===1){const w=document.createTreeWalker(n,NodeFilter.SHOW_TEXT,null,false);let x;while((x=w.nextNode()))if(x.nodeValue.indexOf('🪙')>=0)x.nodeValue=fixCoin(x.nodeValue)}}catch(e){}};
+  fixNode(document.body);
+  try{new MutationObserver(ms=>ms.forEach(m=>{if(m.type==='characterData')fixNode(m.target);else for(let i=0;i<m.addedNodes.length;i++)fixNode(m.addedNodes[i])})).observe(document.body,{childList:true,subtree:true,characterData:true})}catch(e){}
+}
 function t(k){let s=(TX[LANG]&&TX[LANG][k])||TX.ru[k]||k;for(let i=1;i<arguments.length;i++)s=s.split('{'+(i-1)+'}').join(arguments[i]);return s}
 function applyLang(){
   try{document.documentElement.lang=LANG;document.title=t('title');
@@ -910,7 +919,7 @@ function newTray(){let t,bt=null;for(let k=0;k<50;k++){t=[makePiece(),makePiece(
 
 // ---------- частицы ----------
 function burst(x,y,cols,n,type='sq',power=1){n=Math.max(1,Math.round(n*Q.pm));for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,sp=rr(60,260)*power;parts.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-rr(40,140)*power,life:0,max:rr(.5,1),s:rr(3,7)*(type==='star'?1.3:1),col:cols[rnd(cols.length)],type,rot:Math.random()*6,vr:rr(-8,8),grav:type==='heart'?-60:520})}}
-function addText(txt,x,y,o={}){texts.push(Object.assign({txt,x,y,t0:time,dur:1.1,size:24,col:'#fff',rise:46},o))}
+function addText(txt,x,y,o={}){texts.push(Object.assign({txt:fixCoin(txt),x,y,t0:time,dur:1.1,size:24,col:'#fff',rise:46},o))}
 
 // ---------- старт партий ----------
 function resetBoard(){
