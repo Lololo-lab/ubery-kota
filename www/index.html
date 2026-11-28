@@ -1546,7 +1546,7 @@ function showIntro(n,fromMap){
   $('iWorld').textContent=wi.ic+' '+t('world_n',wi.w+1)+' · '+wi.name;
   $('iMoves').textContent=c.timer?fmtT(c.timer):c.moves;$('iMovesL').textContent=c.timer?t('time_lbl'):t('moves');
   {const gl=document.querySelector('#introS .goal');let fd=document.getElementById('iFishD');if(c.fish){if(!fd){fd=document.createElement('div');fd.id='iFishD';gl.appendChild(fd)}fd.innerHTML='<b>'+c.fish+'</b><span>'+t('goal_fish')+'</span>';fd.style.display=''}else if(fd)fd.style.display='none';
-   let st=document.getElementById('iStory');if(!st){st=document.createElement('div');st.id='iStory';st.className='istory';$('iWorld').after(st)}const W0=WORLDS[Math.min(worldOf(c.n),WORLDS.length-1)];st.textContent=(c.n%WSIZE===1)?t('ws_'+W0.id):'';st.style.display=st.textContent?'':'none'}
+   let st=document.getElementById('iStory');if(!st){st=document.createElement('div');st.id='iStory';st.className='istory';const iw=$('iWorld');iw.parentNode.insertBefore(st,iw.nextSibling)}const W0=WORLDS[Math.min(worldOf(c.n),WORLDS.length-1)];st.textContent=(c.n%WSIZE===1)?t('ws_'+W0.id):'';st.style.display=st.textContent?'':'none'}
   $('iSp').innerHTML=c.sp?'<div class="spbox"><b>'+SPIC[c.sp]+' '+t('sp_'+c.sp)+'</b><br>'+t('sp_'+c.sp+'_d')+'</div>':'';
   const box=$('iNew');box.innerHTML='';
   const nt=NEWS[c.n];

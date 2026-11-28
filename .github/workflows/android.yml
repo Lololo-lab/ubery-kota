@@ -105,7 +105,7 @@ jobs:
           disable-animations: true
           script: |
             adb install -r b/ubery-kota-test.apk
-            adb logcat -c
+            adb logcat -c || true
             adb shell monkey -p kg.lololo.uberikota -c android.intent.category.LAUNCHER 1
             sleep 18
             adb exec-out screencap -p > s1-menu.png
