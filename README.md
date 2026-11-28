@@ -10,9 +10,8 @@
 - Политика конфиденциальности: [PRIVACY.md](PRIVACY.md)
 
 ## Реклама AdMob
-Сейчас стоят **тестовые** ID Google. Перед выпуском замените:
-1. `android/app/src/main/res/values/strings.xml` → `admob_app_id` (ID приложения `ca-app-pub-…~…`)
-2. `src/game.html` → объект `ADCFG`: `banner`, `interstitial`, `rewarded` (ID рекламных блоков `ca-app-pub-…/…`) и `test:false`
-3. Увеличьте `versionCode` в `android/app/build.gradle`, запустите `tools/build.py`, закоммитьте.
+Стоят **боевые** ID (с версии 1.1.1): приложение `ca-app-pub-2661743786807698~6339491603`, блоки — в объекте `ADCFG` в `src/game.html`.
+Эмуляторы Android автоматически получают тестовую рекламу. На своём телефоне по рекламе не нажимать — добавьте его как тестовое устройство в AdMob.
+После публикации в Google Play свяжите приложение в AdMob с его страницей в магазине.
 
 Ключ подписи (`upload keystore`) в репозитории **не хранится**.
