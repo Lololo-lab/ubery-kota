@@ -469,7 +469,7 @@ const ADCFG={
   interEvery:2,      // межстраничная реклама не чаще чем каждая 2-я партия/уровень
   interGap:75        // и не чаще чем раз в 75 секунд
 };
-const VERSION='1.1.1';
+const VERSION='1.1.2';
 const PRIVACY_URL='https://github.com/Lololo-lab/ubery-kota/blob/main/PRIVACY.md';
 
 const CAP=window.Capacitor,CX=window.capacitorExports;
@@ -1431,13 +1431,11 @@ function buildBoardLayer(){
     const mg=g.createLinearGradient(0,by,0,by+B);mg.addColorStop(0,shade(bc.cloth,.1));mg.addColorStop(1,shade(bc.cloth,-.15));g.fillStyle=mg;path(bx,by,B,B,B*.045);g.fill();
     g.save();path(bx,by,B,B,B*.045);g.clip();
     g.fillStyle='rgba(255,255,255,.025)';for(let yy=by;yy<by+B;yy+=3)g.fillRect(bx,yy,B,1);
-    g.strokeStyle=bc.stitch;g.globalAlpha=.22;g.lineWidth=1.2;g.setLineDash([4,4]);const st=L.step;for(let k=-N;k<N*2;k++){g.beginPath();g.moveTo(bx+L.pad+k*st,by);g.lineTo(bx+L.pad+k*st+B,by+B);g.stroke();g.beginPath();g.moveTo(bx+L.pad+k*st+B,by);g.lineTo(bx+L.pad+k*st,by+B);g.stroke()}g.setLineDash([]);g.globalAlpha=1;
-    const ig=g.createLinearGradient(0,by,0,by+B*.12);ig.addColorStop(0,'rgba(0,0,0,.35)');ig.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=ig;g.fillRect(bx,by,B,B*.12);
+        const ig=g.createLinearGradient(0,by,0,by+B*.12);ig.addColorStop(0,'rgba(0,0,0,.35)');ig.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=ig;g.fillRect(bx,by,B,B*.12);
     g.restore();
     // ячейки — мягкие стёганые квадраты
-    for(let i=0;i<N*N;i++){const x2=cellX(i),y2=cellY(i);g.fillStyle='rgba(0,0,0,.22)';path(x2,y2,cell,cell,cell*.22);g.fill();
-      const cg=g.createLinearGradient(0,y2,0,y2+cell);cg.addColorStop(0,'rgba(0,0,0,.18)');cg.addColorStop(1,'rgba(255,255,255,.07)');g.fillStyle=cg;path(x2+1,y2+1.5,cell-2,cell-2.5,cell*.2);g.fill();
-      g.strokeStyle=bc.stitch;g.globalAlpha=.28;g.lineWidth=1;g.setLineDash([2.5,2.5]);path(x2+cell*.12,y2+cell*.12,cell*.76,cell*.76,cell*.16);g.stroke();g.setLineDash([]);g.globalAlpha=1}
+    for(let i=0;i<N*N;i++){const x2=cellX(i),y2=cellY(i);g.fillStyle='rgba(0,0,0,.16)';path(x2,y2,cell,cell,cell*.22);g.fill();
+      const cg=g.createLinearGradient(0,y2,0,y2+cell);cg.addColorStop(0,'rgba(0,0,0,.18)');cg.addColorStop(1,'rgba(255,255,255,.07)');g.fillStyle=cg;path(x2+1,y2+1.5,cell-2,cell-2.5,cell*.2);g.fill();}
   });
   boardLayer={c,pad,size,key:bc};
 }
