@@ -64,6 +64,9 @@ body.hasScene #bg{opacity:0}
 .bst i.plus{background:#3fdcab;color:#073b2c}
 #hint{position:fixed;left:50%;transform:translateX(-50%);z-index:6;background:rgba(20,10,50,.85);border:1px solid var(--stroke);padding:9px 14px;border-radius:14px;font-weight:800;font-size:14px;display:none;align-items:center;gap:10px;white-space:nowrap}
 #hint.show{display:flex}
+#tgTip{position:fixed;left:50%;transform:translateX(-50%);z-index:6;background:linear-gradient(180deg,rgba(52,32,118,.96),rgba(30,18,78,.96));border:2px solid rgba(205,188,255,.7);padding:12px 16px;border-radius:18px;font-weight:800;font-size:15px;line-height:1.3;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.45);display:none;pointer-events:none}
+#tgTip.show{display:block;animation:tgIn .35s ease-out}
+@keyframes tgIn{from{opacity:0;transform:translate(-50%,-8px)}to{opacity:1;transform:translate(-50%,0)}}
 #hint button{border:0;background:rgba(255,255,255,.15);color:#fff;border-radius:10px;padding:5px 10px;font-weight:900}
 #toast{position:fixed;left:50%;top:calc(70px + var(--sat));transform:translateX(-50%) translateY(-20px);opacity:0;z-index:60;background:rgba(20,10,50,.92);border:1px solid var(--stroke);padding:10px 16px;border-radius:14px;font-weight:800;font-size:14px;transition:.25s;pointer-events:none;max-width:90vw;text-align:center}
 #toast.show{opacity:1;transform:translateX(-50%)}
@@ -285,6 +288,7 @@ i.cn{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.22em;backg
   <button class="bst" id="bLull" aria-label="Колыбельная" data-ta="a_lull"><svg viewBox="0 0 24 24"><path d="M9 17.5V5l10-2v12.5" stroke="#cdb4ff" stroke-width="2" fill="none" stroke-linejoin="round"/><ellipse cx="6.8" cy="17.8" rx="3" ry="2.4" fill="#cdb4ff"/><ellipse cx="16.8" cy="15.8" rx="3" ry="2.4" fill="#cdb4ff"/><path d="M19.5 4.5a2.6 2.6 0 101.8 4.4 3.3 3.3 0 01-1.8-4.4z" fill="#ffe08a"/></svg><i></i></button>
   <button class="bst" id="bReroll" aria-label="Новые пледы" data-ta="a_reroll"><svg viewBox="0 0 24 24"><path d="M19 12a7 7 0 01-12.2 4.7M5 12a7 7 0 0112.2-4.7" stroke="#7ef0c8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M17.8 3.6v4.2h-4.2M6.2 20.4v-4.2h4.2" stroke="#7ef0c8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><i></i></button>
 </div>
+<div id="tgTip"></div>
 <div id="hint"><span data-t="hint_hammer">🔨 Нажми на плед, чтобы убрать</span><button id="hintX" data-t="cancel">Отмена</button></div>
 <div id="banner" data-t="banner">Место для рекламного баннера</div>
 <div id="toast"></div>
@@ -463,7 +467,7 @@ const ADCFG={
   interEvery:2,      // межстраничная реклама не чаще чем каждая 2-я партия/уровень
   interGap:75        // и не чаще чем раз в 75 секунд
 };
-const VERSION='1.1.3';
+const VERSION='1.1.4';
 const PRIVACY_URL='https://github.com/Lololo-lab/ubery-kota/blob/main/PRIVACY.md';
 
 const CAP=window.Capacitor,CX=window.capacitorExports;
@@ -495,7 +499,7 @@ function autoLang(){try{const l=String((navigator.languages&&navigator.languages
 let LANG=SV.lang||autoLang();
 const TX={
 ru:{rating:'Рейтинг',lb_title:'Рейтинг игроков',lb_best:'Рекорды',lb_level:'Уровни',lb_you:'ты',lb_loading:'Загрузка…',lb_offline:'Нет связи с сервером. Проверь интернет.',lb_retry:'Повторить',lb_empty:'Пока никого нет. Стань первым!',lb_myplace:'Твоё место: {0} из {1}',lb_noscore:'Сыграй в бесконечный режим, чтобы попасть в рекорды',lb_nolevel:'Пройди уровень, чтобы попасть в рейтинг уровней',player_n:'Игрок {0}',nick_title:'Придумай ник',nick_hint:'3–16 символов: буквы, цифры, пробел, _ - .',nick_rules:'Ник увидят другие игроки. Оскорбления и мат запрещены: такие ники скрываются.',nick_save:'Сохранить',nick_taken:'Этот ник уже занят',nick_bad:'Такой ник нельзя, придумай другой',nick_short:'Нужно от 3 до 16 символов',nick_chars:'Можно только буквы, цифры, пробел и _ - .',nick_saved:'Ник сохранён!',nick_later:'Ник сохранён. Отправим, когда появится интернет',nick_lbl:'👤 Ник',nick_none:'не задан',change:'Изменить',report_confirm:'Нажми ещё раз, чтобы пожаловаться на ник',report_done:'Жалоба отправлена. Спасибо!',lb_delete:'Удалить меня из рейтинга',lb_delete_confirm:'Нажми ещё раз: ник и рекорды удалятся с сервера',lb_deleted:'Ты удалён из рейтинга',to_rating:'🏆 Рейтинг',title:'Тсс! Коты спят',hint_hammer:'🔨 Нажми на плед, чтобы убрать',cancel:'Отмена',banner:'Место для рекламного баннера',logo:'Тсс!<br>Коты спят',sub:'Уютная головоломка: не разбуди котиков',play:'▶ Играть',level_n:'Уровень {0}',endless_btn:'∞ Бесконечный режим',shop:'Магазин',settings:'Настройки',rules:'Правила',howto:'Как играть',
- tut1:'Перетаскивай <b>пледы</b> на поле',tut2:'Заполни ряд или столбец, и он исчезнет, а спящий в нём кот уедет в кроватку',tut3:'Не клади плед <b>вплотную</b> к коту: каждый раз он теряет один сон. Кончатся сны, и кот проснётся!',tut4:'Застрял? Используй <b>подсказки</b> под полем',
+ tut1:'Перетаскивай <b>пледы</b> на поле',tut2:'Заполни ряд или столбец, и он исчезнет, а спящий в нём кот уедет в кроватку',tut3:'Не клади плед <b>вплотную</b> к коту: каждый раз он теряет один сон (кружочки под котом). Кончатся сны, и кот проснётся!',tut4:'Застрял? Используй <b>подсказки</b> под полем',tg1:'Перетащи плед на светящиеся клетки. Ряд заполнится, и кот уедет спать',tg2:'Кружочки под котом — это его сны. Плед вплотную к коту отнимает один сон. Попробуй!',tg3:'Минус один сон! Если сны кончатся, кот проснётся. Теперь закрой ряд',tg4:'Отлично! Теперь уложи ещё одного кота сам. Сладких снов!',
  gotit:'Понятно!',level_cap:'УРОВЕНЬ',goal_cats:'уложить котов',goal_fish:'собрать рыбок',fish_got:'Рыбка!',sleeps:'{0} спит',new_fish:'<b>Новое: рыбки!</b><br>Голодные котики спят плохо. Собери рыбок — убери ряд, где лежит рыбка',ws_bedroom:'Ночь опустилась на дом. Котики зевают — уложи их по кроваткам.',ws_garden:'В саду светлячки, а котики набегались за день. Пора отдыхать!',ws_winter:'За окном метель. Укрой котиков тёплыми пледами!',ws_attic:'На чердаке пахнет старыми книгами. Котики нашли уютные коробки.',ws_beach:'Солнце садится в море. Котики устали от песка и волн.',ws_space:'Котики-космонавты летят к звёздам. В невесомости спится особенно сладко.',ws_dream:'Добро пожаловать в страну снов, где облака мягче подушек.',ws_kitchen:'На кухне пахнет рыбкой… Котики не уснут, пока не поедят!',ws_library:'Тише, это библиотека! Котики дремлют среди книг.',ws_roofs:'Город засыпает. Последние котики гуляют по крышам.',moves:'ходов',go:'Поехали!',to_menu:'В меню',pause:'Пауза',pause_sub:'Котики сладко спят…',resume:'Продолжить',restart:'Начать заново',again:'Ещё раз',retry:'Заново',win_title:'Уровень пройден!',claim2:'Забрать ×2',ad:'РЕКЛАМА',next:'Дальше',
  free50:'+50 🪙 бесплатно',free_tomorrow:'Бесплатные монеты: завтра',tab_tiles:'Пледы',tab_bg:'Фоны',tab_acc:'Наряды',you_have:'У тебя:',coins_lbl:'Монет:',plus1:'+1 бесплатно',snd:'🔊 Звуки',mus:'🎵 Музыка',vib:'📳 Вибрация',lang:'🌐 Язык',lang_name:'Русский',privads:'Настройки рекламы (конфиденциальность)',privacy:'Политика конфиденциальности',
  daily_title:'Ежедневный подарок',daily_sub:'Заходи каждый день, и подарок станет больше!',claim:'Забрать',ad_here:'Здесь будет видео-реклама AdMob',ad_demo:'демо-версия: в приложении здесь настоящая реклама',
@@ -518,7 +522,7 @@ ru:{rating:'Рейтинг',lb_title:'Рейтинг игроков',lb_best:'Р
  q_cats:'Уложи котов: {0}',q_lines:'Собери ряды: {0}',q_levels:'Пройди уровни: {0}',q_stars3:'Пройди уровни на 3 звезды: {0}',q_endless:'Набери {0} очков в бесконечном режиме',q_combo:'Сделай комбо ×{0}',q_boost:'Используй подсказки: {0}',q_special:'Пройди особый уровень',
  daily_done:'Подарок уже получен. Приходи завтра! 🎁',day_n:'День {0}',version:'Версия {0}',demo:' · демо',testads:' · тестовая реклама'},
 en:{rating:'Ranking',lb_title:'Leaderboard',lb_best:'High scores',lb_level:'Levels',lb_you:'you',lb_loading:'Loading…',lb_offline:'No connection. Check your internet.',lb_retry:'Retry',lb_empty:'Nobody here yet. Be the first!',lb_myplace:'Your place: {0} of {1}',lb_noscore:'Play endless mode to get on the board',lb_nolevel:'Complete a level to get on the levels board',player_n:'Player {0}',nick_title:'Choose a nickname',nick_hint:'3–16 characters: letters, digits, space, _ - .',nick_rules:'Other players will see your nickname. No insults or swearing: such nicknames get hidden.',nick_save:'Save',nick_taken:'This nickname is taken',nick_bad:'This nickname is not allowed',nick_short:'Use 3 to 16 characters',nick_chars:'Only letters, digits, space and _ - .',nick_saved:'Nickname saved!',nick_later:'Saved. We will sync it when you are online',nick_lbl:'👤 Nickname',nick_none:'not set',change:'Change',report_confirm:'Tap again to report this nickname',report_done:'Report sent. Thank you!',lb_delete:'Remove me from the leaderboard',lb_delete_confirm:'Tap again: your nickname and scores will be deleted from the server',lb_deleted:'You were removed from the leaderboard',to_rating:'🏆 Leaderboard',title:'Shh! Cats Asleep',hint_hammer:'🔨 Tap a blanket to remove it',cancel:'Cancel',banner:'Ad banner space',logo:'Shh!<br>Cats Asleep',sub:'A cozy puzzle: don\'t wake the cats',play:'▶ Play',level_n:'Level {0}',endless_btn:'∞ Endless mode',shop:'Shop',settings:'Settings',rules:'Rules',howto:'How to play',
- tut1:'Drag <b>blankets</b> onto the board',tut2:'Fill a row or a column: it disappears and the sleeping cat in it goes to bed',tut3:'Don\'t put a blanket <b>right next</b> to a cat: each time it loses one dream. Out of dreams, and the cat wakes up!',tut4:'Stuck? Use the <b>boosters</b> under the board',
+ tut1:'Drag <b>blankets</b> onto the board',tut2:'Fill a row or a column: it disappears and the sleeping cat in it goes to bed',tut3:'Don\'t put a blanket <b>right next</b> to a cat: each time it loses one dream (the dots under the cat). Out of dreams, and the cat wakes up!',tut4:'Stuck? Use the <b>boosters</b> under the board',tg1:'Drag the blanket onto the glowing cells. The row fills up and the cat goes to bed',tg2:'The dots under a cat are its dreams. A blanket right next to it takes one away. Try it!',tg3:'One dream gone! If they run out, the cat wakes up. Now finish the row',tg4:'Great! Now put one more cat to bed yourself. Sweet dreams!',
  gotit:'Got it!',level_cap:'LEVEL',goal_cats:'cats to tuck in',goal_fish:'fish to collect',fish_got:'Fish!',sleeps:'{0} is asleep',new_fish:'<b>New: fish!</b><br>Hungry cats sleep badly. Collect the fish — clear a line that has a fish in it',ws_bedroom:'Night falls over the house. The cats are yawning — tuck them into bed.',ws_garden:'Fireflies glow in the garden and the cats are tired from playing. Time to rest!',ws_winter:'A snowstorm outside. Wrap the cats in warm blankets!',ws_attic:'The attic smells of old books. The cats found some cozy boxes.',ws_beach:'The sun sets into the sea. The cats are tired of sand and waves.',ws_space:'Astro-cats fly to the stars. Sleeping in zero gravity is extra sweet.',ws_dream:'Welcome to the land of dreams, where clouds are softer than pillows.',ws_kitchen:'The kitchen smells of fish… The cats won\'t sleep until they eat!',ws_library:'Shh, this is a library! The cats doze among the books.',ws_roofs:'The city falls asleep. The last cats wander the rooftops.',moves:'moves',go:'Let\'s go!',to_menu:'Menu',pause:'Paused',pause_sub:'The cats are sleeping sweetly…',resume:'Resume',restart:'Restart',again:'Play again',retry:'Retry',win_title:'Level complete!',claim2:'Claim ×2',ad:'AD',next:'Next',
  free50:'+50 🪙 free',free_tomorrow:'Free coins: tomorrow',tab_tiles:'Blankets',tab_bg:'Backgrounds',tab_acc:'Outfits',you_have:'You have:',coins_lbl:'Coins:',plus1:'+1 free',snd:'🔊 Sounds',mus:'🎵 Music',vib:'📳 Vibration',lang:'🌐 Language',lang_name:'English',privads:'Ad privacy settings',privacy:'Privacy policy',
  daily_title:'Daily gift',daily_sub:'Come back every day and the gift gets bigger!',claim:'Claim',ad_here:'An AdMob video ad will play here',ad_demo:'demo: the app shows a real ad here',
@@ -622,7 +626,6 @@ const SCN={
 const SCENES=[
  {bed:{wood:'#a8693e',cloth:'#2d2463',stitch:'#8e7bff'},build(c,W,H,R){ // спальня
    c.fillStyle=SCN.lin(c,0,0,0,H,[[0,'#24194f'],[1,'#3b2670']]);c.fillRect(0,0,W,H);
-   c.fillStyle='rgba(255,255,255,.045)';for(let y=10;y<H*.82;y+=34)for(let x=(y/34%2)*22;x<W;x+=44){c.save();c.translate(x,y);c.rotate(.785);c.fillRect(-4,-4,8,8);c.restore()}
    const ww=Math.min(W*.42,190),wh=ww*1.15,wx=W-ww-W*.07,wy=H*.06;SCN.win(c,wx,wy,ww,wh,'#6b4a8a',[[0,'#0e1238'],[1,'#2b3a7a']],R,true);
    SCN.curtain(c,wx-ww*.32,wy-14,ww*.42,wh*1.2,'#c0508a',1);SCN.curtain(c,wx+ww*.9,wy-14,ww*.42,wh*1.2,'#c0508a',-1);c.fillStyle='#d9a441';c.fillRect(wx-ww*.38,wy-20,ww*1.76,7);
    const sy=H*.2;c.fillStyle='#7a5032';c.fillRect(W*.04,sy,W*.36,8);SCN.books(c,W*.05,sy,W*.26,R,['#e76f51','#2a9d8f','#e9c46a','#8ab4ff','#f4a261','#b56576'],34);
@@ -686,7 +689,6 @@ const SCENES=[
   dyn(W,H,R){const o=[];for(let i=0;i<5;i++)o.push({k:'cloud',x:R()*W,y:H*(.25+R()*.45),s:W*(.12+R()*.12),v:4+R()*8});for(let i=0;i<14;i++)o.push({k:'tw',x:R()*W,y:R()*H*.6,s:1+R(),p:R()*6});return o}},
  {bed:{wood:'#a0522d',cloth:'#2a4a5a',stitch:'#ffd6a5'},build(c,W,H,R){ // кухня
    c.fillStyle=SCN.lin(c,0,0,0,H,[[0,'#1d2b3a'],[1,'#2a3d4f']]);c.fillRect(0,0,W,H);
-   const ts=Math.max(26,W/14);for(let y=H*.42;y<H*.78;y+=ts)for(let x=0;x<W;x+=ts){c.fillStyle=((x/ts+y/ts)|0)%2?'#e8dfc9':'#cfe3e8';c.globalAlpha=.22;c.fillRect(x+1,y+1,ts-2,ts-2)}c.globalAlpha=1;
    const ww=Math.min(W*.34,150),wx=W*.08,wy=H*.07;SCN.win(c,wx,wy,ww,ww,'#e8dfc9',[[0,'#0e1238'],[1,'#2b3a7a']],R,true);
    c.fillStyle='#8b5a3c';c.fillRect(W*.55,H*.18,W*.4,7);c.fillRect(W*.55,H*.3,W*.4,7);
    const jars=(y)=>{let x=W*.57;while(x<W*.92){const h=18+R()*16,w=12+R()*8;c.fillStyle='rgba(200,230,255,.35)';SCN.rect(c,x,y-h,w,h,3);c.fill();c.fillStyle=['#ffb703','#fb8500','#8ecae6','#e76f51','#90be6d'][Math.floor(R()*5)];c.fillRect(x+2,y-h*.6,w-4,h*.6-2);c.fillStyle='#6d4c41';c.fillRect(x+1,y-h-4,w-2,5);x+=w+6}};jars(H*.18);jars(H*.3);
@@ -1120,13 +1122,13 @@ function resetBoard(){
   parts.length=texts.length=dying.length=flyCats.length=0;drag=null;
 }
 function startLevel(n){
-  mode='level';cfg=levelCfg(n||SV.level);resetBoard();movesLeft=cfg.moves;timeLeft=cfg.timer;tmShown=-1;
+  tg=null;tgHide();mode='level';cfg=levelCfg(n||SV.level);resetBoard();movesLeft=cfg.moves;timeLeft=cfg.timer;tmShown=-1;
   placeBlocks(cfg.blocks);placeBlocks(cfg.boxes,'b');placeBlocks(cfg.alarms,'a');fishGot=0;if(cfg.fish)placeBlocks(cfg.fish,'f');
   const nw=NEWS[cfg.n],first=cfg.sp==='gold'?'gold':(nw&&CTYPE[nw]?nw:null);
   for(let i=0;i<cfg.start;i++)spawnCat(true,i===0?first:null);
   tray=newTray();enterGame();
 }
-function startEndless(){mode='endless';cfg=null;resetBoard();spawnCat(true);spawnCat(true);tray=newTray();enterGame()}
+function startEndless(){tg=null;tgHide();mode='endless';cfg=null;resetBoard();spawnCat(true);spawnCat(true);tray=newTray();enterGame()}
 function enterGame(){scene='game';setHud();showScreen(null);state='play';Ads.showBanner();layout();updBoost();updHud(true)}
 
 // ---------- ход ----------
@@ -1190,6 +1192,7 @@ function checkWake(){
   state='anim';play('hiss');buzz([90,50,140]);shake=14;setTimeout(()=>lose('wake'),1300);return true;
 }
 function continueTurn(){
+  if(tg){tgAfterMove();return}
   if(mode==='level'&&moves>0&&moves%3===0&&state==='play')walkStep();
   const cc=catCount();
   if(mode==='level'){if(cc<cfg.maxCats&&(cc<3||moves%2===0))setTimeout(()=>{if(state==='play'){spawnCat();checkStuck()}},350)}
@@ -1205,7 +1208,7 @@ function updBoost(){
   $('bHammer').classList.toggle('on',hammer);$('hint').classList.toggle('show',hammer);
 }
 function useBoost(k){
-  if(state!=='play'||drag)return;audioInit();
+  if(state!=='play'||drag||tg)return;audioInit();
   if(SV.boost[k]<=0){openBuy(k);return}
   if(k==='hammer'){hammer=!hammer;play('click');updBoost();return}
   if(k==='lullaby'){const cats=grid.map((q,i)=>q&&q.k==='c'?i:-1).filter(i=>i>=0);if(!cats.length){toast(t('no_cats'));return}
@@ -1227,6 +1230,37 @@ function openBuy(k){
   if(state==='play')state='paused';showScreen('buyS',true);
 }
 let buyKey='hammer';
+
+// ---------- обучение на первом уровне ----------
+let tg=null;
+function tgPiece(n){return{id:++pid,cells:Array.from({length:n},(_,i)=>[0,i]),h:1,w:n,ci:[2,3,4][n-1]||1,t0:time+.25}}
+function tgCat(i){grid[i]={k:'c',name:(CNAMES[LANG]||CNAMES.en)[rnd(20)],type:'norm',col:colFor('norm'),z:3,zmax:3,ph:Math.random()*6,t0:time,touchT:0,woke:false};play('mrrp')}
+function tgTiles(r,c0,c1){for(let c=c0;c<=c1;c++)grid[r*N+c]={k:'t',ci:c%6,t0:time+(c-c0)*.05}}
+function tgShow(key,low){const el=$('tgTip');el.textContent=t(key);el.style.width=Math.round(Math.min(L.B-16,420))+'px';el.style.top=Math.round(low?Math.min(L.ty+L.cell*1.5,H-150):L.by+L.pad+4)+'px';el.classList.remove('show');void el.offsetWidth;el.classList.add('show')}
+function tgHide(){const el=$('tgTip');if(el)el.classList.remove('show');['bHammer','bLull','bReroll'].forEach(id=>{const b=$(id);if(b)b.style.opacity=''})}
+function startTutorial(){
+  mode='level';cfg=levelCfg(1);resetBoard();movesLeft=cfg.moves;timeLeft=0;tmShown=-1;fishGot=0;
+  tgCat(5*N);tgTiles(5,1,4);tray=[null,tgPiece(3),null];tg={step:0,slot:1,r:5,c:5};
+  enterGame();['bHammer','bLull','bReroll'].forEach(id=>{$(id).style.opacity='.35'});tgShow('tg1');
+}
+function tgAfterMove(){
+  const st=tg.step;tg.slot=-1;
+  if(st===0){tg.step=1;setTimeout(()=>{if(!tg||state!=='play')return;tgCat(3*N+3);tgTiles(3,4,7);tray=[tgPiece(2),null,null];Object.assign(tg,{slot:0,r:3,c:1,cat:3*N+3});tgShow('tg2')},1100)}
+  else if(st===1){tg.step=2;setTimeout(()=>{if(!tg||state!=='play')return;tray=[null,null,tgPiece(1)];Object.assign(tg,{slot:2,r:3,c:0});tgShow('tg3')},700)}
+  else{tg=null;SV.tut=true;save();setTimeout(()=>{tgShow('tg4',1);setTimeout(tgHide,3800)},900);continueTurn()}
+}
+function drawTut(){
+  if(!tg||tg.slot<0)return;const p=tray[tg.slot];if(!p)return;const{cell,step,gap}=L;
+  const tx=L.bx+L.pad+tg.c*step,ty=L.by+L.pad+tg.r*step,pw=p.w*step-gap,ph=p.h*step-gap,a=.5+.5*Math.sin(time*6);
+  g.save();g.fillStyle=`rgba(126,240,200,${.1+.12*a})`;path(tx-2,ty-2,pw+4,ph+4,cell*.24);g.fill();g.strokeStyle=`rgba(126,240,200,${.55+.45*a})`;g.lineWidth=3;g.stroke();
+  if(tg.cat!=null&&tg.step===1){const i=tg.cat;g.strokeStyle=`rgba(255,209,102,${.5+.5*a})`;g.lineWidth=3;g.beginPath();g.arc(cellX(i)+cell/2,cellY(i)+cell*.55,cell*(.72+.05*a),0,Math.PI*2);g.stroke()}
+  g.restore();
+  if(drag)return;
+  const k=(time%1.9)/1.9,mv=clamp((k-.15)/.55,0,1),e=easeOut(mv),fx=L.slots[tg.slot],fy=L.ty,ex=tx+pw/2,ey=ty+ph/2+dragOff(p)*.6;
+  const x=fx+(ex-fx)*e,y=fy+(ey-fy)*e,al=k<.1?k/.1:k>.85?1-(k-.85)/.15:1;
+  g.save();g.globalAlpha=al*.55;if(mv>0)drawPiece(p,x,y-dragOff(p)*.6*e,L.cell*(.56+.44*e),L.gap,1);g.globalAlpha=al;
+  g.shadowColor='rgba(0,0,0,.4)';g.shadowBlur=12;g.fillStyle='#fff';circ(x,y,cell*.3);g.shadowBlur=0;g.strokeStyle='rgba(122,92,230,.9)';g.lineWidth=3;g.beginPath();g.arc(x,y,cell*.16+(k<.15?(.15-k)*cell*.8:0),0,Math.PI*2);g.stroke();g.restore();
+}
 
 // ---------- ввод ----------
 function pieceDims(p,s,gp){return{w:p.w*s+(p.w-1)*gp,h:p.h*s+(p.h-1)*gp}}
@@ -1252,9 +1286,10 @@ function updTarget(){
   const p=drag.p,dm=pieceDims(p,L.cell,L.gap),left=drag.x-dm.w/2,top=drag.y-dragOff(p)-dm.h/2;
   const c=Math.round((left-L.bx-L.pad)/L.step),r=Math.round((top-L.by-L.pad)/L.step);
   let t=null;if(r>=0&&c>=0&&r+p.h<=N&&c+p.w<=N&&canPlace(p,r,c))t={r,c};
-  const key=t?r+','+c:'';
+  if(tg){t=(tg.slot===drag.slot&&Math.abs(r-tg.r)<=1&&Math.abs(c-tg.c)<=1&&canPlace(p,tg.r,tg.c))?{r:tg.r,c:tg.c}:null}
+  const key=t?t.r+','+t.c:'';
   if(key!==drag.key){drag.key=key;drag.t=t;
-    if(t){const ghost=new Set(p.cells.map(([a,b])=>(r+a)*N+(c+b)));drag.warn=touchedCats(p,r,c);drag.clr=findLines(ghost).set;drag.ghost=ghost;play('snap')}
+    if(t){const{r,c}=t;const ghost=new Set(p.cells.map(([a,b])=>(r+a)*N+(c+b)));drag.warn=touchedCats(p,r,c);drag.clr=findLines(ghost).set;drag.ghost=ghost;play('snap')}
     else{drag.warn=null;drag.clr=null;drag.ghost=null}}
 }
 
@@ -1265,6 +1300,7 @@ function drawCat(x,y,s,q,mode2,al=1){
   if(q.t0){const k=(time-q.t0)/.5;if(k<1){const e=easeOutBack(clamp(k,0,1));g.scale(e,e)}}
   if(mode2==='warn')g.translate(Math.sin(time*44)*s*.03,0);
   if(q.touchT){const k=(time-q.touchT)/.5;if(k<1)g.translate(Math.sin(time*60)*s*.035*(1-k),-Math.sin(k*Math.PI)*s*.1)}
+  if(mode2==='sleep'&&q.z===1&&(q.zmax||3)>1)g.translate(Math.sin(time*26)*s*.012,0);
   g.scale(T.sc,T.sc);
   if(mode2==='woke'){drawAwake(s,C,q);g.restore();return}
   const br=Math.sin(time*2.4+q.ph),kit=q.type==='kitten',ch=q.type==='chonk';
@@ -1364,12 +1400,21 @@ function drawAlarm(cx,cy,s,q){
   if(ring){g.strokeStyle='rgba(255,209,102,.9)';g.lineWidth=s*.04;[-1,1].forEach(d=>{g.beginPath();g.arc(0,0,R*1.45,d>0?-.6:Math.PI-.4,d>0?.4:Math.PI+.6);g.stroke()})}
   g.restore();
 }
-function drawZs(x,y,s,q){
+function drawZs(x,y,s,q,warn){
   g.save();g.textAlign='center';
   for(let k=0;k<2;k++){const p=(time*.45+k*.5+q.ph)%1,a=Math.sin(p*Math.PI);g.globalAlpha=a*.9;g.fillStyle='#cdbcff';g.font=`900 ${Math.round(s*(.17+k*.06))}px Nunito,sans-serif`;g.fillText('z',x+s*.12+p*s*.16,y-s*.12-p*s*.3)}
   g.restore();
-  const n=q.zmax||3,sp=n>3?s*.09:s*.12,r=n>3?s*.032:s*.04;
-  for(let k=0;k<n;k++){g.fillStyle=k<q.z?(q.z===1?'#ff8fa8':'#b9a2ff'):'rgba(255,255,255,.14)';circ(x-sp*(n-1)/2+k*sp,y+s*.42,r)}
+  // шкала снов: кружочки на плашке под котом
+  const n=q.zmax||3,z=Math.max(0,q.z),big=n>3,sp=s*(big?.165:.24),r=s*(big?.07:.1);
+  const w=sp*(n-1)+r*2+s*.11,h=r*2+s*.09,bx=x-w/2,by=y+s*.5-h*.6,low=z<=1,mid=!low&&z/n<=.5;
+  g.save();
+  g.fillStyle=low?'rgba(92,12,44,.92)':'rgba(22,12,58,.9)';path(bx,by,w,h,h/2);g.fill();
+  g.strokeStyle=low?`rgba(255,93,115,${.55+.45*Math.sin(time*8)})`:'rgba(205,188,255,.6)';g.lineWidth=Math.max(1,s*.026);g.stroke();
+  const col=low?'#ff5d73':mid?'#ffc35c':'#a99bff';
+  for(let k=0;k<n;k++){const cx=x-sp*(n-1)/2+k*sp,cy=by+h/2;
+    if(k<z){const lose=warn&&k===z-1;g.globalAlpha=lose?.25+.75*Math.abs(Math.sin(time*9)):1;g.fillStyle=col;circ(cx,cy,r);g.fillStyle='rgba(255,255,255,.55)';circ(cx-r*.3,cy-r*.32,r*.36);g.globalAlpha=1}
+    else{g.strokeStyle='rgba(255,255,255,.28)';g.lineWidth=Math.max(1,s*.02);g.beginPath();g.arc(cx,cy,r*.8,0,Math.PI*2);g.stroke()}}
+  g.restore();
 }
 
 // ---------- цикл ----------
@@ -1395,7 +1440,7 @@ function draw(){
   if(scene==='menu'){drawMenu();drawParts();return}
   const sx=shake?(Math.random()-.5)*shake:0,sy=shake?(Math.random()-.5)*shake:0;
   g.save();g.translate(sx,sy);drawBoard();g.restore();
-  drawFly();drawParts();drawTray();drawDrag();drawTexts();
+  drawFly();drawParts();drawTray();drawTut();drawDrag();drawTexts();
 }
 const MENUCATS=[{type:'norm',col:0,z:3,zmax:3,ph:0,t0:0,touchT:0},{type:'sleepy',col:1,z:5,zmax:5,ph:2,t0:0,touchT:0},{type:'kitten',col:4,z:2,zmax:2,ph:4,t0:0,touchT:0}];
 function drawMenu(){
@@ -1427,7 +1472,9 @@ function buildBoardLayer(){
     g.fillStyle='rgba(255,255,255,.025)';for(let yy=by;yy<by+B;yy+=3)g.fillRect(bx,yy,B,1);
         const ig=g.createLinearGradient(0,by,0,by+B*.12);ig.addColorStop(0,'rgba(0,0,0,.35)');ig.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=ig;g.fillRect(bx,by,B,B*.12);
     g.restore();
-    // ячейки — мягкие стёганые квадраты
+    // ячейки — обычные мягкие квадраты
+    for(let i=0;i<N*N;i++){const x2=cellX(i),y2=cellY(i);g.fillStyle='rgba(0,0,0,.17)';path(x2,y2,cell,cell,cell*.22);g.fill();
+      const cg=g.createLinearGradient(0,y2,0,y2+cell);cg.addColorStop(0,'rgba(0,0,0,.2)');cg.addColorStop(1,'rgba(255,255,255,.08)');g.fillStyle=cg;path(x2+1,y2+1.5,cell-2,cell-2.5,cell*.2);g.fill();}
   });
   boardLayer={c,pad,size,key:bc};
 }
@@ -1449,7 +1496,7 @@ function drawBoard(){
     if(q.type==='gold'&&!q.woke){const gl=g.createRadialGradient(x,y,0,x,y,cell*.8);gl.addColorStop(0,'rgba(255,214,90,.5)');gl.addColorStop(1,'rgba(255,214,90,0)');g.fillStyle=gl;circ(x,y,cell*.8);if(Math.random()<.05*Q.pm)parts.push({x:x+rr(-cell*.4,cell*.4),y:y+rr(-cell*.3,cell*.2),vx:0,vy:-20,life:0,max:.8,s:rr(2,4),col:'#fff3c4',type:'star',rot:0,vr:2,grav:0})}
     if(w&&!inC){g.strokeStyle=`rgba(255,90,120,${.6+.4*Math.sin(time*14)})`;g.lineWidth=2.5;path(cellX(i)+1,cellY(i)+1,cell-2,cell-2,cell*.22);g.stroke()}
     if(inC){g.strokeStyle=`rgba(126,240,200,${.6+.4*Math.sin(time*10)})`;g.lineWidth=2.5;path(cellX(i)+1,cellY(i)+1,cell-2,cell-2,cell*.22);g.stroke()}
-    drawCat(x,y,cell*1.28,q,q.woke?'woke':(w&&!inC?'warn':'sleep'));if(!q.woke)drawZs(x,y,cell,q);
+    drawCat(x,y,cell*1.28,q,q.woke?'woke':(w&&!inC?'warn':'sleep'));if(!q.woke)drawZs(x,y,cell,q,w&&!inC);
     if(!q.woke&&(q.type==='chonk'||q.type==='walker')){g.save();g.textAlign='center';g.textBaseline='middle';
       if(q.type==='chonk'){g.font=`900 ${Math.round(cell*.24)}px Nunito,sans-serif`;g.fillStyle='#ffd166';g.strokeStyle='rgba(40,15,70,.9)';g.lineWidth=3;g.lineJoin='round';g.strokeText('×2',x+cell*.32,y-cell*.34);g.fillText('×2',x+cell*.32,y-cell*.34)}
       else{g.globalAlpha=.9;g.fillStyle='#fff3e0';const px=x-cell*.34,py=y-cell*.3,u=cell*.03;[[0,0],[2.6,-2.2]].forEach(([dx,dy])=>{ell(px+dx*u*3,py+dy*u*3,u*1.6,u*2);[[-1.6,-2.4],[0,-3],[1.6,-2.4]].forEach(([ax,ay])=>circ(px+dx*u*3+ax*u,py+dy*u*3+ay*u,u*.75))})}
@@ -1507,7 +1554,7 @@ function updCoins(bump){$('coinV').textContent=SV.coins;$('shopCoins').textConte
 function addCoins(n){SV.coins+=n;save();updCoins(true);play('coin')}
 function pauseGame(){if(state!=='play')return;if(drag){drag=null}state='paused';showScreen('pauseS',true)}
 function resumeGame(){closeTop();state='play'}
-function goMenu(){scene='menu';state='menu';Ads.hideBanner();hammer=false;showScreen('menu');updMenu();maybeDaily();requestAnimationFrame(measureMenu)}
+function goMenu(){tg=null;tgHide();scene='menu';state='menu';Ads.hideBanner();hammer=false;showScreen('menu');updMenu();maybeDaily();requestAnimationFrame(measureMenu)}
 function updMenu(){$('playLvl').textContent=t('level_n',SV.level)+' · '+worldInfo(worldOf(SV.level)).name;$('mQuest').classList.toggle('has',questDot());$('mBest').textContent=SV.best?t('best_endless',SV.best):'';updCoins();$('mGift').classList.toggle('has',SV.daily.last!==today())}
 
 function catFace(m){
@@ -1529,7 +1576,7 @@ function swapCtx(cx,fn){const o=g;g=cx;try{fn()}finally{g=o}}
 
 // уровни: интро, победа, поражение
 let introN=1,introFromMap=false;
-function playLevel(n,fromMap){if(!SV.tut){tutNext=()=>{SV.tut=true;save();showIntro(n,fromMap)};showScreen('tutS',true)}else showIntro(n,fromMap)}
+function playLevel(n,fromMap){if(!SV.tut&&(n||SV.level)===1){Ads.hideBanner();startTutorial();return}if(!SV.tut){tutNext=()=>{SV.tut=true;save();showIntro(n,fromMap)};showScreen('tutS',true)}else showIntro(n,fromMap)}
 function showIntro(n,fromMap){
   n=n||SV.level;introN=n;introFromMap=!!fromMap;
   const c=levelCfg(n),wi=worldInfo(worldOf(n));$('iLvl').textContent=c.n;$('iGoal').textContent=c.goal;
