@@ -467,7 +467,7 @@ const ADCFG={
   interEvery:2,      // межстраничная реклама не чаще чем каждая 2-я партия/уровень
   interGap:75        // и не чаще чем раз в 75 секунд
 };
-const VERSION='1.1.4';
+const VERSION='1.1.5';
 const PRIVACY_URL='https://github.com/Lololo-lab/ubery-kota/blob/main/PRIVACY.md';
 
 const CAP=window.Capacitor,CX=window.capacitorExports;
@@ -831,7 +831,7 @@ function schedMusic(){
 }
 function audioSuspend(){if(A.c&&A.c.state==='running')A.c.suspend().catch(()=>{})}
 function audioResume(){if(A.c&&!document.hidden&&!A.adPause)A.c.resume().catch(()=>{})}
-document.addEventListener('visibilitychange',()=>{if(document.hidden){audioSuspend();if(state==='play')pauseGame()}else audioResume()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){audioSuspend();if(state==='play')pauseGame()}else{audioResume();seenPing()}});
 
 // ---------- реклама ----------
 const Ads={
@@ -921,6 +921,7 @@ const LB={
   }
 };
 function syncQuiet(){LB.sync().catch(()=>{})}
+let seenAt=0;function seenPing(){if(!SV.nick||!SV.dev||Date.now()-seenAt<600000)return;seenAt=Date.now();rpc('ubk_seen',{p_device:SV.dev}).catch(()=>{})}
 let lbKind='best',lbReport=null,nickThenLB=false,forgetArm=false;
 function esc(x){return String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function openLB(){
@@ -1805,7 +1806,7 @@ let rt;function onResize(){drag=null;clearTimeout(rt);rt=setTimeout(layout,120)}
 window.addEventListener('resize',onResize);window.addEventListener('orientationchange',onResize);
 applyLang();applyBg();applyQuality();goMenu();requestAnimationFrame(frame);
 try{setupNative()}catch(e){}
-setTimeout(syncQuiet,3000);
+setTimeout(()=>{seenPing();syncQuiet()},3000);
 try{document.fonts&&document.fonts.ready.then(()=>{try{measureMenu()}catch(e){}})}catch(e){}
 // рекламу запускаем через 3 с, когда игра уже открылась: так телефон не «зависает» при старте
 setTimeout(()=>{try{Ads.init().catch(()=>{})}catch(e){}},3000);
