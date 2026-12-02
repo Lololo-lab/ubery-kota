@@ -473,7 +473,7 @@ const ADCFG={
   interEvery:2,      // межстраничная реклама не чаще чем каждая 2-я партия/уровень
   interGap:75        // и не чаще чем раз в 75 секунд
 };
-const VERSION='1.1.5';
+const VERSION='1.1.6';
 const PRIVACY_URL='https://github.com/Lololo-lab/ubery-kota/blob/main/PRIVACY.md';
 
 const CAP=window.Capacitor,CX=window.capacitorExports;
@@ -1536,7 +1536,7 @@ function drawTexts(){texts.forEach(t=>{const k=(time-t.t0)/t.dur,pop=k<.2?easeOu
 const SCREENS=['menu','tutS','introS','pauseS','overS','winS','shopS','buyS','setS','dailyS','lbS','nickS','mapS','questS'];
 let screenStack=[];
 function showScreen(id,over){
-  if(over){screenStack.push(id);$(id).classList.add('show');return}
+  if(over){screenStack.push(id);const el=$(id);el.parentNode.appendChild(el);el.classList.add('show');return}
   screenStack=id?[id]:[];SCREENS.forEach(s=>$(s).classList.toggle('show',s===id));
   $('hud').classList.toggle('show',scene==='game');$('boost').classList.toggle('show',scene==='game');
 }
