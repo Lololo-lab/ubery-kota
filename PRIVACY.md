@@ -47,7 +47,7 @@
 Мы можем обновлять эту политику. Новая версия публикуется на этой странице с новой датой вступления в силу.
 
 ## 8. Контакты
-Вопросы о конфиденциальности можно задать здесь: https://github.com/Lololo-lab/ubery-kota/issues
+Вопросы о конфиденциальности можно задать по адресу электронной почты разработчика, указанному на странице игры в Google Play.
 
 ---
 
@@ -69,4 +69,4 @@
 
 **Changes.** Updates will be posted on this page with a new effective date.
 
-**Contact:** https://github.com/Lololo-lab/ubery-kota/issues
+**Contact:** the developer email address shown on the game's Google Play page.

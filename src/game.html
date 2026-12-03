@@ -467,8 +467,8 @@ const ADCFG={
   interEvery:2,      // межстраничная реклама не чаще чем каждая 2-я партия/уровень
   interGap:75        // и не чаще чем раз в 75 секунд
 };
-const VERSION='1.1.6';
-const PRIVACY_URL='https://github.com/Lololo-lab/ubery-kota/blob/main/PRIVACY.md';
+const VERSION='1.1.7';
+const PRIVACY_URL='https://lololo-lab.github.io/privacy.html';
 
 const CAP=window.Capacitor,CX=window.capacitorExports;
 const NATIVE=!!(CAP&&CAP.isNativePlatform&&CAP.isNativePlatform());
@@ -1811,7 +1811,7 @@ try{document.fonts&&document.fonts.ready.then(()=>{try{measureMenu()}catch(e){}}
 // рекламу запускаем через 3 с, когда игра уже открылась: так телефон не «зависает» при старте
 setTimeout(()=>{try{Ads.init().catch(()=>{})}catch(e){}},3000);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>sprites.clear());
-window.__ubk={win:()=>{removed=cfg.goal;movesLeft=Math.round(cfg.moves*.5);winLevel()},drawCatTo:(cx,x,y,s,q)=>swapCtx(cx,()=>{drawCat(x,y,s,q,'sleep')}),tileTo:(cx,col,x,y,s)=>swapCtx(cx,()=>drawTile(col,x,y,s)),get state(){return state},get scene(){return scene},get score(){return score},get tray(){return tray},get grid(){return grid},get L(){return L},get SV(){return SV},get cfg(){return cfg},get movesLeft(){return movesLeft},get removed(){return removed},get timeLeft(){return timeLeft},set timeLeft(v){timeLeft=v},get over(){return overReason},place,canPlace,touchedCats,N,startLevel,startEndless,openMap,openQuests,ensureQuests,qEvent,levelCfg,walkStep,tickAlarms,showIntro,save};
+if(!NATIVE)window.__ubk={win:()=>{removed=cfg.goal;movesLeft=Math.round(cfg.moves*.5);winLevel()},drawCatTo:(cx,x,y,s,q)=>swapCtx(cx,()=>{drawCat(x,y,s,q,'sleep')}),tileTo:(cx,col,x,y,s)=>swapCtx(cx,()=>drawTile(col,x,y,s)),get state(){return state},get scene(){return scene},get score(){return score},get tray(){return tray},get grid(){return grid},get L(){return L},get SV(){return SV},get cfg(){return cfg},get movesLeft(){return movesLeft},get removed(){return removed},get timeLeft(){return timeLeft},set timeLeft(v){timeLeft=v},get over(){return overReason},place,canPlace,touchedCats,N,startLevel,startEndless,openMap,openQuests,ensureQuests,qEvent,levelCfg,walkStep,tickAlarms,showIntro,save};
 })();
 </script>
 </body>

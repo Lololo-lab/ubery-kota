@@ -22,3 +22,18 @@ print('www/index.html', len(out) // 1024, 'KB')
 
 (root / 'www/webview.html').write_text((root / 'src/webview.html').read_text(encoding='utf-8'), encoding='utf-8')
 print('www/webview.html')
+
+# ---- сжатие и запутывание основного кода игры (terser) ----
+import subprocess, sys
+start_tag = "<script>\n(()=>{\n'use strict';"
+i = out.find(start_tag)
+if i >= 0 and '--no-min' not in sys.argv:
+    j = out.find('</script>', i)
+    code = out[i + len('<script>'):j]
+    r = subprocess.run(['node', str(root / 'node_modules/terser/bin/terser'), '--compress', 'passes=2', '--mangle', '--ecma', '2020'],
+                       input=code, capture_output=True, text=True, encoding='utf-8')
+    if r.returncode != 0:
+        raise SystemExit('terser failed: ' + r.stderr[:500])
+    out = out[:i] + '<script>' + r.stdout.strip() + out[j:]
+    (root / 'www/index.html').write_text(out, encoding='utf-8')
+    print('minified game code:', len(code) // 1024, 'KB ->', len(r.stdout) // 1024, 'KB')
