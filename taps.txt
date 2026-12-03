@@ -1,0 +1,8 @@
+tapped Play 240 522
+NOT FOUND: Got it
+NOT FOUND: go!
+tapped Menu 240 602
+NOT FOUND: Claim
+tapped Ranking 400 709
+tapped Map 79 709
+tapped Quests 186 709

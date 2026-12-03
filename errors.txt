@@ -1,0 +1,2 @@
+12-03 03:57:26.592  3305  3305 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null
+12-03 03:57:26.592  3305  3305 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null
