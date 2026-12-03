@@ -1,0 +1,400 @@
+12-03 03:58:32.276   974   974 D ImsResolver: maybeAddedImsService, packageName: kg.lololo.uberikota
+12-03 03:58:32.572  1279  3648 I BlockstoreStorage: Clearing Blockstore Data for package kg.lololo.uberikota [CONTEXT service_id=258 ]
+12-03 03:58:36.006  3206  3206 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-03 03:58:36.016  3206  3206 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 125647408, pluginId: App, methodName: addListener
+12-03 03:58:36.016  3206  3206 V Capacitor: callback: 125647408, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-03 03:58:36.016  3206  3206 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-03 03:58:36.017  3206  3206 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 125647409, pluginId: App, methodName: addListener
+12-03 03:58:36.017  3206  3206 V Capacitor: callback: 125647409, pluginId: App, methodName: addListener, methodData: {"eventName":"pause"}
+12-03 03:58:39.888  3206  3206 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-03 03:58:39.890  3206  3206 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 125647410, pluginId: AdMob, methodName: initialize
+12-03 03:58:39.890  3206  3206 V Capacitor: callback: 125647410, pluginId: AdMob, methodName: initialize, methodData: {"initializeForTesting":false}
+12-03 03:58:39.933  3206  3340 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-03 03:58:41.355  1575  1575 I AiAiEcho: EchoSearch: AppFetcherImpl is initialized with [19] apps [time=20, reason=kg.lololo.uberikota is added]
+12-03 03:58:42.831   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{7f35d40 com.android.camera2/10143} BLOCKED
+12-03 03:58:42.832   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{4030238 com.google.android.apps.maps/10141} BLOCKED
+12-03 03:58:42.832   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{8886479 com.android.remoteprovisioner/10150} BLOCKED
+12-03 03:58:44.518   483  1515 D ConnectivityService: requestNetwork for uid/pid:10174/3206 activeRequest: null callbackRequest: 125 [NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-03 03:58:44.637   483   690 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:44.637   483   690 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:44.637   483   690 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:44.637   483   690 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:44.769  4548  4548 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:44.799  4548  4548 I AndroidRuntime: Using default boot image
+12-03 03:58:44.799  4548  4548 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:58:45.252  4548  4548 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:45.962  3206  3206 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-03 03:58:45.962  3206  3206 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-03 03:58:45.966  3206  3206 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 125647411, pluginId: AdMob, methodName: requestConsentInfo
+12-03 03:58:45.966  3206  3206 V Capacitor: callback: 125647411, pluginId: AdMob, methodName: requestConsentInfo, methodData: {}
+12-03 03:58:46.054  3206  4602 I CapacitorCookies: Getting cookies at: 'https://fundingchoicesmessages.google.com/a/consent'
+12-03 03:58:46.489  4548  4548 D AndroidRuntime: Shutting down VM
+12-03 03:58:46.543   483  1977 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{8b169c8 com.google.android.as/10117} BLOCKED
+12-03 03:58:46.571  3206  3206 D Capacitor: Sending plugin error: {"save":false,"callbackId":"125647411","pluginId":"AdMob","methodName":"requestConsentInfo","success":false,"error":{"message":"Publisher misconfiguration: Failed to read publisher's account configuration; no form(s) configured for the input app ID. Verify that you have configured one or more forms for this application and try again. Received app ID: `ca-app-pub-2661743786807698~6339491603`."}}
+12-03 03:58:46.670  3206  3206 E Capacitor/Console: File:  - Line 330 - Msg: [object Object]
+12-03 03:58:46.674  3206  3206 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-03 03:58:46.675  3206  3206 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 125647412, pluginId: AdMob, methodName: addListener
+12-03 03:58:46.678  3206  3206 V Capacitor: callback: 125647412, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"bannerAdSizeChanged"}
+12-03 03:58:46.680  3206  3206 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-03 03:58:46.680  3206  3206 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 125647413, pluginId: AdMob, methodName: prepareInterstitial
+12-03 03:58:46.682  3206  3206 V Capacitor: callback: 125647413, pluginId: AdMob, methodName: prepareInterstitial, methodData: {"adId":"ca-app-pub-2661743786807698\/3521756577","isTesting":false}
+12-03 03:58:46.682  3206  3206 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-03 03:58:46.689  3206  3206 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 125647414, pluginId: AdMob, methodName: prepareRewardVideoAd
+12-03 03:58:46.689  3206  3206 V Capacitor: callback: 125647414, pluginId: AdMob, methodName: prepareRewardVideoAd, methodData: {"adId":"ca-app-pub-2661743786807698\/4324023154","isTesting":false}
+12-03 03:58:47.487  3206  4627 W ziparchive: Unable to open '/data/user/0/kg.lololo.uberikota/cache/1762298034389.dm': No such file or directory
+12-03 03:58:47.492  3206  4627 D zzbcg   : File /data/user/0/kg.lololo.uberikota/cache/1762298034389.dex not found. No need for deletion
+12-03 03:58:47.510  3206  4633 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.545  3206  4642 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.545  3206  4643 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.645  3206  4669 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.647  3206  4650 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.647  3206  4670 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.647  3206  4647 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.647  3206  4649 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.647  3206  4646 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.647  3206  4648 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.647  3206  4645 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.648  3206  4644 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.655  3206  4651 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.655  3206  4652 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.656  3206  4653 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.656  3206  4654 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.656  3206  4655 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.656  3206  4656 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.656  3206  4657 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.666   483  2296 D ConnectivityService: requestNetwork for uid/pid:10174/3206 activeRequest: null callbackRequest: 127 [NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-03 03:58:47.667   483   690 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:47.667   483   690 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:47.667   483   690 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:47.667   483   690 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:47.738   483  2289 D ConnectivityService: requestNetwork for uid/pid:10174/3206 activeRequest: null callbackRequest: 129 [NetworkRequest [ REQUEST id=130, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-03 03:58:47.743   483   690 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=130, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:47.748   483   690 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=130, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:47.748   483   690 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=130, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:47.749   483   690 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=130, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: kg.lololo.uberikota UnderlyingNetworks: Null] ]
+12-03 03:58:47.791  3206  4658 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.791  3206  4663 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.791  3206  4666 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.791  3206  4665 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.791  3206  4661 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.791  3206  4662 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.791  3206  4659 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.792  3206  4667 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.792  3206  4660 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.792  3206  4664 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.792  3206  4668 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.857  3206  3216 I ololo.uberikota: Background concurrent copying GC freed 24542(2001KB) AllocSpace objects, 12(556KB) LOS objects, 49% free, 5555KB/10MB, paused 2.041ms,170us total 574.061ms
+12-03 03:58:47.857  3206  4633 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on Background for 347.386ms
+12-03 03:58:47.858  3206  4642 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4643 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4669 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4650 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4670 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4647 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4649 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4646 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4648 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4645 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4644 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4651 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4652 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4653 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4654 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4655 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4656 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4657 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4658 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.858  3206  4663 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.859  3206  4666 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.859  3206  4665 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.859  3206  4661 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.859  3206  4662 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.859  3206  4659 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.859  3206  4667 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.859  3206  4660 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.859  3206  4664 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.859  3206  4668 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.859  3206  4642 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 314.624ms
+12-03 03:58:47.859  3206  4669 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 216.997ms
+12-03 03:58:47.859  3206  4670 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 212.368ms
+12-03 03:58:47.859  3206  4647 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 212.340ms
+12-03 03:58:47.859  3206  4648 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 212.135ms
+12-03 03:58:47.859  3206  4645 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 212.049ms
+12-03 03:58:47.861  3206  4652 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 205.166ms
+12-03 03:58:47.861  3206  4651 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 205.469ms
+12-03 03:58:47.861  3206  4656 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 204.684ms
+12-03 03:58:47.861  3206  4657 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 204.584ms
+12-03 03:58:47.861  3206  4666 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 69.728ms
+12-03 03:58:47.861  3206  4665 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 69.689ms
+12-03 03:58:47.861  3206  4661 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 69.635ms
+12-03 03:58:47.861  3206  4660 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 69.253ms
+12-03 03:58:47.861  3206  4664 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4668 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4643 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4650 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4649 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4646 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4644 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4662 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4653 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 206.236ms
+12-03 03:58:47.862  3206  4658 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 71.456ms
+12-03 03:58:47.862  3206  4643 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 317.338ms
+12-03 03:58:47.862  3206  4650 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 215.394ms
+12-03 03:58:47.862  3206  4646 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 215.126ms
+12-03 03:58:47.862  3206  4649 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 215.219ms
+12-03 03:58:47.862  3206  4662 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4655 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4663 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4664 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4644 I ololo.uberikota: Waiting for a blocking GC ClassLinker
+12-03 03:58:47.862  3206  4662 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 71.139ms
+12-03 03:58:47.863  3206  4663 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 72.522ms
+12-03 03:58:47.863  3206  4644 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 215.784ms
+12-03 03:58:47.863  3206  4664 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 71.690ms
+12-03 03:58:47.863  3206  4668 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 71.618ms
+12-03 03:58:47.863  3206  4667 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 71.890ms
+12-03 03:58:47.863  3206  4655 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 207.539ms
+12-03 03:58:47.863  3206  4659 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 72.000ms
+12-03 03:58:47.868  3206  4654 I ololo.uberikota: WaitForGcToComplete blocked ClassLinker on ClassLinker for 212.603ms
+12-03 03:58:47.985   483   534 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~F2BBTLXeVoJATrdGzJMwyw==/kg.lololo.uberikota-BGpc4JiQJdveluu3TA7Cow==/base.apk
+12-03 03:58:48.138   483  2296 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{4030238 com.google.android.apps.maps/10141} BLOCKED
+12-03 03:58:48.258  3206  4702 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 231818047
+12-03 03:58:48.263  3206  4701 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 231818047
+12-03 03:58:50.069  4730  4730 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:50.154  4730  4730 I AndroidRuntime: Using default boot image
+12-03 03:58:50.154  4730  4730 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:58:50.580  3206  3215 I ololo.uberikota: Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
+12-03 03:58:50.747  4730  4730 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:52.665  3206  4631 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=sdk_gphone64_x86_64&adid_p=1&format=interstitial_mb&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=231004600&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoAC8P6Y3pQ8k__6xqnCNvJRXU59Lj-y60pnxBFnMBZTnfon_tlKfxnsMSQW_UN9Zk1kSWk9nQjWMiGcwrOxSibxcY_yJF-U42IaMANmQ5qpql8D5OMAbDCmYkpBRNxJbSBdkVfZ3gGAx6Rp0Lw8FryNaSvICIynHWaXsD7Y0uxfUdeTqmbyhO10aySKJbUSk_H-nLt7BTpS_F0rSliXRSnO0xvHElU5RAXO9FFe3X-uuM-C6jK0nZG61ofLRpomZXawtVPlccVP8kdan7YZPaxfgL0VKdqNF8g8YONQDWWjupXJYx8p2LQbDvBlaerRc74yPKJXocFfildJKN0sFomAwBIQkLvI7DdAjVQL1K19t82FvhgEIAE&lft=0&vnm=1.1.7&plbs=0&plcs=0&risd=1&u_sd=2.625&request_id=1380729047&target_api=36&carrier=310260&seq_num=1&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&cap=m&u_w=412&u_h=842&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=wi&u_so=p&loeid=44766145%2C318502621&preqs_in_session=0&preqs=0&time_in_session=0&pcc=0&sst=1796270280000&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=3521756577&gsb=wi&lite=0&num_ads=1&vpt=8&vfmt=18&vst=0&sdkv=o.262180000.262180000.0&sdmax=0&dmax=1&sdki=3c4d&stbg=1&bisch=true&blev=1&canm=false&mv=1801.com.android.vending&heap_free=4070150&heap_max=201326592&heap_total=11376926&wv_count=1&avail_mem_tier=0&avail_proc_tier=0&rdps=5150&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&rdidl=36&idtypel=4&blob=ABPQqLEU7_4eHtqr0oy5SAvkSgW7y6iScyv1YmKLBJxrxKkgZtB8Azx3lbAT-q9j_VbA2w76CUTfzg1G5G9gORTMvMX_PKMxNUKLx6VBwJNgvXWN_50SmOjTPc_qqElQclQydQSs0q1Z5_HFFpIIyUONA8PDBIr2bzOxjjJBu8sUaZtOgwAWTnigMAAbBuFcDlYhANeuZFp1b5fe068UalwhLFh8NF-ReIiu5OvrKwfzo9BG3KAxAmCyUsBYwpWaob1eOvgUMnf43mZ59j0JZ9IeEjsO_vrxe0qaTF3R1WGd9CTfTBUYT9x16hjzbNQoEHgfTNTjdLhWBUx2KYG9jPeu0q2YBZoqJNFENuuNVR10CD6RQWvxWQSJA9Te2DQhG3eNWBotsRw_sXcZ0EQ&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&format=interstitial_mb&heap_free=4070150&heap_max=201326592&heap_total=11376926&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=0&seq_num=1&target_api=36'
+12-03 03:58:52.670  3206  4547 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=sdk_gphone64_x86_64&adid_p=1&format=interstitial_mb&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=231004600&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoACgxAY9m_MJJv5qORF4DZCKWZTKSVBkpgr5-LSA4JrN5ufFcCuPOV_NP4UvVw6SeVx37xNZyuIj0ISiRkQMYsC2JpGg8ggJ1JIPSu-F3UV_fy8-d3o2TldFBlYQsfF7vcpweN3zKIymGZYBoO2UncdDw6sZVnJDLRkLjY8xlyp6GQHD3LsnFA8o1ytTAQ6o9X29Qlrx3MiYuCSVcgEDxHgAEMjDVhNbDug-FKxLq4YSmSYLiZKLM9VAglyjpmwj-saCJBPrqR7AUdjvV31w2E_HBLkWT0STBp-HUWd-ltI1L2qk6mqZxD1pJ2fjyiRVQLc16pqM6LMl3MPcr3hRAxbhwqAAlJO2xRVt-tVIt4FlpXdvmkNXTPmf6KlAiz43jDH4c4qyNi_UNTT7g8GO5Qo4CWigkhmpNWWzst3qCRKvdMtBDyzoBU07szw73Y9MUoqBuayD61guRhMjgAxfyG4Te1LBVn9Er7bfLRZfwOj-vKGD1n3m4BZWWkC4-jMzpQZeHMMBbXTQ1v9TrLWc1sjxiARJ-JTozYjt_SEk6a8oAp8UX8tQz6fF2-1omlnwHg3go3FFd0dSp93s0RwgQJ60E4VgEXtC-TkCYnHw-iz6_aYyeQBf2UZhflgB1OnJHZ4T0xtfkn0itD6InrN3-hLJFgpTTW0wc2cDDNjMsrZdih4Et0SEC8DdIhqV3xcIgn_8q4zGBk&lft=0&vnm=1.1.7&plbs=0&plcs=0&risd=1&u_sd=2.625&request_id=528565641&target_api=36&carrier=310260&seq_num=2&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&cap=m&u_w=412&u_h=842&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=wi&u_so=p&rbv=1&loeid=44766145%2C318502621&preqs_in_session=1&preqs=1&time_in_session=60&pcc=0&sst=1796270280000&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=4324023154&gsb=wi&lite=0&num_ads=1&vpt=8&vfmt=18&vst=0&sdkv=o.262180000.262180000.0&sdmax=0&dmax=1&sdki=3c4d&stbg=1&bisch=true&blev=1&canm=false&mv=1801.com.android.vending&heap_free=3454494&heap_max=201326592&heap_total=11376926&wv_count=1&avail_mem_tier=0&avail_proc_tier=0&rdps=5150&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&rdidl=36&idtypel=4&blob=ABPQqLE_ZVHLNw8iXmd2GRH2WGsZ0DarmpVm3Imcy6PwnekD4D9L6ilPZJTX2f5s7OlsvxJBvKJtrVTa3ybKd6Wzdobs75oOj9RwFClZe0qtpcGFOGkTJf6g-R5vtsLxy6gigDXHCFBFpu63k5u3UIXw_isEh9B8tY08XCSv9I_Z6EFpRQAL2lTwvAVPT4HFLpaCAt90eFef8ykYbQGqGElqRdWt6PY3wMyzwzBdgb8QZvD78Vf5Ktw_0LGd6g8ckDIKwlXbSWyk4cpF8xYQaSOUhCDEUw2BeKEXGwKXPuGqW_hu7jBVaHhCEBwTCYjZb3D76vz3RQF7L6E2ja-J6ov599Pbvuli2cDqSGOT7TfC29PJcULXmHPxFi2YuLKhT2b2UeMgMQEgaVeOAaA&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&format=interstitial_mb&heap_free=3454494&heap_max=201326592&heap_total=11376926&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=1&seq_num=2&target_api=36'
+12-03 03:58:52.925  4730  4730 D AndroidRuntime: Shutting down VM
+12-03 03:58:53.376  3206  4631 I CapacitorCookies: Setting cookie 'IDE=AHWqTUms7e6Ids_40ENWW3OeL4hhlh-DZR51r03bqaBrxSmpB2bsKOfN4M7LyjVXap4; expires=Sat, 02-Dec-2028 03:58:53 GMT; path=/; domain=.doubleclick.net; Secure; HttpOnly; SameSite=none' at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=sdk_gphone64_x86_64&adid_p=1&format=interstitial_mb&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=231004600&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoAC8P6Y3pQ8k__6xqnCNvJRXU59Lj-y60pnxBFnMBZTnfon_tlKfxnsMSQW_UN9Zk1kSWk9nQjWMiGcwrOxSibxcY_yJF-U42IaMANmQ5qpql8D5OMAbDCmYkpBRNxJbSBdkVfZ3gGAx6Rp0Lw8FryNaSvICIynHWaXsD7Y0uxfUdeTqmbyhO10aySKJbUSk_H-nLt7BTpS_F0rSliXRSnO0xvHElU5RAXO9FFe3X-uuM-C6jK0nZG61ofLRpomZXawtVPlccVP8kdan7YZPaxfgL0VKdqNF8g8YONQDWWjupXJYx8p2LQbDvBlaerRc74yPKJXocFfildJKN0sFomAwBIQkLvI7DdAjVQL1K19t82FvhgEIAE&lft=0&vnm=1.1.7&plbs=0&plcs=0&risd=1&u_sd=2.625&request_id=1380729047&target_api=36&carrier=310260&seq_num=1&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&cap=m&u_w=412&u_h=842&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=wi&u_so=p&loeid=44766145%2C318502621&preqs_in_session=0&preqs=0&time_in_session=0&pcc=0&sst=1796270280000&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=3521756577&gsb=wi&lite=0&num_ads=1&vpt=8&vfmt=18&vst=0&sdkv=o.262180000.262180000.0&sdmax=0&dmax=1&sdki=3c4d&stbg=1&bisch=true&blev=1&canm=false&mv=1801.com.android.vending&heap_free=4070150&heap_max=201326592&heap_total=11376926&wv_count=1&avail_mem_tier=0&avail_proc_tier=0&rdps=5150&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&rdidl=36&idtypel=4&blob=ABPQqLEU7_4eHtqr0oy5SAvkSgW7y6iScyv1YmKLBJxrxKkgZtB8Azx3lbAT-q9j_VbA2w76CUTfzg1G5G9gORTMvMX_PKMxNUKLx6VBwJNgvXWN_50SmOjTPc_qqElQclQydQSs0q1Z5_HFFpIIyUONA8PDBIr2bzOxjjJBu8sUaZtOgwAWTnigMAAbBuFcDlYhANeuZFp1b5fe068UalwhLFh8NF-ReIiu5OvrKwfzo9BG3KAxAmCyUsBYwpWaob1eOvgUMnf43mZ59j0JZ9IeEjsO_vrxe0qaTF3R1WGd9CTfTBUYT9x16hjzbNQoEHgfTNTjdLhWBUx2KYG9jPeu0q2YBZoqJNFENuuNVR10CD6RQWvxWQSJA9Te2DQhG3eNWBotsRw_sXcZ0EQ&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&format=interstitial_mb&heap_free=4070150&heap_max=201326592&heap_total=11376926&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=0&seq_num=1&target_api=36'
+12-03 03:58:53.435  3206  4631 I CapacitorCookies: Setting cookie 'IDE=AHWqTUms7e6Ids_40ENWW3OeL4hhlh-DZR51r03bqaBrxSmpB2bsKOfN4M7LyjVXap4; expires=Sat, 02-Dec-2028 03:58:53 GMT; path=/; domain=.doubleclick.net; Secure; HttpOnly; SameSite=none' at: 'https://.doubleclick.net'
+12-03 03:58:53.916  3206  3216 I ololo.uberikota: Background young concurrent copying GC freed 53119(3181KB) AllocSpace objects, 11(828KB) LOS objects, 0% free, 12MB/12MB, paused 24.139ms,24us total 622.621ms
+12-03 03:58:53.972   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{9b6458d com.google.android.youtube/10138} BLOCKED
+12-03 03:58:53.978   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{ce2a8c7 com.google.android.apps.maps/10141} BLOCKED
+12-03 03:58:53.978   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{3dac342 com.google.android.apps.photos/10139} BLOCKED
+12-03 03:58:54.506  3206  3216 I ololo.uberikota: Background concurrent copying GC freed 4411(482KB) AllocSpace objects, 25(6020KB) LOS objects, 49% free, 11MB/23MB, paused 29us,30us total 522.475ms
+12-03 03:58:55.257  3206  3216 I ololo.uberikota: Background young concurrent copying GC freed 157580(5272KB) AllocSpace objects, 31(10168KB) LOS objects, 41% free, 13MB/23MB, paused 44us,138us total 382.047ms
+12-03 03:58:55.312  3206  4627 W ololo.uberikota: Verification of void com.google.android.gms.internal.ads.zzfld.<init>(android.util.JsonReader) took 190.231ms (17820.39 bytecodes/s) (91576B approximate peak alloc)
+12-03 03:58:56.228  4862  4862 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:56.233  3206  3216 I ololo.uberikota: Background concurrent copying GC freed 135581(5057KB) AllocSpace objects, 52(10MB) LOS objects, 49% free, 12MB/24MB, paused 32us,21us total 620.817ms
+12-03 03:58:56.236  4862  4862 I AndroidRuntime: Using default boot image
+12-03 03:58:56.236  4862  4862 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:58:56.680  4862  4862 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:57.645   483  1783 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{b6d2315 com.google.android.gm/10144} BLOCKED
+12-03 03:58:58.861  4862  4862 D AndroidRuntime: Shutting down VM
+12-03 03:59:00.069  3206  3344 D ololo.uberikota: PlayerBase::PlayerBase()
+12-03 03:59:00.116  3206  3206 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-03 03:59:00.117  3206  3206 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 125647415, pluginId: AdMob, methodName: showBanner
+12-03 03:59:00.117  3206  3206 V Capacitor: callback: 125647415, pluginId: AdMob, methodName: showBanner, methodData: {"adId":"ca-app-pub-2661743786807698\/3202513174","adSize":"ADAPTIVE_BANNER","position":"BOTTOM_CENTER","margin":0,"isTesting":false}
+12-03 03:59:00.124  3206  3206 D Capacitor/AdMob|BannerExecutor: Ad ID: ca-app-pub-2661743786807698/3202513174
+12-03 03:59:00.673  3206  5019 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 231818047
+12-03 03:59:01.904  3206  3206 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-03 03:59:02.498  3206  3206 V Capacitor/AdMob: Notifying listeners for event interstitialAdLoaded
+12-03 03:59:02.498  3206  3206 D Capacitor/AdMob: No listeners found for event interstitialAdLoaded
+12-03 03:59:02.559  3206  4780 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/pagead/interaction/?ai=C8HER_egQa6KcCqSxnboP_4eS0AgA3eHByacWoab489AdEAEggaHIsAFgyYaAgOykxBGIAQGgAarC0ZM-yAEBqAMByAOKBJgECKoEvgJP0EELyo_pHSpnei0CmilnjO6Yjdg8KikKuIidnNrGpdspaEG6n7XjNkg70ixFdZMHqDz-9rbo180t2nbL9cMygoj4bc0_CzE4LeO715ouj88Y3S9OF_PoKzTPO9y2-mlHUoKarN-JqPT7lljZdyOlWfBLSoOrd2wgFyefGfJNglDJ6dfo1Kb2PO5v-fVXxGRChnPakygsiqGumApRhXq0ZHrfM2B6jZcrGHhaHRIaCWKhRNq06lMAajrH0e7q8srfgmrPSFYxrJumASBmwWRj_LfN1zo8hqxFf1JBq-Snkt-CGmFhmnuRFWS3gkyVHftCy_uKiohHyuy3Snc19SOm0BEUJ403IYxuZ3g58qmdieLOIM-PMJEDI_GP2PMsSuHEKYu7h4q-FoF5djYMge4IZk3KdGu0JWHam99guVLABNSiqcGEBogF8LH2nFuQBgGgBi7YBgKAB6r6ofMYmAcBqAeo67ECqAenzLECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwHyBwUQ9_GMBKAIqvuoBLAIAtIIMwiAYRABGN8DMgiKgoCAgICACDoPgECAwICAgICogAKog5AYSL39wTpY38KDuay2mANgAYAKAsgLAaIMCCoGCgT28rECqg0CVVPqDRMI4ZOEuay2mAMVpFhHAR3_gwSKiA4EuBOaJ9gTDIIUIhogbW9iaWxlYXBwOjoyLWtnLmxvbG9sby51YmVyaWtvdGHQFQHKFgIKAPgWAYAXAbIXTgoaCAESFHB1Yi0yNjYxNzQzNzg2ODA3Njk4GAAYASoKMzUyMTc1NjU3NzIgbW9iaWxlYXBwOjoyLWtnLmxvbG9sby51YmVyaWtvdGFQBroXAjgBqhgXCQAAAOAeZ2BBEgozNTIxNzU2NTc3GAKyGAkSAuJOGC4iAQDQGAHCGQIIAQ&sigh=lCYwjKLTmKE&cid=CAQS0gIAogo4dcB1Z5eaGHbvAsFMidEMvGHyr_6nY7ofQlH9hNb-EEYOs4OUkFVeB7HpTuRetPp4wMO3VkORyErgIPCpQlndyX_eFt5gxcHnMYlfC1Eg3cn6VkmmZW96GUG2Ab5icI8DCL2eH2EGu8O4xso6t8lemgM0LMg9UyjFqk0bco-8lAw280MvC5sGqG4-8pA_mZs-sH8HpSGLuoigFbJ7I0lhDOwZtJevOrZAXrj8bZawXSM9S3PdLT38go19AoDHXQizQlYnwV7MQQsPYNcUFziO1_3_H_Ui5jQkpaumnFrmEi7tG1nQ6B0U5-bWBr76tdV28BFBZX2r2mvCB9QIzAHBr8MKPBBh6Q9bGIWIIO2toCxVAIKCzYmA2E_INp2eZY0H4wsfhPkXE9hKLYV7MuwHkqZ5bgU8McVhYID96pL2oXWjnQuU5dkxnsq7QREQcA&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.7014.-3&ttr=7030&smc_index=0'
+12-03 03:59:02.598  3206  4780 I CapacitorCookies: Setting cookie 'test_cookie=CheckForPermission; expires=Thu, 03-Dec-2026 04:14:02 GMT; path=/; domain=.doubleclick.net; Secure; HttpOnly; SameSite=none' at: 'https://googleads.g.doubleclick.net/pagead/interaction/?ai=C8HER_egQa6KcCqSxnboP_4eS0AgA3eHByacWoab489AdEAEggaHIsAFgyYaAgOykxBGIAQGgAarC0ZM-yAEBqAMByAOKBJgECKoEvgJP0EELyo_pHSpnei0CmilnjO6Yjdg8KikKuIidnNrGpdspaEG6n7XjNkg70ixFdZMHqDz-9rbo180t2nbL9cMygoj4bc0_CzE4LeO715ouj88Y3S9OF_PoKzTPO9y2-mlHUoKarN-JqPT7lljZdyOlWfBLSoOrd2wgFyefGfJNglDJ6dfo1Kb2PO5v-fVXxGRChnPakygsiqGumApRhXq0ZHrfM2B6jZcrGHhaHRIaCWKhRNq06lMAajrH0e7q8srfgmrPSFYxrJumASBmwWRj_LfN1zo8hqxFf1JBq-Snkt-CGmFhmnuRFWS3gkyVHftCy_uKiohHyuy3Snc19SOm0BEUJ403IYxuZ3g58qmdieLOIM-PMJEDI_GP2PMsSuHEKYu7h4q-FoF5djYMge4IZk3KdGu0JWHam99guVLABNSiqcGEBogF8LH2nFuQBgGgBi7YBgKAB6r6ofMYmAcBqAeo67ECqAenzLECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwHyBwUQ9_GMBKAIqvuoBLAIAtIIMwiAYRABGN8DMgiKgoCAgICACDoPgECAwICAgICogAKog5AYSL39wTpY38KDuay2mANgAYAKAsgLAaIMCCoGCgT28rECqg0CVVPqDRMI4ZOEuay2mAMVpFhHAR3_gwSKiA4EuBOaJ9gTDIIUIhogbW9iaWxlYXBwOjoyLWtnLmxvbG9sby51YmVyaWtvdGHQFQHKFgIKAPgWAYAXAbIXTgoaCAESFHB1Yi0yNjYxNzQzNzg2ODA3Njk4GAAYASoKMzUyMTc1NjU3NzIgbW9iaWxlYXBwOjoyLWtnLmxvbG9sby51YmVyaWtvdGFQBroXAjgBqhgXCQAAAOAeZ2BBEgozNTIxNzU2NTc3GAKyGAkSAuJOGC4iAQDQGAHCGQIIAQ&sigh=lCYwjKLTmKE&cid=CAQS0gIAogo4dcB1Z5eaGHbvAsFMidEMvGHyr_6nY7ofQlH9hNb-EEYOs4OUkFVeB7HpTuRetPp4wMO3VkORyErgIPCpQlndyX_eFt5gxcHnMYlfC1Eg3cn6VkmmZW96GUG2Ab5icI8DCL2eH2EGu8O4xso6t8lemgM0LMg9UyjFqk0bco-8lAw280MvC5sGqG4-8pA_mZs-sH8HpSGLuoigFbJ7I0lhDOwZtJevOrZAXrj8bZawXSM9S3PdLT38go19AoDHXQizQlYnwV7MQQsPYNcUFziO1_3_H_Ui5jQkpaumnFrmEi7tG1nQ6B0U5-bWBr76tdV28BFBZX2r2mvCB9QIzAHBr8MKPBBh6Q9bGIWIIO2toCxVAIKCzYmA2E_INp2eZY0H4wsfhPkXE9hKLYV7MuwHkqZ5bgU8McVhYID96pL2oXWjnQuU5dkxnsq7QREQcA&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.7014.-3&ttr=7030&smc_index=0'
+12-03 03:59:02.631  3206  4780 I CapacitorCookies: Setting cookie 'test_cookie=CheckForPermission; expires=Thu, 03-Dec-2026 04:14:02 GMT; path=/; domain=.doubleclick.net; Secure; HttpOnly; SameSite=none' at: 'https://.doubleclick.net'
+12-03 03:59:02.769  3206  4791 I CapacitorCookies: Getting cookies at: 'https://pagead2.googlesyndication.com/pagead/interaction/?ai=C0Qo6_egQa_idCsGtnboP9-XV6QwA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEJqAMByAOKBJgECKoEvgJP0CJaVxk0xIN4dQOepBgPWHL8jZSny4m7Xocze0D8Ej99vx9pOzW_j9Ka-xSKjeYf3T2zFpW9Lua-WWZppXuaVuAOu7V7xcFNlmOWP7xvYRNO2S1DPiJOJ70mv56jzCTZkgzYo41WntEn0jvVVM_GiRnVZvkLRSwAIRf06GGX9pKxI3y-VjPAntYGmme5KTiih9piYg6x1JGLC4g3vDCR5cunze_LCA0HNAiVKzsHBuE3uwVOzMAYsglscLbsdzD3bi5XqafatTJl5OpvUEn9q5AJCfwsKKnUei9V47HTXZ0htrVpCPVzEW6zQN8s2RI9FMVdzK2MkByk7-4-pAbXtYFkK4sDT0PuRd88q5EhJIBquSwrpbKnj6h9BU3welfzn9bYK5rYfV2EOT0-fa20nTtytD2F_bmLr8mD5srABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAenzLECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwDyBwUQlZvqBqAIihawCALSCDcIkeGAUBABGN8DMgmri4CAgICAqgM6EIBAgMCAgICAqIACqIOAmAFIvf3BOljvyYO5rLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwiRlYS5rLaYAxXBVkcBHfdyNc2IDgS4E-QD2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgo0MzI0MDIzMTU0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAoLJRa0ESCjQzMjQwMjMxNTQYBLIYCRIC4k4YLiIBANAYAcIZAggB&sigh=rFEmhCGLBVA&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.7239.-3&ttr=7277&smc_index=0'
+12-03 03:59:02.781  3206  3206 V Capacitor/AdMob: Notifying listeners for event onRewardedVideoAdLoaded
+12-03 03:59:02.782  3206  3206 D Capacitor/AdMob: No listeners found for event onRewardedVideoAdLoaded
+12-03 03:59:02.877  3206  3206 I Capacitor/Console: File:  - Line 333 - Msg: {"adUnitId":"ca-app-pub-2661743786807698/3521756577"}
+12-03 03:59:02.957  3206  4692 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=sdk_gphone64_x86_64&adid_p=1&format=411x64_as&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=231004600&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoAChyga9mPcJpv99eRF6EtBKW4vKCVJxpgr59fRA4pPN5uTZMOuMPl8NP5Qv1w2OeZx14FNZyfAjUIa1RgQPcMD2J57g8goe1BIMXO-F31x_fy84d_o2UxdFBElQMfN3_cpwd53zKIfmGZQK4O2Vi4eDwbRZVnNYbdkIkM8xlDw62QPHnPsnEw8o1C8TwQ62tT2_Q1qx3daYeCWbckECxziAEdaDVhNQDig_H-zLqI4SGScGiZKKNtWAgUej5mwgugaCJxNrqwWAUdnoV71x009HBbZWT0eUBh-EUSe-lsE1r2mnqiqb031pJGKjiiZKADc29JpM6ahlnMDU77hQGBZhwqAAoDnST5SYWgpkZkyFXt8fTSieyCTePnOmU5IMqOeTNwIUgyDL3kNPdvOvHncC1s_TQtSA2FUdk0FAmqkLLaPONketZyNVMCj5uAYDi3LhPbtcEhgu8fuHij2qlFHaBrPeOFqs16V-5Ob7y9aWCjyjFXi9NXEECq3Ee2bVmFYjMLKJGpQ0j1fxEjPY-aBdyllDVGR4vgRy2fMzjDthAOQOwSDlOvVFAP6mzHOBRyAjTNLBhcsmbS0dcxlRAu94GoH7QIaiPYzot8AkDriH-iFlOZxIaziwpximZI56hhXXd3HEyENAXi35aqwKJ-KAJ-6NOEaAi8S7vZOkozT0ehjBoMSEL0qJzjHPBKyUI-t-qlyXRA&lft=0&vnm=1.1.7&plbs=0&plcs=0&risd=1&u_sd=2.625&request_id=47016891&rafmt=102&target_api=36&carrier=310260&seq_num=3&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&cap=m&u_w=412&u_h=842&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=wi&u_so=p&loeid=44766145%2C318502621&preqs_in_session=2&preqs=2&time_in_session=12250&pcc=0&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=3202513174&gsb=wi&lite=0&app_wp_code=ca-app-pub-2661743786807698&app_code=6339491603&stbg=1&bisch=true&blev=1&canm=false&mv=1801.com.android.vending&heap_free=10559550&heap_max=201326592&heap_total=25358558&wv_count=5&avail_mem_tier=0&avail_proc_tier=0&rdps=5150&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&blob=ABPQqLFcThgWLGaAA7KChV8CJs0tgPkejqe-aoh1DOShU3gj23I6Ml5L2-thG1Epg0MjG5uES654fQzAqDGfalwTAIHumUwy6bha0x-DpcyKRFRNFFEi_Czjzi5A0-4c0zVdOpDqLiensy1mSlNGI74IaQE-1o_9sC4s_xZXVbVbpsI4fwCrLvZZ4D2Y3UI09u91PbzH4VEHVLbZToNorRTS3j4ni11htV2h3DbaICwba905IInyHDwFbtdYB70SmUQkWZeTFkCI-mYfQLzEvgR5JXpGzpUzZWSEvOo8yZ4fhw-94ZwEzZ8cQeT26w&adk=3611977095&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&format=411x64_as&heap_free=10559550&heap_max=201326592&heap_total=25358558&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=2&seq_num=3&target_api=36'
+12-03 03:59:03.420  5093  5093 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:03.427  3206  3206 I Capacitor/Console: File:  - Line 333 - Msg: {"adUnitId":"ca-app-pub-2661743786807698/4324023154"}
+12-03 03:59:03.440  5093  5093 I AndroidRuntime: Using default boot image
+12-03 03:59:03.440  5093  5093 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:03.443   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{c6da675 com.google.android.googlequicksearchbox/10120} BLOCKED
+12-03 03:59:03.443   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{6e5b60a com.google.android.gm/10144} BLOCKED
+12-03 03:59:03.854  5093  5093 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:03.941  3206  3216 I ololo.uberikota: Background young concurrent copying GC freed 171495(7196KB) AllocSpace objects, 40(8080KB) LOS objects, 44% free, 13MB/24MB, paused 209us,24us total 202.121ms
+12-03 03:59:04.460   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{66e8bc7 com.google.android.googlequicksearchbox/10120} BLOCKED
+12-03 03:59:05.549  3206  3206 V Capacitor/AdMob: Notifying listeners for event bannerAdSizeChanged
+12-03 03:59:05.562  3206  3206 V Capacitor/AdMob: Notifying listeners for event bannerAdLoaded
+12-03 03:59:05.562  3206  3206 D Capacitor/AdMob: No listeners found for event bannerAdLoaded
+12-03 03:59:05.581  3206  4780 I CapacitorCookies: Getting cookies at: 'https://pagead2.googlesyndication.com/pagead/interaction/?ai=CmwYdB-kQa4GGDMW-nboPiM_DsAwA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEJqAMByAOKBJgECKoEtQJP0JP6n5awj7TQDjtHVCOWUqOCyLEH1GGTUKRBdVGskR_pRykEorM_nzm9Wp2P31WzzYT6pdtVDdY3t3pq_AQBKy8SZDneKPqLJFSSpO_SFTfCAZM7KnCLYBvwGD-UaPcDo947SqHk7O-NSwcJSObZPzEcM9das4KK--xkUYt_0plCq5s_pRnCEQQGW5U76fxxdSNOfw-e7kORyYGcpQM3LBOGicprQzUCNF_7AU7v9hH5WNt7m0-EflDJvzzVJVb9Xk_xXpPdE1kXq5dvcV_iiJkslZPZgjTNL3HlmxcovmHuz6YiHNoObTEjSczDo528tpRGXjVoWUm1AlWnEiaDl2odAGD0C1sN2p2HZccyTI-zSIAaHyDu9JGSHURksCDelsak3IjFDPS1TDD7cumzUNHh6YLABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAenzLECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwDyBwUQ8JW_BaAIihawCALSCDcIkeGAUBABGN8DMgmri4CAgICAqgM6EIBAgMCAgICAqIACqIOAmAFIvf3BOlj0hui9rLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwi_qui9rLaYAxVFX0cBHYjnEMaIDgS4E-QD2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAAF75ZUESCjMyMDI1MTMxNzQYAbIYCRIC4k4YLiIBANAYAcIZAggB&sigh=XgoxyZRZTA8&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.1513.-3&ttr=1517&smc_index=0'
+12-03 03:59:05.621  3206  3206 V Capacitor/AdMob: Notifying listeners for event bannerAdImpression
+12-03 03:59:05.629  3206  3206 D Capacitor/AdMob: No listeners found for event bannerAdImpression
+12-03 03:59:05.667  3206  3206 I Capacitor/Console: File:  - Line 333 - Msg: {"width":411,"height":64}
+12-03 03:59:05.944  3206  4791 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/pagead/adview?ai=CmwYdB-kQa4GGDMW-nboPiM_DsAwA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEJqAMByAOKBJgECKoEtQJP0JP6n5awj7TQDjtHVCOWUqOCyLEH1GGTUKRBdVGskR_pRykEorM_nzm9Wp2P31WzzYT6pdtVDdY3t3pq_AQBKy8SZDneKPqLJFSSpO_SFTfCAZM7KnCLYBvwGD-UaPcDo947SqHk7O-NSwcJSObZPzEcM9das4KK--xkUYt_0plCq5s_pRnCEQQGW5U76fxxdSNOfw-e7kORyYGcpQM3LBOGicprQzUCNF_7AU7v9hH5WNt7m0-EflDJvzzVJVb9Xk_xXpPdE1kXq5dvcV_iiJkslZPZgjTNL3HlmxcovmHuz6YiHNoObTEjSczDo528tpRGXjVoWUm1AlWnEiaDl2odAGD0C1sN2p2HZccyTI-zSIAaHyDu9JGSHURksCDelsak3IjFDPS1TDD7cumzUNHh6YLABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAenzLECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwDyBwUQ8JW_BaAIihawCALSCDcIkeGAUBABGN8DMgmri4CAgICAqgM6EIBAgMCAgICAqIACqIOAmAFIvf3BOlj0hui9rLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwi_qui9rLaYAxVFX0cBHYjnEMaIDgS4E-QD2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAAF75ZUESCjMyMDI1MTMxNzQYAbIYCRIC4k4YLiIBANAYAcIZAggB&sigh=POHTqBWT56k&cmd=ChtjYS1hcHAtcHViLTI2NjE3NDM3ODY4MDc2OTgQ5AMYAQ&uach_m=%5BUACH%5D&plcmtid=&template_id=484&is=@gw_is@&fis=@gw_fis@&sfis=@gw_sfis@&ms=CoACVgQ_m5kOYWa6BRsix8E_cLgBzpLGisd8QhvzYHmRJ_3Mk51tr7j8b3rncnW1EnXypuzqI2yjeW46xn02sUnWjDvUC1R12ADzAEGip9G5kqS-_XVwQFvsceV37PacalHmOrAfMdYbPX-35SwFsrukL_e03VlPdX7IO-v4Zr9l4TrKNXjwwfsRbMsUMpT44g7nZRnB6rcac6YrpRHiDv3vCR7i-6pkt9uMPAKS_nExyuzcJ-uH9a1ffkuQbjkX51Ie9JFSMKtDDlOLvOcciMY2cqNUtrwCAoVKgibGONVen3N7Xlk5gfu_JwRDb3nEwnUaqlqIEDNmdUIRR0IB2zk--QqAAuH5o23dPekeKEfr0E1ffawA-tm403XCyjBP83oPwsylTRz_sewVFQn9MRt6-GDKlXxp2RJ2EqbDzSLVCHiDxB-Ggx4RopWlPMXHgR_zYyiH_Bz4MrMyosdMJDCOzHmLnWhfTADaZO4MusxclEZR9NvpOHUqjzN8Yed3hJSnnYaqkpnd4rt39Jb-Fx-afUiowDUVM1DPOmtjRClpmdGpveudRv0ezowthvksf_7UyVA1HqXO4HsByjLv1Q2rczEvQkwK5d0B1Tx54HWdJ8o0B07XzKWsLJy99bGIakSKng8a_KFUKjQ2nlysWnV-sVVGwGfpPTdVpIZS7cnYs3B94L4SEM4UDH6wx7pKwpyMVW1HzZ8'
+12-03 03:59:07.276   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{af4ed0c com.google.android.gm/10144} BLOCKED
+12-03 03:59:08.276   483  2294 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{8ccdbb1 com.google.android.settings.intelligence/10107} BLOCKED
+12-03 03:59:09.066   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{32fe3cb com.google.android.settings.intelligence/10107} BLOCKED
+12-03 03:59:09.066   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{ecb542e com.google.android.projection.gearhead/10108} BLOCKED
+12-03 03:59:10.688  5093  5093 D AndroidRuntime: Shutting down VM
+12-03 03:59:14.658  5356  5356 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:14.690  5356  5356 I AndroidRuntime: Using default boot image
+12-03 03:59:14.690  5356  5356 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:15.169  5356  5356 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:17.424  5356  5356 D AndroidRuntime: Shutting down VM
+12-03 03:59:20.990  5549  5549 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:21.031  5549  5549 I AndroidRuntime: Using default boot image
+12-03 03:59:21.031  5549  5549 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:21.359  5549  5549 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:23.433  5203  5203 I HibernationPolicy: android.cameraextensions=Thu Jan 01 00:00:00 UTC 1970, com.google.android.apps.wallpaper.nexus=Thu Jan 01 00:00:00 UTC 1970, com.android.localtransport=Thu Dec 03 03:58:11 UTC 2026, com.google.android.apps.nexuslauncher=Thu Dec 03 03:59:13 UTC 2026, com.google.android.nearby.halfsheet=Thu Jan 01 00:00:00 UTC 1970, com.android.carrierdefaultapp=Thu Jan 01 00:00:00 UTC 1970, com.android.theme.font.notoserifsource=Thu Jan 01 00:00:00 UTC 1970, com.android.proxyhandler=Thu Jan 01 00:00:00 UTC 1970, com.google.android.safetycenter.resources=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.display.cutout.emulation.waterfall=Thu Jan 01 00:00:00 UTC 1970, com.android.intentresolver=Thu Jan 01 00:00:00 UTC 1970, com.google.android.connectivity.resources=Thu Jan 01 00:00:00 UTC 1970, com.android.providers.contacts.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.google.android.feedback=Thu Jan 01 00:00:00 UTC 1970, com.google.android.printservice.recommendation=Thu Jan 01 00:00:00 UTC 1970, com.android.managedprovisioning=Thu Dec 03 03:58:14 UTC 2026, com.android.soundpicker=Thu Jan 01 00:00:00 UTC 1970, com.google.android.documentsui=Thu Dec 03 03:58:30 UTC 2026, com.android.systemui.emulation.pixel_3a_xl=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_6_pro=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_7_pro=Thu Jan 01 00:00:00 UTC 1970, com.google.mainline.telemetry=Thu Jan 01 00:00:00 UTC 1970, com.google.android.systemui.gxoverlay=Thu Jan 01 00:00:00 UTC 1970, com.android.carrierconfig.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.android.emulator.multidisplay=Thu Dec 03 03:58:28 UTC 2026, com.android.providers.partnerbookmarks=Thu Jan 01 00:00:00 UTC 1970, com.android.wallpaper.livepicker=Thu Jan 01 00:00:00 UTC 1970, com.android.providers.telephony.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.android.phone.auto_generated_rro_vendor__=Thu Jan 01 00:00:00 UTC 1970, com.google.mainline.adservices=Thu Jan 01 00:00:00 UTC 1970, com.android.imsserviceentitlement=Thu Jan 01 00:00:00 UTC 1970, com.google.android.sdksetup=Thu Dec 03 03:58:09 UTC 2026, com.android.internal.emulation.pixel_2_xl=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.emulation.pixel_3_xl=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.emulation.pixel_4_xl=Thu Jan 01 00:00:00 UTC 1970, kg.lololo.uberikota=Thu Dec 03 03:58:22 UTC 2026, com.android.storagemanager=Thu Jan 01 00:00:00 UTC 1970, com.android.bookmarkprovider=Thu Jan 01 00:00:00 UTC 1970, com.google.android.overlay.pixelconfigcommon=Thu Jan 01 00:00:00 UTC 1970, com.android.settings=Thu Dec 03 03:58:30 UTC 2026, com.android.systemui.emulation.pixel_3a=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_4a=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_6a=Thu Jan 01 00:00:00 UTC 1970, com.google.android.settings.intelligence=Thu Dec 03 03:59:18 UTC 2026, com.google.android.uwb.resources=Thu Jan 01 00:00:00 UTC 1970, com.android.cts.ctsshim=Thu Jan 01 00:00:00 UTC 1970, com.google.android.wifi.resources=Thu Jan 01 00:00:00 UTC 1970, com.android.remoteprovisioner=Thu Dec 03 03:59:17 UTC 2026, com.google.android.wifi.dialog=Thu Jan 01 00:00:00 UTC 1970, com.android.vpndialogs=Thu Jan 01 00:00:00 UTC 1970, com.google.android.apps.wallpaper=Thu Dec 03 03:58:10 UTC 2026, com.google.android.odad=Thu Jan 01 00:00:00 UTC 1970, com.android.phone=Thu Dec 03 03:58:02 UTC 2026, com.android.shell=Thu Jan 01 00:00:00 UTC 1970, com.android.wallpaperbackup=Thu Jan 01 00:00:00 UTC 1970, com.android.providers.blockednumber=Thu Jan 01 00:00:00 UTC 1970, com.android.settings.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.android.providers.userdictionary=Thu Jan 01 00:00:00 UTC 1970, com.android.emergency=Thu Dec 03 03:59:13 UTC 2026, com.android.internal.systemui.navbar.gestural=Thu Jan 01 00:00:00 UTC 1970, com.android.location.fused=Thu Dec 03 03:58:02 UTC 2026, com.android.systemui=Thu Dec 03 03:5
+12-03 03:59:23.698   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{1a9a03e com.google.android.gm/10144} BLOCKED
+12-03 03:59:24.065  5549  5549 D AndroidRuntime: Shutting down VM
+12-03 03:59:27.361  5675  5675 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:27.391  5675  5675 I AndroidRuntime: Using default boot image
+12-03 03:59:27.391  5675  5675 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:27.812  5675  5675 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:28.652   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{ae759ba com.google.android.gm/10144} BLOCKED
+12-03 03:59:30.078  5675  5675 D AndroidRuntime: Shutting down VM
+12-03 03:59:33.407  5729  5729 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:33.488  5729  5729 I AndroidRuntime: Using default boot image
+12-03 03:59:33.488  5729  5729 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:33.665   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{bda123c com.google.android.as/10117} BLOCKED
+12-03 03:59:34.112  5729  5729 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:34.122  4454  4454 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 03:59:35.099   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{2acfdd7 com.google.android.as/10117} BLOCKED
+12-03 03:59:36.632  5779  5779 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 03:59:36.869  5729  5729 D AndroidRuntime: Shutting down VM
+12-03 03:59:40.498  5874  5874 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:40.545  5874  5874 I AndroidRuntime: Using default boot image
+12-03 03:59:40.546  5874  5874 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:41.009  5874  5874 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:43.043  5874  5874 D AndroidRuntime: Shutting down VM
+12-03 03:59:50.905  5944  5944 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:50.948  5944  5944 I AndroidRuntime: Using default boot image
+12-03 03:59:50.948  5944  5944 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:51.624  5944  5944 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:53.281  5944  5944 D AndroidRuntime: Shutting down VM
+12-03 03:59:56.605  6017  6017 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:56.622  6017  6017 I AndroidRuntime: Using default boot image
+12-03 03:59:56.622  6017  6017 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:56.844  6017  6017 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:00.107  6004  6004 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:00.575  6017  6017 D AndroidRuntime: Shutting down VM
+12-03 04:00:02.972  6062  6062 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:03.945  6123  6123 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:03.987  6123  6123 I AndroidRuntime: Using default boot image
+12-03 04:00:03.987  6123  6123 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:04.670  6123  6123 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:05.233  6149  6149 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:05.578   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{cbef870 com.google.android.googlequicksearchbox/10120} BLOCKED
+12-03 04:00:06.357  6123  6123 D AndroidRuntime: Shutting down VM
+12-03 04:00:06.640  6189  6189 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:07.511  6212  6212 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:08.393  6245  6245 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:08.691   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{e3f30af com.google.android.as/10117} BLOCKED
+12-03 04:00:09.231  6270  6270 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:09.612  6290  6290 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:09.638  6290  6290 I AndroidRuntime: Using default boot image
+12-03 04:00:09.638  6290  6290 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:09.877  6294  6294 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:09.952  6290  6290 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:10.283  6312  6312 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:10.553  6344  6344 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:10.992  6364  6364 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:11.552  6386  6386 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:12.002  6446  6446 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:12.383  3206  3216 I ololo.uberikota: Background young concurrent copying GC freed 212702(8340KB) AllocSpace objects, 31(4764KB) LOS objects, 54% free, 10MB/24MB, paused 60us,18us total 334.165ms
+12-03 04:00:12.396  6463  6463 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:12.729  6480  6480 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:12.954  6498  6498 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:13.533  6290  6290 D AndroidRuntime: Shutting down VM
+12-03 04:00:16.047  3206  6586 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 231818047
+12-03 04:00:16.479   483  2289 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{f60b77f com.google.android.settings.intelligence/10107} BLOCKED
+12-03 04:00:16.681  3206  6544 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=sdk_gphone64_x86_64&adid_p=1&format=411x64_as&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=231004600&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoACkiEa9jb9Jpvov-RF6QNBKW5GKCVYh5gr9_fRA5tPN5uXJMOuNfJ8NL4yv1xyWOZxhohNZzOrjUJanBgQeakD2Jtyg8goM1BIZTi-F2wT_fz8yN_omA1dFBBMQMfN3PcpwfV3zKI0mGZQIYO2Q0YeDwebZVmJKrdkJwE8xhSY62ReHnPsnEU8owWeTwQ7ktT2rCxqx3MTYeDSZ8kETjTiAFMxDVgdSTigqFezLqcbSGTZGyZKbNpWAgB0j5mxi-gaGZRNrv1-AUdiq171kmU9HEPRWT1KWBh-FUae-gtN1r2jt6iqbwT1pISKjiiIQwDcz5ppM-PKlnMHc77hRQtZhwqAAknJALiYILBJulrqVUJ-Q5FivSfUZriqfvsoE5BJmROUTesTBYiG0fl_NBSQ9VWailFEXEuvJaiXWdp6kNdR9GIghQQx38Ademf6yQTGcLupAVTwQw6phtG7VwB0H4bPQAzy4ahRZtykxBAmyI3lY2_O-Mx7dK-kou7G_0oNgfwIyTMxBImyS14qoEu1WKWc2qUnfd5gEf_OHelm_v357vDXxTPeNjq53aSj8p1zuOdTPDt3y8L4xJSJyKRzn6_xCzIyBt28YoZ5YlTsVSEEbM5NpsXCubU7C57TKc89ZwjAw0xp_ZEsJwcaDDnx5vZKg-y7PcrRvBo8cySv4r3pDVYSEGS5DFn2muJLs2qpZWrhR18&lft=0&vnm=1.1.7&ibrr=1&plbs=0&plcs=0&risd=1&u_sd=2.625&request_id=226097989&rafmt=102&target_api=36&carrier=310260&seq_num=4&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&cap=m&u_w=412&u_h=842&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=wi&u_so=p&loeid=44766145%2C318502621&preqs_in_session=3&preqs=3&time_in_session=87620&pcc=0&dload=5225&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=3202513174&gsb=wi&lite=0&app_wp_code=ca-app-pub-2661743786807698&app_code=6339491603&stbg=1&bisch=true&blev=1&canm=false&mv=1801.com.android.vending&heap_free=13286814&heap_max=201326592&heap_total=25358558&wv_count=6&avail_mem_tier=0&avail_proc_tier=0&rdps=5150&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&blob=ABPQqLF_5HuDBMkyFPjBlCBjqUqF30uuTs5ylCTJ8_jKxWWpRUQ4oJrvMkSIS0lLwydF2Ok-239sK3-e9q44h3j6RTqu0q3MexKe81HLsDSxmqnGA3J-w1P0LP09GLUD7fxYmOojCkC0eY-5w8bRPX917SmzK43aBdtsqa_ExEcijmxYDAB-nVYE0cyf-UuPNn_a3v7_GGVz3dNaAXoyMVa8shFHu4qje5xi-EIUQJCe73WFWOSvo9z0EB7F4k6EsycpnVKX2ZbQW__c17rdV7IlejwrEr2IYVl-yUa0aTUeYak2NRsC-86vItE6Hw&adk=3611977095&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&format=411x64_as&heap_free=13286814&heap_max=201326592&heap_total=25358558&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=3&seq_num=4&target_api=36'
+12-03 04:00:16.950  6601  6601 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:17.007  6601  6601 I AndroidRuntime: Using default boot image
+12-03 04:00:17.007  6601  6601 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:17.358  6601  6601 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:18.238  3206  3216 I ololo.uberikota: Background concurrent copying GC freed 146271(5918KB) AllocSpace objects, 55(9296KB) LOS objects, 49% free, 11MB/22MB, paused 22us,27us total 189.067ms
+12-03 04:00:19.016   483   537 I AppsFilter: interaction: PackageSetting{54437bf kg.lololo.uberikota/10174} -> PackageSetting{3cb3752 com.google.android.googlequicksearchbox/10120} BLOCKED
+12-03 04:00:19.582  3206  3206 V Capacitor/AdMob: Notifying listeners for event bannerAdSizeChanged
+12-03 04:00:19.583  3206  3206 V Capacitor/AdMob: Notifying listeners for event bannerAdLoaded
+12-03 04:00:19.583  3206  3206 D Capacitor/AdMob: No listeners found for event bannerAdLoaded
+12-03 04:00:19.592  3206  4780 I CapacitorCookies: Getting cookies at: 'https://pagead2.googlesyndication.com/pagead/interaction/?ai=Cg1adUOkQa_eTOvaOnboP87vk4QoA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEJqAMByAOKBJgECKoEtQJP0FM3ku60e5oGeKyxXCpRBX7mQ8eT-80xV4oCaubCIPGUJQCcidkaPQf8Fflbrgd_iFdykxGxPJJtt_4CwcWastzaDV3UA26X6XUkX0Pbzl93QGiE8xZPNX-cCw1P8ukvRm79nZWvJu-bVuEwRWUnjTn6ZvvMy0FN-m3vz1uLUQM5XCyYzwBkx_tMtD1UyQBNwgXgRwMIcIAgXMLgfclLwrrsS9_AmiXXGd8Dyd-9zBdC9PGr-8Q4ijc8n5aeY4USe-OS99N6tzwEFaA7DxT4DKurhiygLFAHhiPAlGjgtUZvvG_o9oO5StoA80c5BU-015vKpvecvcKf_F9Yyn_3uCkQaVo8lI4mnvnSq2K9pp47jz1ItoW68OQenb-ZighEd0VtERCdBvJ1i9-MDJMhH4oOubHABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAenzLECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwDyBwUQqJWsBaAIihawCALSCDcIkeGAUBABGN8DMgmri4CAgICAqgE6EIBAgMCAgICAqIACqIOAmAFIvf3BOlim3f3grLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwi6gf7grLaYAxV2R0cBHfMdOayIDgS4E-QD2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAAFVhZUESCjMyMDI1MTMxNzQYAbIYCRIC4k4YLiIBANAYAcIZAggB&sigh=NtjjTKCTSNE&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.1427.-3&ttr=1428&smc_index=0'
+12-03 04:00:19.609  3206  3206 V Capacitor/AdMob: Notifying listeners for event bannerAdImpression
+12-03 04:00:19.609  3206  3206 D Capacitor/AdMob: No listeners found for event bannerAdImpression
+12-03 04:00:19.641  3206  4779 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/pagead/adview?ai=Cg1adUOkQa_eTOvaOnboP87vk4QoA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEJqAMByAOKBJgECKoEtQJP0FM3ku60e5oGeKyxXCpRBX7mQ8eT-80xV4oCaubCIPGUJQCcidkaPQf8Fflbrgd_iFdykxGxPJJtt_4CwcWastzaDV3UA26X6XUkX0Pbzl93QGiE8xZPNX-cCw1P8ukvRm79nZWvJu-bVuEwRWUnjTn6ZvvMy0FN-m3vz1uLUQM5XCyYzwBkx_tMtD1UyQBNwgXgRwMIcIAgXMLgfclLwrrsS9_AmiXXGd8Dyd-9zBdC9PGr-8Q4ijc8n5aeY4USe-OS99N6tzwEFaA7DxT4DKurhiygLFAHhiPAlGjgtUZvvG_o9oO5StoA80c5BU-015vKpvecvcKf_F9Yyn_3uCkQaVo8lI4mnvnSq2K9pp47jz1ItoW68OQenb-ZighEd0VtERCdBvJ1i9-MDJMhH4oOubHABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAenzLECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwDyBwUQqJWsBaAIihawCALSCDcIkeGAUBABGN8DMgmri4CAgICAqgE6EIBAgMCAgICAqIACqIOAmAFIvf3BOlim3f3grLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwi6gf7grLaYAxV2R0cBHfMdOayIDgS4E-QD2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAAFVhZUESCjMyMDI1MTMxNzQYAbIYCRIC4k4YLiIBANAYAcIZAggB&sigh=kQMjRYdLa5c&cmd=ChtjYS1hcHAtcHViLTI2NjE3NDM3ODY4MDc2OTgQ5AMYAQ&uach_m=%5BUACH%5D&plcmtid=&template_id=484&is=@gw_is@&fis=@gw_fis@&sfis=@gw_sfis@&ms=CoACBfD6INm5DIYtgjhH82yTglw_zLSZeVKJQXOPHOKcEjIVclye64y9qFO35-FMVezN8xgBNeBV5uR6lttWoHMKtADtQbcdgcKskO5i07Gy7xcn0SE_QK-6aYAnLT49Pq-hO87cVwKwl-IagoFjoSaM1KDI0OrRjfEIKIs7QKTbXdfXXWCRhNvOpvxpgyl8avGeYGVJz9vqNLoLffEUg_X1uGFWLPsIIPvo-tQUaJUEae9_YnFePuT2GzJxO8OOF3zjSGCaxRZBBRvZhZdgwq-4leNXfTStkEJxoEvrdLY2_MRkGUSxfheeo_47ieVRmsL6x7dkHxuZmq5Uk2tUymt5fwqAApjWkYofM7sMm3IeOEzQU7eXHQYZaKK3jQ4E0Rpr9iYFDccVSCVKuqxW2vyR5QBON9yiksu-PHTHA9HbshTMv5gQytydgjNdxnxA2R8pMVYAWTNCuTmzoyCOEex-yRErKtkab8_ugztta4qUr91o3K3GddcbuwBDkfFattDusWL2BAkeBJOqajlBMipFXukEgJDQewYrfutFBTcJuwA2go1ocjc-pl4i_ttjnWKL0RLWlT0c6BiqWvqdkWBSBtjngMpscuATymriOPovFDAbZ46Ge_D0BBrlJQAZaqVvWegq_h56Wo5xHmFZ2upTZal1Z1BRsZ7wU6ANH6hpV-zTn2ASEKsQ5F_7BlSephx3Mms7XoY'
+12-03 04:00:19.673  6601  6601 D AndroidRuntime: Shutting down VM
+12-03 04:00:19.833  3206  3206 I Capacitor/Console: File:  - Line 333 - Msg: {"width":411,"height":64}
+12-03 04:00:22.781  6712  6712 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:22.805  6712  6712 I AndroidRuntime: Using default boot image
+12-03 04:00:22.805  6712  6712 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:22.977  6712  6712 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:26.535  6712  6712 D AndroidRuntime: Shutting down VM
+12-03 04:00:30.599  6763  6763 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:30.817  6781  6781 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:31.150  6798  6798 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:31.407  6815  6815 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:36.127  3206  3206 V Capacitor/AppPlugin: Notifying listeners for event backButton
+12-03 04:00:36.193  3206  3206 I Capacitor/Console: File:  - Line 333 - Msg: {"canGoBack":false}
+12-03 04:00:38.593  6927  6927 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:38.670  6927  6927 I AndroidRuntime: Using default boot image
+12-03 04:00:38.670  6927  6927 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:39.405  6927  6927 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:40.746  6950  6950 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:41.046  6969  6969 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:41.148  6927  6927 D AndroidRuntime: Shutting down VM
+12-03 04:00:41.342  6986  6986 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:41.446  7004  7004 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:42.483  3206  3206 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-03 04:00:42.497  3206  3206 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 125647416, pluginId: AdMob, methodName: hideBanner
+12-03 04:00:42.497  3206  3206 V Capacitor: callback: 125647416, pluginId: AdMob, methodName: hideBanner, methodData: {}
+12-03 04:00:42.532  3206  3206 V Capacitor/AdMob: Notifying listeners for event bannerAdSizeChanged
+12-03 04:00:42.789  3206  3206 I Capacitor/Console: File:  - Line 333 - Msg: {"width":0,"height":0}
+12-03 04:00:43.296  3206  3206 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-03 04:00:45.373  7073  7073 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:45.631  7103  7103 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:45.679  7103  7103 I AndroidRuntime: Using default boot image
+12-03 04:00:45.679  7103  7103 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:45.683  7090  7090 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:45.850  7110  7110 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:46.071  7128  7128 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:00:46.342  7103  7103 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:50.300  7103  7103 D AndroidRuntime: Shutting down VM
+12-03 04:00:53.665  7189  7189 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:53.668  7189  7189 I AndroidRuntime: Using default boot image
+12-03 04:00:53.669  7189  7189 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:54.115  7189  7189 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:57.726  7189  7189 D AndroidRuntime: Shutting down VM
+12-03 04:01:01.415  7300  7300 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:01.468  7300  7300 I AndroidRuntime: Using default boot image
+12-03 04:01:01.468  7300  7300 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:02.196  7300  7300 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:06.510  7300  7300 D AndroidRuntime: Shutting down VM
+12-03 04:01:09.893  7589  7589 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:09.898  7589  7589 I AndroidRuntime: Using default boot image
+12-03 04:01:09.898  7589  7589 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:10.234  7589  7589 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:13.964  7589  7589 D AndroidRuntime: Shutting down VM
+12-03 04:01:16.977  7657  7657 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:16.987  7657  7657 I AndroidRuntime: Using default boot image
+12-03 04:01:16.987  7657  7657 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:17.182  7657  7657 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:19.692  7657  7657 D AndroidRuntime: Shutting down VM
+12-03 04:01:22.643  7690  7690 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:22.646  7690  7690 I AndroidRuntime: Using default boot image
+12-03 04:01:22.646  7690  7690 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:22.995  7690  7690 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:26.661  7690  7690 D AndroidRuntime: Shutting down VM
+12-03 04:01:31.768  7753  7753 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:31.776  7753  7753 I AndroidRuntime: Using default boot image
+12-03 04:01:31.780  7753  7753 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:31.958  7753  7753 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:35.094  7753  7753 D AndroidRuntime: Shutting down VM
+12-03 04:01:38.551  7822  7822 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:01:39.277  7843  7843 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:01:39.390  7866  7866 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:01:39.883  7884  7884 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:01:41.780  3206  3206 V Capacitor/AppPlugin: Notifying listeners for event backButton
+12-03 04:01:41.888  3206  3206 I Capacitor/Console: File:  - Line 333 - Msg: {"canGoBack":false}
+12-03 04:01:44.242  7914  7914 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:44.295  7914  7914 I AndroidRuntime: Using default boot image
+12-03 04:01:44.295  7914  7914 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:45.206  7914  7914 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:49.001  7914  7914 D AndroidRuntime: Shutting down VM
+12-03 04:01:55.757  8091  8091 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:01:56.445  8110  8110 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:01:56.616  3206  3206 V Capacitor/AppPlugin: Notifying listeners for event backButton
+12-03 04:01:56.710  3206  3206 I Capacitor/Console: File:  - Line 333 - Msg: {"canGoBack":false}
+12-03 04:01:56.816  8134  8134 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 04:01:58.944  8165  8165 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:58.980  8165  8165 I AndroidRuntime: Using default boot image
+12-03 04:01:58.980  8165  8165 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:59.904  8165  8165 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:02:02.740  8165  8165 D AndroidRuntime: Shutting down VM
