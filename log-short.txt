@@ -1,0 +1,330 @@
+12-03 03:57:25.969  1921  1960 V BackupManagerService: restoreAtInstall pkg=kg.lololo.uberikota token=1 restoreSet=0
+12-03 03:57:29.280  3290  3290 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:57:29.594  3290  3290 I AndroidRuntime: Using default boot image
+12-03 03:57:29.594  3290  3290 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:57:29.999  3290  3290 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-03 03:57:30.007  3290  3290 W Monkey  : args: [-p, kg.lololo.uberikota, -c, android.intent.category.LAUNCHER, 1]
+12-03 03:57:30.010  3290  3290 W Monkey  :  arg: "kg.lololo.uberikota"
+12-03 03:57:30.010  3290  3290 W Monkey  : data="kg.lololo.uberikota"
+12-03 03:57:30.199  1921  3133 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=kg.lololo.uberikota/.MainActivity} from uid 2000
+12-03 03:57:30.290  1921  1948 I ActivityManager: Start proc 3475:kg.lololo.uberikota/u0a146 for activity {kg.lololo.uberikota/kg.lololo.uberikota.MainActivity}
+12-03 03:57:30.377  3290  3290 I AndroidRuntime: VM exiting with result code 0.
+12-03 03:57:32.338  3475  3475 E chromium: [ERROR:filesystem_posix.cc(89)] stat /data/user/0/kg.lololo.uberikota/cache/WebView/Crashpad: No such file or directory (2)
+12-03 03:57:32.338  3475  3475 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/kg.lololo.uberikota/cache/WebView/Crashpad: No such file or directory (2)
+12-03 03:57:32.417  1921  1948 I ActivityManager: Start proc 3721:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0ai9000 for  {kg.lololo.uberikota/org.chromium.content.app.SandboxedProcessService0}
+12-03 03:57:33.673  3475  3475 D Capacitor: Starting BridgeActivity
+12-03 03:57:33.726  3475  3475 D Capacitor: Registering plugin instance: CapacitorCookies
+12-03 03:57:33.735  3475  3475 D Capacitor: Registering plugin instance: WebView
+12-03 03:57:33.750  3475  3475 D Capacitor: Registering plugin instance: CapacitorHttp
+12-03 03:57:33.752  3475  3475 D Capacitor: Registering plugin instance: SystemBars
+12-03 03:57:33.758  3475  3475 D Capacitor: Registering plugin instance: AdMob
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: Native UI channel unavailable; retaining native tracking
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: java.lang.UnsupportedOperationException: WebView message listeners are required
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at io.github.webview_native_ui.engine.NativeUIProjection$Companion.install(NativeUIProjection.kt:134)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at io.github.webview_native_ui.engine.NativeUIProjection$Companion.install$default(NativeUIProjection.kt:102)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at io.github.webview_native_ui.engine.NativeUIProjection$Companion.install(Unknown Source:7)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at io.github.webview_native_ui.engine.NativeUIProjection.install(Unknown Source:2)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.getcapacitor.community.admob.AdMob.load(AdMob.java:88)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.getcapacitor.PluginHandle.loadInstance(PluginHandle.java:115)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.getcapacitor.PluginHandle.load(PluginHandle.java:105)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.getcapacitor.PluginHandle.<init>(PluginHandle.java:65)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.getcapacitor.Bridge.registerPlugin(Bridge.java:711)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.getcapacitor.Bridge.registerAllPlugins(Bridge.java:667)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.getcapacitor.Bridge.<init>(Bridge.java:231)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.getcapacitor.Bridge.<init>(Unknown Source:0)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.getcapacitor.Bridge$Builder.create(Bridge.java:1611)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.getcapacitor.BridgeActivity.load(BridgeActivity.java:48)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.getcapacitor.BridgeActivity.onCreate(BridgeActivity.java:42)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at kg.lololo.uberikota.MainActivity.onCreate(MainActivity.java:11)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.app.Activity.performCreate(Activity.java:7802)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.app.Activity.performCreate(Activity.java:7791)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1299)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3245)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3409)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:83)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2016)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.os.Looper.loop(Looper.java:214)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at android.app.ActivityThread.main(ActivityThread.java:7356)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at java.lang.reflect.Method.invoke(Native Method)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-03 03:57:33.934  3475  3475 W Capacitor/AdMob: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+12-03 03:57:33.940  3475  3475 D Capacitor: Registering plugin instance: App
+12-03 03:57:33.965  3475  3475 W Capacitor: Unable to read file at path public/plugins
+12-03 03:57:33.968  3475  3475 D Capacitor: Loading app at https://localhost
+12-03 03:57:34.189  3475  3735 D Capacitor: Handling local request: https://localhost/
+12-03 03:57:34.225  3475  3475 D Capacitor: App started
+12-03 03:57:34.226  3475  3475 D Capacitor/AppPlugin: Firing change: true
+12-03 03:57:34.226  3475  3475 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-03 03:57:34.226  3475  3475 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-03 03:57:34.226  3475  3475 D Capacitor: App resumed
+12-03 03:57:37.460  3475  3827 I chatty  : uid=10146(kg.lololo.uberikota) Chrome_InProcGp identical 2 lines
+12-03 03:57:31.590  3475  3475 W RenderThread: type=1400 audit(0.0:28): avc: denied { write } for name="property_service" dev="tmpfs" ino=283 scontext=u:r:untrusted_app:s0:c146,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=kg.lololo.uberikota
+12-03 03:57:38.584  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 352 - Msg: [object Object]
+12-03 03:57:38.609  3475  3959 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 93311423, pluginId: App, methodName: addListener
+12-03 03:57:38.610  3475  3959 V Capacitor: callback: 93311423, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-03 03:57:38.614  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 352 - Msg: [object Object]
+12-03 03:57:38.624  3475  3959 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 93311424, pluginId: App, methodName: addListener
+12-03 03:57:38.624  3475  3959 V Capacitor: callback: 93311424, pluginId: App, methodName: addListener, methodData: {"eventName":"pause"}
+12-03 03:57:39.367  3475  4105 D ProfileInstaller: Installing profile for kg.lololo.uberikota
+12-03 03:57:40.929  1921  2747 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kg.lololo.uberikota flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-03 03:57:40.929  1921  1947 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kg.lololo.uberikota flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-03 03:57:40.929  1921  1947 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kg.lololo.uberikota flg=0x4000010 (has extras) } to com.google.android.apps.enterprise.dmagent/.AppUpdateReceiver
+12-03 03:57:40.929  1921  1947 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kg.lololo.uberikota flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-03 03:57:40.930  1921  1947 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kg.lololo.uberikota flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-03 03:57:40.930  1921  1947 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kg.lololo.uberikota flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-03 03:57:40.930  1921  1947 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kg.lololo.uberikota flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-03 03:57:40.930  1921  1947 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kg.lololo.uberikota flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-03 03:57:43.780  3475  3959 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 93311425, pluginId: AdMob, methodName: initialize
+12-03 03:57:43.780  3475  3959 V Capacitor: callback: 93311425, pluginId: AdMob, methodName: initialize, methodData: {"initializeForTesting":false}
+12-03 03:57:43.915  1921  1946 I ActivityTaskManager: Displayed kg.lololo.uberikota/.MainActivity: +4s546ms
+12-03 03:57:43.992  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 352 - Msg: [object Object]
+12-03 03:57:47.079  2325  4058 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kg.lololo.uberikota flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-03 03:57:47.995  2325  4058 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://Kd6hinh2fgzHMKlNG_NfZ80bAVJIs3CTOmG2SuSgmRDkKFGuGbBNPiQ4V3jJ-CxHn5t1wx7CpfSISDi7T0FLIw==@kg.lololo.uberikota/ was not found. Marking affiliation data as stale...
+12-03 03:57:48.814  2064  3810 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kg.lololo.uberikota flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-03 03:57:48.819  2064  4069 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kg.lololo.uberikota flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-03 03:57:50.990  3475  3737 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-03 03:57:51.076  3475  3959 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 93311426, pluginId: AdMob, methodName: requestConsentInfo
+12-03 03:57:51.076  3475  3959 V Capacitor: callback: 93311426, pluginId: AdMob, methodName: requestConsentInfo, methodData: {}
+12-03 03:57:51.125  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: undefined
+12-03 03:57:51.126  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 352 - Msg: [object Object]
+12-03 03:57:51.406  3475  4403 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 212800000 but found 202414023
+12-03 03:57:51.841  3475  4408 I CapacitorCookies: Getting cookies at: 'https://fundingchoicesmessages.google.com/a/consent'
+12-03 03:57:52.786  3475  4404 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 212800000 but found 202414023
+12-03 03:57:53.058  3475  3475 D Capacitor: Sending plugin error: {"save":false,"callbackId":"93311426","pluginId":"AdMob","methodName":"requestConsentInfo","success":false,"error":{"message":"Publisher misconfiguration: Failed to read publisher's account configuration; no form(s) configured for the input app ID. Verify that you have configured one or more forms for this application and try again. Received app ID: `ca-app-pub-2661743786807698~6339491603`."}}
+12-03 03:57:53.250  3475  3959 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 93311427, pluginId: AdMob, methodName: addListener
+12-03 03:57:53.250  3475  3959 V Capacitor: callback: 93311427, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"bannerAdSizeChanged"}
+12-03 03:57:53.255  3475  3959 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 93311428, pluginId: AdMob, methodName: prepareInterstitial
+12-03 03:57:53.255  3475  3959 V Capacitor: callback: 93311428, pluginId: AdMob, methodName: prepareInterstitial, methodData: {"adId":"ca-app-pub-2661743786807698\/3521756577","isTesting":false}
+12-03 03:57:53.263  3475  3959 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 93311429, pluginId: AdMob, methodName: prepareRewardVideoAd
+12-03 03:57:53.263  3475  3959 V Capacitor: callback: 93311429, pluginId: AdMob, methodName: prepareRewardVideoAd, methodData: {"adId":"ca-app-pub-2661743786807698\/4324023154","isTesting":false}
+12-03 03:57:53.320  3475  3475 E Capacitor/Console: File: https://localhost/ - Line 333 - Msg: [object Object]
+12-03 03:57:53.321  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 352 - Msg: [object Object]
+12-03 03:57:53.321  3475  3475 I chatty  : uid=10146(kg.lololo.uberikota) identical 1 line
+12-03 03:57:53.321  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 352 - Msg: [object Object]
+12-03 03:57:54.599  2064  3102 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:kg.lololo.uberikota flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-03 03:57:54.865  3475  4457 D zzbcg   : File /data/user/0/kg.lololo.uberikota/cache/1762298034389.dex not found. No need for deletion
+12-03 03:57:57.591  4527  4527 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:57:57.643  4527  4527 I AndroidRuntime: Using default boot image
+12-03 03:57:57.644  4527  4527 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:57:58.040  3475  4565 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 202414023
+12-03 03:57:58.771  4527  4527 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:57:59.240  3475  4600 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 202414023
+12-03 03:58:01.493  4527  4527 D AndroidRuntime: Shutting down VM
+12-03 03:58:04.918  4689  4689 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:04.929  4689  4689 I AndroidRuntime: Using default boot image
+12-03 03:58:04.929  4689  4689 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:58:05.916  4689  4689 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:06.267  3475  4457 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=Android%20SDK%20built%20for%20x86_64&adid_p=0&format=interstitial_mb&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=21400&ev=25.4.0&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoACgiEZ9i39AZvYpdBF4B92KQZTDSVhlokrxvLSA6NfFpudJcSuH-F-NJwomFxaVeVxv5ltZyq5u0JSiRwQMLM32JtqtsgAK0dIfjePFzQV_Pye0NzouQlZFDlYVsfGxtYpwPJDzIA3qGZ5M5a2cEINDy6BdVnrLbRkDAspxnyR_WQFA2fs_Ew9oz6cWARbnvX29SF-x3EfZuCRaegELC3BACE3GVhOXD6g2UuBLq4FWmTYDyJKL8JRAmh2q5myn-4aC5FKroZzEUdAvUn14XULHHDYfD0RTBt-fFmp-llFwL3Ku7mqJxT0pLyWuiiSWBLc9Zp-M8DEhnNuYqjhBABLhwqAAibM30RQKpKNLZwrYmD1J9AwskcWYsSPBUs2xVV1-u0mitF19YfprktW6yLbN47_hsQ6U0FQUOHPcN_et-sGZl-OvakFG5aR7RlxU_XcMyRGUKxlU9kXZympnrAWkYaAEPhYy27LmAICaR-AzlwMUT4JAV1TgQ6ZoFDPLVOiwhFPqyB8MwDMV5rB2HY0LY1XxuB3d6lvdMUrDDp0eUDxZGI8dVob7newIy2e1F2-my6p6yzwCUMJV6lnwy0HOdAYNsOL9UFQDk_JHDMAdO830_EYJbJW8OeynxPIKY5oREbto3Ey62Vo3Urj96JtRPXos2QwwH9gXZrwSqRU94AXusISEGh4PFhvRnEH8w02RWH-5n0&lft=0&vnm=1.1.7&plbs=0&plcs=0&risd=1&u_sd=3&request_id=1929606783&target_api=36&carrier=310260&seq_num=1&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&u_w=360&u_h=592&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=wi&u_so=p&loeid=44766145%2C318502621&preqs_in_session=0&preqs=0&time_in_session=0&pcc=0&sst=1796270280000&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=3521756577&gsb=wi&lite=0&app_wp_code=ca-app-pub-2661743786807698&app_code=6339491603&num_ads=1&vpt=8&vfmt=18&vst=0&sdkv=o.262180000.262180000.0&sdmax=0&dmax=1&sdki=3c4d&stbg=1&bisch=true&blev=1&canm=false&mv=1801.com.android.vending&heap_free=4967439&heap_max=536870912&heap_total=10132255&wv_count=1&avail_mem_tier=0&avail_proc_tier=0&rdps=5700&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&rdidl=36&idtypel=4&blob=ABPQqLEBtBakeNlaOQVj2spl7FP9H6N9w_zES84_fWeWFWlOw9lRh3r2ImaXpQlLZN_mjSIseReTkTBIVxkx454Eq1sT9UymXCB5qZbKC2TE5Jp1pLZRG3Z-CLBrcvl_F76wsdf9aVdsMAhcGZ3fInS3CFESDnTmLLPzgO6unGBPrbg-8QDlpOdqNhptie9uhpjluiZ5sr_UhzvqEDlQ9R2KUEpcnEFQomGKH9QxVPbRkLknOM-KbO5JqI2EPAvengTpoMFpaE8w5suoEC4xyMk7Ciln0LVwzeyXmcndR2JqnwnYPL7KR4QKC8eqctsZaV96l4CAXqyCCzenhB550PNTUflp2HX6U9EGSr6Sh8I3uoXy0fmZC7vdjfxGTLijyOvHW6IJQTGJQ0bRUNc&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&format=interstitial_mb&heap_free=4967439&heap_max=536870912&heap_total=10132255&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=0&seq_num=1&target_api=36'
+12-03 03:58:06.350  3475  4390 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=Android%20SDK%20built%20for%20x86_64&adid_p=0&format=interstitial_mb&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=21400&ev=25.4.0&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoAChCoZ9ivSAZvcr9BF4hB2KQd7DSVilokrxNHSA6NZFpubJMSuGu9-NJ8NmFxdduVxv5ltZy2Uu0JShhwQNJQ32J1stsgAIUdIeTuPFzU8_Pyf-tzougBZFDt3VsfEyNYpw9BDzIMXqGZ5Ppa2dGcNDy2KdVnvLbRkCQspxnm2_WQGA2fs_0o9ozm2WARalPX29AF-x3YXZuCVbugEKgLBACUWGVhNXz6g3WGBLqkkWmTfDCJKK8xRAm5Uq5mym-4aC5hKroZTEUdHtEn15FgLHHXefD0XRxt-eFmp-llKwL3MkbmqJxn0pLqTuiiQcBLc8Jh-M8XuhnNpQ6jhAyVLhwqAAnmpNQ7kLBfMLci7NvxdIqXPySo2xDO6Y3RhogK9Pt8Yc6HzmOXdhmwpOyfcWPNUBs02pHnzVjx0lEmHSv8cFM_PBVnrn29tE0rc9rn0rqrY8yu3N_p8y8zQtG00V4I8TmoTb-05swc1vyIXgMDfy0XkGycJmeSJC_tTcN39D8yHxkBbL3w0GNCA-P1Zyq7HPaRWjm7FE7dSw13rHD4XzJBmFyLZJnXyDX0DQI4IEEsX-FuoKGG3Noke3PxhIEXmEUumj1E0A5XVpmKpLNdpsoJAun4tejSjlQNdTd-QB8UXoKXibBGiX_ilutpouddBWAgEhHGsUF7-47r77x1JDPASENRkPSK6Th9BWwFh_hJJg2Y&lft=0&vnm=1.1.7&plbs=0&plcs=0&risd=1&u_sd=3&request_id=1748798488&target_api=36&carrier=310260&seq_num=2&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&u_w=360&u_h=592&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=wi&u_so=p&rbv=1&loeid=44766145%2C318502621&preqs_in_session=1&preqs=1&time_in_session=1320&pcc=0&sst=1796270280000&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=4324023154&gsb=wi&lite=0&app_wp_code=ca-app-pub-2661743786807698&app_code=6339491603&num_ads=1&vpt=8&vfmt=18&vst=0&sdkv=o.262180000.262180000.0&sdmax=0&dmax=1&sdki=3c4d&stbg=1&bisch=true&blev=1&canm=false&mv=1801.com.android.vending&heap_free=4067487&heap_max=536870912&heap_total=10132255&wv_count=1&avail_mem_tier=0&avail_proc_tier=0&rdps=5700&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&rdidl=36&idtypel=4&blob=ABPQqLGRDu6y_hyGsxyYoMh_gqmPoN4oHAUbW7Mm0VpNoxrF_E6r1kknLBTplprCC3vcKpT1GmSX6Od96EvXXC5lODeBHiHbgNwa8uEuA7xMs1dbiJnFqZ1ktHs95FtiKxefCJ3Zpdu2AgSf1qdRCITPfMPX_aa2tg7uXEJqbOA0L5CrAQAzkqc0GdFTwmvVhX3Qbe9aog7gK4C0XUyPcm_qafdavVqL7pMuVVz262pO4Gt7ngTwD2ulBtUDKLWqtPqMgCeoaKAmJYVfrWzjedfXL2THMM3zKYXGpXTyj2u8jtc5mzgpzcvnahhx0zvHh3cO9JdooLjlG5vNoepmPdDM8ZdNwLf2Uj-E13dSQ0wFPkkMk2kZEPtHyIZm7i5C8895FLQLz_szW_YQscM&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&format=interstitial_mb&heap_free=4067487&heap_max=536870912&heap_total=10132255&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=1&seq_num=2&target_api=36'
+12-03 03:58:08.516  4689  4689 D AndroidRuntime: Shutting down VM
+12-03 03:58:10.001  4862  4862 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:10.047  4862  4862 I AndroidRuntime: Using default boot image
+12-03 03:58:10.047  4862  4862 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:58:11.086  4862  4862 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 03:58:11.147  4862  4862 D AndroidRuntime: Shutting down VM
+12-03 03:58:12.088  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 352 - Msg: [object Object]
+12-03 03:58:12.089  3475  3959 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 93311430, pluginId: AdMob, methodName: showBanner
+12-03 03:58:12.089  3475  3959 V Capacitor: callback: 93311430, pluginId: AdMob, methodName: showBanner, methodData: {"adId":"ca-app-pub-2661743786807698\/3202513174","adSize":"ADAPTIVE_BANNER","position":"BOTTOM_CENTER","margin":0,"isTesting":false}
+12-03 03:58:12.115  3475  3475 D Capacitor/AdMob|BannerExecutor: Ad ID: ca-app-pub-2661743786807698/3202513174
+12-03 03:58:13.241  3475  5014 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 202414023
+12-03 03:58:13.491  1921  4953 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/kg.lololo.uberikota-lrsZP2Dg73ZpELhWCE5nxQ==/base.apk pkg=kg.lololo.uberikota isa=x86_64 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/kg.lololo.uberikota-lrsZP2Dg73ZpELhWCE5nxQ==/oat classLoaderContext=PCL[]
+12-03 03:58:13.495  1759  2001 V installd: DexInv: --- BEGIN '/data/app/kg.lololo.uberikota-lrsZP2Dg73ZpELhWCE5nxQ==/base.apk' ---
+12-03 03:58:14.425  5043  5043 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --debuggable --classpath-dir=/data/app/kg.lololo.uberikota-lrsZP2Dg73ZpELhWCE5nxQ== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-03 03:58:14.829  5095  5095 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:14.868  5095  5095 I AndroidRuntime: Using default boot image
+12-03 03:58:14.868  5095  5095 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:58:15.628  5095  5095 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:16.556  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: undefined
+12-03 03:58:17.559  3475  4394 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=Android%20SDK%20built%20for%20x86_64&adid_p=0&format=360x56_as&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=21400&ev=25.4.0&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoACkiAZ9j3oAZvIpdBF4At2KQZCDSVxh4kr1uPSA7NaFpudNcSuH_R-NJwsmFxaVOVxr4htZzq8u0JSnBwQMLc32JtvtsgAOkdIbiOPFyQV_Pye0dzouRlZFDldVsfG09YpwONDzIA3qGZ5J5a2YFcNDy6QdVnrPbRkDAopxnyV_WQVA2fs_Eg9oy6dWARbnvX25TB-x3EfZuCRfOgELDjBADE3GVheTD6gyVuBLq4EWmTYDyJKL9dRAmh2q5mymu4aG4BKrpZyEUdAvUn18WALHGDcfD0BTRt-fEip-klBwL3Ku7mqJwH0pKyDuiiCWRLc5Yp-M8DVhnNuYqjhBARLhwqAArUPwpzgK5P9daA_iCy-tfl77GIdVts5CBLLemhxVPDDld3CJP6ws44dHUvqrfhj_pq3rKoFi86WrdKtJoh3n1dzJ8tgh6k2X2wRPCXazcgIjyOdi3Q8XI_taqU26FfAfOmWVkwA8Ul8T38jTPJOUe8uxCT7LLGxTq0WLOjgHZOY6WosH2LGSgmu3Yt5LjnnPTs2Ir6l3WUOdVB_cYOU1qG5sZ7s6l_e-_MhJop_CoT6SuBbqAnVOTaNCtEotaBRY31r0LK6HZoFfEE1a_wsxBn2dcJmmp9grJ4P9CAbHxrsRiuz_aYzs1Xiyz2fZf2bZ-0XkWW-uY8vhkZ7tEGJqMISEDVKpWGO_GMm71wQAhA8m1o&lft=0&vnm=1.1.7&plbs=0&plcs=0&risd=1&u_sd=3&request_id=1635342712&rafmt=102&target_api=36&carrier=310260&seq_num=3&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&u_w=360&u_h=592&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=wi&u_so=p&loeid=44766145%2C318502621&preqs_in_session=2&preqs=2&time_in_session=15400&pcc=0&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=3202513174&gsb=wi&lite=0&app_wp_code=ca-app-pub-2661743786807698&app_code=6339491603&stbg=1&bisch=true&blev=1&canm=false&mv=1801.com.android.vending&heap_free=4730240&heap_max=536870912&heap_total=15627608&wv_count=5&avail_mem_tier=0&avail_proc_tier=0&rdps=5700&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&blob=ABPQqLFLzzH4IvPxjBmIDeP_XhvzQMUZw1VMe211DA0rEPpMcz9qQiwelbwpDpkPzSjFGnL57Yk5ONrC7URZHwDpNdy0OwSAHvMTwE6IQGOPpqGLo4df3atT5HN2BnkCv1gDXeKuC_FbMv_J-BBVkLjkn2FncfbrauZrYX8YjvzmIx9wHADjPQyeY__Sq2Ybs2Z0SFqT5w2C6vMkocBw4s_t28bD6CcZVg3jNUzgPWN-Ql9N3HGG0eEhFiHxHw1dnooJYDODIntdcoWV0wMYQGIkN9SNhV7gSIFKSJJJqtdB16oroErVz3CHNQcHpw&adk=1264992650&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&format=360x56_as&heap_free=4730240&heap_max=536870912&heap_total=15627608&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=2&seq_num=3&target_api=36'
+12-03 03:58:18.788  5095  5095 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@925c; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(0, 1776 - 0, 1776); packageName: kg.lololo.uberikota; className: android.widget.RelativeLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-03 03:58:18.799  5095  5095 D AndroidRuntime: Shutting down VM
+12-03 03:58:19.816  3475  5177 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_interstitial.js'
+12-03 03:58:21.477  5199  5199 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:21.478  5199  5199 I AndroidRuntime: Using default boot image
+12-03 03:58:21.478  5199  5199 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:58:21.857  5199  5199 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:23.177  5199  5199 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9262; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(0, 1776 - 0, 1776); packageName: kg.lololo.uberikota; className: android.widget.RelativeLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-03 03:58:23.218  5199  5199 D AndroidRuntime: Shutting down VM
+12-03 03:58:24.143  3475  4765 I CapacitorCookies: Getting cookies at: 'https://pagead2.googlesyndication.com/pagead/interaction/?ai=C6r03zugQa5CPJuCDnboP2PiXqQoA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEBqAMByAOKBJgECKoEvgJP0Gswhd_HWPnxV_OX7tykVCmluTc7aZXc6iZ2hKrcj5D7XmbzkzKJr6EONZpLujRhKvwMH2VryOHAbps94JqIdSy-WolIgrHrvOtGZbz_EflliZurAH3IG3wW0JUECH3qqbBC5Z97VeCT59_MTSNfsM15tKEG2IAqX_Y7iKHXPV1_mJbUNQidwMxqbQNIHY2EgG_rpeDTZO4dyFTrfJcg5Poxb9e8A0ldMmkgKKcB45xlZPk1-V9iBk3pDvSxH6ItVXJzSXT93iI8BE2Sx2a1qeMvq4Te64xFKO15b7FBj8ZTdzJZG6Nnl_EyvuZ2O9rrcIpr2VjnQ5JeZF0mMsQx0bhMUa-MLjf3krZ-zuYfPMgRHjyfXwlgrd6y3prQNpCgZT8-qdUNCP-5UY2T8MZNpZnHBGNK7XpbMxwt85bABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwHyBwUQ7uHLAqAIihawCALSCDcIkeGAUBABGN8DMgmri4CAgICAqgE6EIBAgMCAgICAqIACqIOAmAFIvf3BOljV_uqirLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwibs-uirLaYAxXgQUcBHVj8JaWIDgS4E5on2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgo0MzI0MDIzMTU0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAgDu8VEESCjQzMjQwMjMxNTQYBLIYCRIC4k4YLiIBANAYAcIZAggB&sigh=t0dg6bn2od8&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.15065.-3&ttr=0&smc_index=0'
+12-03 03:58:24.167  3475  3475 V Capacitor/AdMob: Notifying listeners for event onRewardedVideoAdLoaded
+12-03 03:58:24.167  3475  3475 D Capacitor/AdMob: No listeners found for event onRewardedVideoAdLoaded
+12-03 03:58:24.840  3475  3475 V Capacitor/AdMob: Notifying listeners for event bannerAdSizeChanged
+12-03 03:58:24.840  3475  3475 V Capacitor/AdMob: Notifying listeners for event bannerAdLoaded
+12-03 03:58:24.840  3475  3475 D Capacitor/AdMob: No listeners found for event bannerAdLoaded
+12-03 03:58:24.847  3475  4788 I CapacitorCookies: Getting cookies at: 'https://pagead2.googlesyndication.com/pagead/interaction/?ai=CQxSB2egQa4CoI7K8nboP5a-nwAoA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEJqAMByAOKBJgECKoEtQJP0AukkHBgyD3ZXVF1u-r7IetCFZmeA5baCnwB055EHhrQ7rP5J0bxJ1Rt_d1Ib5iwLaCQCpQyQmqF652xRM4ou1_heJL5M3jmEt5hrmMqG1-FH2NB3PoVe2kmW4_LCJQE2uIRtuz7ygO5ZwxkakOPval3F-XZqFu7kuYQnuFdKosJ-9_iQilZLjls4I1APTR7Wq48ZICMv8bMGPoJxN-wkSMiEejXWhVqUbzlFiOuAglhaKFzLytYuOK41aF68kPW6KBE6PDSYKFmimk4VHhEvV-1L8AHki5i4PKTlAYHWPdDLq_52_zR28pWRNOfUtbyG29gAm_IHa5H5s1QeXe1awpbK_xN45ZP6SWSVQQvvoqfWt3o64Y3qQzVrCcMb-leZzaj4bFI5DigWFC3zEcXTeS30ITABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwDyBwUQ1-P-A6AIihawCALSCDcIleGAUBABGN8DMgmry4CAgICAqgE6EMBAgMCAgICAqIACqIOAmAFIvf3BOlir0YeorLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwi4_YeorLaYAxUyXkcBHeXXCaiIDgS4E-QD2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAwHXsX0ESCjMyMDI1MTMxNzQYAbIYCRIC4k4YLiIBANAYAcIZAggB&sigh=_cJmMsRC0KA&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.6132.-3&ttr=6135&smc_index=0'
+12-03 03:58:24.878  3475  3475 V Capacitor/AdMob: Notifying listeners for event bannerAdImpression
+12-03 03:58:24.878  3475  3475 D Capacitor/AdMob: No listeners found for event bannerAdImpression
+12-03 03:58:25.051  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"adUnitId":"ca-app-pub-2661743786807698/4324023154"}
+12-03 03:58:25.348  3475  4765 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/pagead/adview?ai=CQxSB2egQa4CoI7K8nboP5a-nwAoA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEJqAMByAOKBJgECKoEtQJP0AukkHBgyD3ZXVF1u-r7IetCFZmeA5baCnwB055EHhrQ7rP5J0bxJ1Rt_d1Ib5iwLaCQCpQyQmqF652xRM4ou1_heJL5M3jmEt5hrmMqG1-FH2NB3PoVe2kmW4_LCJQE2uIRtuz7ygO5ZwxkakOPval3F-XZqFu7kuYQnuFdKosJ-9_iQilZLjls4I1APTR7Wq48ZICMv8bMGPoJxN-wkSMiEejXWhVqUbzlFiOuAglhaKFzLytYuOK41aF68kPW6KBE6PDSYKFmimk4VHhEvV-1L8AHki5i4PKTlAYHWPdDLq_52_zR28pWRNOfUtbyG29gAm_IHa5H5s1QeXe1awpbK_xN45ZP6SWSVQQvvoqfWt3o64Y3qQzVrCcMb-leZzaj4bFI5DigWFC3zEcXTeS30ITABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwDyBwUQ1-P-A6AIihawCALSCDcIleGAUBABGN8DMgmry4CAgICAqgE6EMBAgMCAgICAqIACqIOAmAFIvf3BOlir0YeorLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwi4_YeorLaYAxUyXkcBHeXXCaiIDgS4E-QD2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAwHXsX0ESCjMyMDI1MTMxNzQYAbIYCRIC4k4YLiIBANAYAcIZAggB&sigh=d8xbmw88IHg&cmd=ChtjYS1hcHAtcHViLTI2NjE3NDM3ODY4MDc2OTgQ5AMYAQ&uach_m=%5BUACH%5D&plcmtid=&template_id=484&is=@gw_is@&fis=@gw_fis@&sfis=@gw_sfis@&ms=CoACYCsg_8gbOHWlCmYFZ9BaHPcg8Y7AR9A25tn0B5yoAJXhusg1TUP7K1BkW32Fz1rWfAP0NEO0DmdZ_SJpRP7F0FT9bEfqMhfg3uGruwbAx6f-XAY-b56TT2Fe-qBTe3_hucB7P3sZXlmA81whl6_LPCAeowPd7y-yNT3bSKdy-gnMnQeksbVtKIMVQO8T72rIXXKb2t10S-Dmgj3TGEftQnL3oeTPxYaexcOMyGwgqr5EDKP-BqQ6ZunUWBmJTjcMAKInOS6rSkHhqv8I6LQEYwENkuYiy_0hx2msMZYIwHg5kxAaJtC6N30afGOM-3VSbazNDInZOE7pewRGxY9I8QqAAieP_g1CX_pPSuH_uIHZTWLbw0-vPS2FBXP02DZYjW94-tw0QiUD8Bt1lntVtMfzmGUmOiyyCSYYu61NY6dC5yPjzt-ih95H4DgMcVnNXbwF6PkU6d1V048iP1AQUWRDaBY1ry6pPXtccj85R8f0UjsXxFw3FYS49OjWYNkpPbyXkbOYOK5uc8E0Bhb7m0mD1lDt-rWtqCeXHLLqUgwLRmW_3GBVnKTB1Y9L6V_lwqnpZmt-aFg2b58neVwbCDzFjG5uDSt6LalNs3FdGJneIueZUVB7Teb9PyQXnRlkwHlzz4ZSCUBYasjuODngEaTqHfKZc5F0_n9K-UXfCUZ9bjgSED6ZxcwHO6sox3q2gx0pXbo'
+12-03 03:58:25.594  3475  3475 V Capacitor/AdMob: Notifying listeners for event interstitialAdLoaded
+12-03 03:58:25.594  3475  3475 D Capacitor/AdMob: No listeners found for event interstitialAdLoaded
+12-03 03:58:25.600  3475  4788 I CapacitorCookies: Getting cookies at: 'https://pagead2.googlesyndication.com/pagead/interaction/?ai=CHVr1zugQa_TUF-nmnboPtOOjgQgA3eHByacWoab489AdEAEggaHIsAEoAmC7BogBAaABqsLRkz7IAQGoAwHIA4oEmAQIqgS-Ak_Q9qNaki_OAIRWJ8Q1MMWE-AY26wOjkbVqHShk11f4JaSq-a6V3e_FIMjS1g9Ozz5GHYoXPAorrkCiM-fr3Pc6dIFVt-J_HC8qc48HCrbV5sKkm3erSI4_9LPm5Mp3reclppuhsufGOPFGBjgyNxzXlXiX0QgADDb4tdJ1RvVhCAFzL-EQLDX2S9ksWxc1KNguJhzjmhr1cVW5ATj1rKLPwTMPna7RZLIdC7JvlHegkiyC_1gm9-sXpUI7EClhZlZVasADvJCLSZMiTud2E_AO-xNEkdQiAV138eQJZdewLqQypkVYeuKzR48HwKBXkDs1XFV01S2UpZYvq7A485HDV4Hmwj9GtBlYCvh6ajhUmPmdqukM_HM7_oK5vtojewllLJZHemFbOUHVQspOcAh0GEtgUqcXGXBQUtjIVcAE1KKpwYQGiAXwsfacW6AGLtgGAoAHqvqh8xiYBwGoB6jrsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgH98KxAtgHAfIHBRC2o9AKoAiKFrAIAtIINwiR4YBQEAEY3wMyCauLgICAgICqAzoQgECAwICAgICogAKog4CYAUi9_cE6WJSp3KKstpgDYAGACgLICwGiDAgqBgoE9vKxAqoNAkdC6g0TCIP53KKstpgDFWlzRwEdtPEogIgOBLgTmifYEwyCFCIaIG1vYmlsZWFwcDo6Mi1rZy5sb2xvbG8udWJlcmlrb3Rh0BUByhYCCgD4FgGAFwGyF04KGggBEhRwdWItMjY2MTc0Mzc4NjgwNzY5OBgAGAEqCjM1MjE3NTY1NzcyIG1vYmlsZWFwcDo6Mi1rZy5sb2xvbG8udWJlcmlrb3RhUAa6FwI4AaoYFwkAAABgG0F1QRIKMzUyMTc1NjU3NxgCshgJEgLiThguIgEA0BgBwhkCCAE&sigh=j1pj5m3SZ8E&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.16614.-3&ttr=16617&smc_index=0'
+12-03 03:58:25.800  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"width":360,"height":56}
+12-03 03:58:26.341  5395  5395 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:26.366  5395  5395 I AndroidRuntime: Using default boot image
+12-03 03:58:26.366  5395  5395 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:58:27.002  5395  5395 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:27.367  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"adUnitId":"ca-app-pub-2661743786807698/3521756577"}
+12-03 03:58:29.205  5395  5395 D AndroidRuntime: Shutting down VM
+12-03 03:58:33.608  5572  5572 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:33.814  5572  5572 I AndroidRuntime: Using default boot image
+12-03 03:58:33.814  5572  5572 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:58:34.655  5572  5572 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:36.593  5572  5572 D AndroidRuntime: Shutting down VM
+12-03 03:58:40.431  5732  5732 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:40.513  5732  5732 I AndroidRuntime: Using default boot image
+12-03 03:58:40.514  5732  5732 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:58:41.234  5732  5732 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:42.763  5732  5732 D AndroidRuntime: Shutting down VM
+12-03 03:58:47.507  5889  5889 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:47.601  5889  5889 I AndroidRuntime: Using default boot image
+12-03 03:58:47.601  5889  5889 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:58:48.757  5889  5889 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:50.605  5889  5889 D AndroidRuntime: Shutting down VM
+12-03 03:59:06.226  6254  6254 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:06.317  6254  6254 I AndroidRuntime: Using default boot image
+12-03 03:59:06.318  6254  6254 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:07.330  6254  6254 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:11.346  6254  6254 D AndroidRuntime: Shutting down VM
+12-03 03:59:15.323  6387  6387 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:15.345  6387  6387 I AndroidRuntime: Using default boot image
+12-03 03:59:15.345  6387  6387 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:15.946  6387  6387 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:17.481  6387  6387 D AndroidRuntime: Shutting down VM
+12-03 03:59:21.166  6456  6456 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:21.271  6456  6456 I AndroidRuntime: Using default boot image
+12-03 03:59:21.271  6456  6456 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:22.393  6456  6456 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:24.681  6456  6456 D AndroidRuntime: Shutting down VM
+12-03 03:59:28.631  6522  6522 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:28.633  6522  6522 I AndroidRuntime: Using default boot image
+12-03 03:59:28.633  6522  6522 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:29.828  6522  6522 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:32.917  6522  6522 D AndroidRuntime: Shutting down VM
+12-03 03:59:35.106  3475  6629 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 202414023
+12-03 03:59:35.406  3475  6599 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=Android%20SDK%20built%20for%20x86_64&adid_p=0&format=360x56_as&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=21400&ev=25.4.0&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoACpAIb9kveApu859BFgnx1KQcTDSVi1okrxPHQA-N9F5vbRMeuWuN8NP9JmlwdFudx37lsZw3YuUJSyhwQFNA32P1It8ggaURIGXePFxVU_Pzf8t_oumhYFFsbVMeE5Ncpg_BCzKM3qWZZEpe2NCMODw3idFmPTbdkCWspxhny_mQmA2bs3049ozm-WwRa_PX2tAF_x3Z_ZeCVSukESg7DAGV2GFgNfz2gvUmCLqkEWGTfLCJKK8BTAm40q5myn-0aK5BIrsYzEUdnvEr15HQJHHX6fD1XTxl-GFmr-hkGwr3MmbmqR1X1pJqXuyjQGBHckPh9M-WGh3MJY6rhA0FIhwqAAieuzTsq7ksxhdEL2P_hABAH0TFEBIhskNHaDw-hwgRQgabOUyfN-PVq7ivLIf8lvqfhUwqF1J4LSuTv1OjMC8EjJF9i6glRxApobsoSI-_WaMCIlEPtvhtAc69Ly4Tztf0lCJ6bbNwRnLPJsy6EdZKRpxlJpmVCSPfumZzEgVFSmSoK0oAqmZ7Ybxz6XZIurK52ImYCubDEGsR1hK4HIIAm3Z2O1ifD-IPr6sx_g0z2iv8jwxpq81L2WiPgoYn-iWRm_ehkFxvkN7ZWQNUu-y4oL4wrZKCq11SY84Bl-VfJL1sfh_nHXdF6MJ9Gt2kU9sRYrNTw3zi2r7VGSSeJ9hoSEKJT-cO3A9CZ0593X_lcV4o&lft=0&vnm=1.1.7&ibrr=1&plbs=0&plcs=0&risd=1&u_sd=3&request_id=113511895&rafmt=102&target_api=36&carrier=310260&seq_num=4&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&u_w=360&u_h=592&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=wi&u_so=p&loeid=44766145%2C318502621&preqs_in_session=3&preqs=3&time_in_session=97220&pcc=0&dload=11820&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=3202513174&gsb=wi&lite=0&app_wp_code=ca-app-pub-2661743786807698&app_code=6339491603&stbg=1&bisch=true&blev=1&canm=false&mv=1801.com.android.vending&heap_free=1200672&heap_max=536870912&heap_total=16681968&wv_count=6&avail_mem_tier=0&avail_proc_tier=0&rdps=5700&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&blob=ABPQqLGKH_8erELs3YK75Q7tIS6FcJpvXWN4VP7HQAixD2tFuvj-PkL2d8cEMMryOdaRk1QvcoboBPx-oTO1xAiHZHO6d7j074ylmdFUhFH8dqQSo2W2IhJp18EAV62QSegF-9jVCG_d6zKvPwrsYS61EAeTvomRNgGqHUVbg-t00oYK9wCONCh_w-zk6LU3mnmMZmAaEzqo4euh8H4gMVyHBdC2AMg4qVH4muyzbzBST3_wBaHEdAioVDMkFEwsIJlt6E3pzLlN532yRj65DRkPgWfvPFay00Rd1xttO-pfZAJTmEy5lTzEmyUP6w&adk=1676191244&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&format=360x56_as&heap_free=1200672&heap_max=536870912&heap_total=16681968&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=3&seq_num=4&target_api=36'
+12-03 03:59:36.597  6631  6631 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:36.599  6631  6631 I AndroidRuntime: Using default boot image
+12-03 03:59:36.599  6631  6631 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:37.362  6631  6631 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:38.354  3475  3475 V Capacitor/AdMob: Notifying listeners for event bannerAdSizeChanged
+12-03 03:59:38.354  3475  3475 V Capacitor/AdMob: Notifying listeners for event bannerAdLoaded
+12-03 03:59:38.354  3475  3475 D Capacitor/AdMob: No listeners found for event bannerAdLoaded
+12-03 03:59:38.358  3475  4770 I CapacitorCookies: Getting cookies at: 'https://pagead2.googlesyndication.com/pagead/interaction/?ai=CT_pZJ-kQa7qRGqWLweIP2NPRwQwA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEJqAMByAOKBJgECKoEtQJP0AKpkZhaK7WHOKiSVw6HiIu7U8Y8bIUjFztmb2HhIOodCUlTI6f9nLE0QqO6wPgiYgMCo2iwIgB2zCxUKBawqDS2r64O5cY9nwzV_7gk704LUH2cGl7GJrVbe2T83eNyDV7AucqYVabVtlgSQ9Nk9kLGrCUr1eaFfoNbalQKDwquev42GZz0YGMfYes59z-WXNkeVNwQijUKhW4S1_vcBvCLvuiimRzl5E0ezWSiX3xrtFmaJWv7ikgvh9lTN59Kt84J2j4gLBdcg_kf-M4LNCEBRwb6n9E-6jiphDebaECiGtGNtuaxdFGRxDXMJ2nYKm0yFOu0-LNJWCefF_UOiCSENvP_d7Zs_4fbHluH2eicA2-yIlUgIu5HMs-2-HEZxDpEqGHSyfwy7wS0D3xLg6MvXR7ABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwDyBwUQ7MK1A6AIihawCALSCDcIkeGAUBABGN8DMgmri4CAgICAqgE6EIBAgMCAgICAqIACqIOAmAFIvf3BOlijm5fNrLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwj9xpfNrLaYAxWlRVAGHdhpNMiIDgS4E-QD2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAAFtYW0ESCjMyMDI1MTMxNzQYAbIYCRIC4k4YLiIBANAYAcIZAggB&sigh=BoREQGBUmGM&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.1530.-3&ttr=1531&smc_index=0'
+12-03 03:59:38.366  3475  3475 V Capacitor/AdMob: Notifying listeners for event bannerAdImpression
+12-03 03:59:38.366  3475  3475 D Capacitor/AdMob: No listeners found for event bannerAdImpression
+12-03 03:59:38.448  3475  4765 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/pagead/adview?ai=CT_pZJ-kQa7qRGqWLweIP2NPRwQwA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEJqAMByAOKBJgECKoEtQJP0AKpkZhaK7WHOKiSVw6HiIu7U8Y8bIUjFztmb2HhIOodCUlTI6f9nLE0QqO6wPgiYgMCo2iwIgB2zCxUKBawqDS2r64O5cY9nwzV_7gk704LUH2cGl7GJrVbe2T83eNyDV7AucqYVabVtlgSQ9Nk9kLGrCUr1eaFfoNbalQKDwquev42GZz0YGMfYes59z-WXNkeVNwQijUKhW4S1_vcBvCLvuiimRzl5E0ezWSiX3xrtFmaJWv7ikgvh9lTN59Kt84J2j4gLBdcg_kf-M4LNCEBRwb6n9E-6jiphDebaECiGtGNtuaxdFGRxDXMJ2nYKm0yFOu0-LNJWCefF_UOiCSENvP_d7Zs_4fbHluH2eicA2-yIlUgIu5HMs-2-HEZxDpEqGHSyfwy7wS0D3xLg6MvXR7ABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwDyBwUQ7MK1A6AIihawCALSCDcIkeGAUBABGN8DMgmri4CAgICAqgE6EIBAgMCAgICAqIACqIOAmAFIvf3BOlijm5fNrLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwj9xpfNrLaYAxWlRVAGHdhpNMiIDgS4E-QD2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAAFtYW0ESCjMyMDI1MTMxNzQYAbIYCRIC4k4YLiIBANAYAcIZAggB&sigh=3olAA5WPCRI&cmd=ChtjYS1hcHAtcHViLTI2NjE3NDM3ODY4MDc2OTgQ5AMYAQ&uach_m=%5BUACH%5D&plcmtid=&template_id=484&is=@gw_is@&fis=@gw_fis@&sfis=@gw_sfis@&ms=CoACT8G5Jt3_t1UqfHLuK1OIJJhHNTjti_FF94hvennYI4bn16t-b4HPxDlNeUEQB6pP8Qir8Fdo_gpDbwq1dyao8p75nhJWLUeTNSMTdMxW_m-Ns-aPx3y51GGv8aaaqeodOUO6WvNq0__Nmz0HldSNjS3lYREua0szN3-GzBw5RdtLazuu2-6RrdoDZ5ELu0N_IIfwINKgzBlBkhah6BggoUpaJlB2on2-49nCkCR_deM00z54WJEMnpscpRq6nY9U--Eh2IHl5hBIyZMbRSfCa_55_CnbgMu6Yw35fFBpK1qjjEKQp56AK8AD_o44mVjXfkdIUHwNOFcDLt0LK8y63AqAAjpSbgK4mnnH3EEHLCqU4RG0tOaAH9-BlK_KcEzRnUeVk3PFsdu8uLnsglNqGDZNsAWrQqi8MsF3vDtdUU87NV3epiLczt90DR4PRfImZeOSTzLB8cnZzRf9QG3Lzrhw148Sou8zAPzhrgne_SOUaZQxWmpSl_VzbF1nMod2aOGwudq_V0WF-RggMUytOmugej_3nhlqz1jg0RvS5xAzmAUOdgsBdzTYOn6Xuof7YRV2gzqVzHSG-TS6kBQU6Dw6HQBIfzwoeK1svA6vB2rm5qycqQOJGpZNU0cW5xkepsqQ1WEmwvlhS-Ddma9dlUUUrDwYTQJGr5QHrSC26i-wUI0SEG1XdwNnguzlFu0IChxcCbw'
+12-03 03:59:38.841  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"width":360,"height":56}
+12-03 03:59:39.948  6631  6631 D AndroidRuntime: Shutting down VM
+12-03 03:59:43.929  6677  6677 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:43.930  6677  6677 I AndroidRuntime: Using default boot image
+12-03 03:59:43.931  6677  6677 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:44.501  6677  6677 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:46.021  6677  6677 D AndroidRuntime: Shutting down VM
+12-03 03:59:58.000  6816  6816 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:58.006  6816  6816 I AndroidRuntime: Using default boot image
+12-03 03:59:58.007  6816  6816 I AndroidRuntime: Leaving lock profiling enabled
+12-03 03:59:58.373  6816  6816 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 03:59:58.560  3475  3475 V Capacitor/AppPlugin: Notifying listeners for event backButton
+12-03 03:59:58.563  6816  6816 D AndroidRuntime: Shutting down VM
+12-03 03:59:58.711  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"canGoBack":false}
+12-03 04:00:00.976  6868  6868 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:00.978  6868  6868 I AndroidRuntime: Using default boot image
+12-03 04:00:00.978  6868  6868 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:01.638  6868  6868 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:02.850  6868  6868 D AndroidRuntime: Shutting down VM
+12-03 04:00:06.140  6924  6924 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:06.143  6924  6924 I AndroidRuntime: Using default boot image
+12-03 04:00:06.143  6924  6924 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:07.386  6924  6924 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:09.265  6924  6924 D AndroidRuntime: Shutting down VM
+12-03 04:00:11.045  6996  6996 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:11.072  6996  6996 I AndroidRuntime: Using default boot image
+12-03 04:00:11.072  6996  6996 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:11.942  6996  6996 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:00:12.083  6996  6996 D AndroidRuntime: Shutting down VM
+12-03 04:00:12.375  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 352 - Msg: [object Object]
+12-03 04:00:12.376  3475  3959 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 93311431, pluginId: AdMob, methodName: hideBanner
+12-03 04:00:12.376  3475  3959 V Capacitor: callback: 93311431, pluginId: AdMob, methodName: hideBanner, methodData: {}
+12-03 04:00:12.378  3475  3475 V Capacitor/AdMob: Notifying listeners for event bannerAdSizeChanged
+12-03 04:00:13.055  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"width":0,"height":0}
+12-03 04:00:13.055  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: undefined
+12-03 04:00:16.225  7030  7030 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:16.227  7030  7030 I AndroidRuntime: Using default boot image
+12-03 04:00:16.227  7030  7030 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:16.750  7030  7030 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:23.042  7030  7030 D AndroidRuntime: Shutting down VM
+12-03 04:00:26.384  7117  7117 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:26.386  7117  7117 I AndroidRuntime: Using default boot image
+12-03 04:00:26.416  7117  7117 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:27.009  7117  7117 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:31.871  7117  7117 D AndroidRuntime: Shutting down VM
+12-03 04:00:34.969  7158  7158 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:35.084  7158  7158 I AndroidRuntime: Using default boot image
+12-03 04:00:35.084  7158  7158 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:36.215  7158  7158 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:41.810  7158  7158 D AndroidRuntime: Shutting down VM
+12-03 04:00:44.765  7229  7229 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:44.767  7229  7229 I AndroidRuntime: Using default boot image
+12-03 04:00:44.767  7229  7229 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:45.264  7229  7229 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:50.244  7229  7229 D AndroidRuntime: Shutting down VM
+12-03 04:00:53.375  7263  7263 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:53.398  7263  7263 I AndroidRuntime: Using default boot image
+12-03 04:00:53.399  7263  7263 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:00:54.015  7263  7263 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:59.221  7263  7263 D AndroidRuntime: Shutting down VM
+12-03 04:01:02.129  7281  7281 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:02.145  7281  7281 I AndroidRuntime: Using default boot image
+12-03 04:01:02.145  7281  7281 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:02.756  7281  7281 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:07.592  7281  7281 D AndroidRuntime: Shutting down VM
+12-03 04:01:12.771  7300  7300 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:12.772  7300  7300 I AndroidRuntime: Using default boot image
+12-03 04:01:12.772  7300  7300 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:13.408  7300  7300 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:18.230  7300  7300 D AndroidRuntime: Shutting down VM
+12-03 04:01:19.238  7324  7324 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:19.318  7324  7324 I AndroidRuntime: Using default boot image
+12-03 04:01:19.319  7324  7324 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:19.953  7324  7324 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:01:20.193  7324  7324 D AndroidRuntime: Shutting down VM
+12-03 04:01:28.067  7363  7363 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:28.069  7363  7363 I AndroidRuntime: Using default boot image
+12-03 04:01:28.069  7363  7363 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:28.644  7363  7363 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:01:28.801  3475  3475 V Capacitor/AppPlugin: Notifying listeners for event backButton
+12-03 04:01:28.802  7363  7363 D AndroidRuntime: Shutting down VM
+12-03 04:01:29.065  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"canGoBack":false}
+12-03 04:01:30.360  5043  5043 W dex2oat : Verification of void com.getcapacitor.plugin.CapacitorCookies.lambda$getCookies$0(com.getcapacitor.PluginCall, java.lang.String) took 156.465ms
+12-03 04:01:30.688  5043  5043 W dex2oat : Verification of void com.getcapacitor.plugin.util.CapacitorHttpUrlConnection.disconnect() took 149.183ms
+12-03 04:01:31.671  7414  7414 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:31.672  7414  7414 I AndroidRuntime: Using default boot image
+12-03 04:01:31.673  7414  7414 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:32.163  7414  7414 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:37.940  7414  7414 D AndroidRuntime: Shutting down VM
+12-03 04:01:39.030  7444  7444 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:39.093  7444  7444 I AndroidRuntime: Using default boot image
+12-03 04:01:39.093  7444  7444 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:39.828  7444  7444 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:01:40.039  7444  7444 D AndroidRuntime: Shutting down VM
+12-03 04:01:46.870  7475  7475 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:46.872  7475  7475 I AndroidRuntime: Using default boot image
+12-03 04:01:46.872  7475  7475 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:47.430  7475  7475 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:01:47.697  3475  3475 V Capacitor/AppPlugin: Notifying listeners for event backButton
+12-03 04:01:47.698  7475  7475 D AndroidRuntime: Shutting down VM
+12-03 04:01:47.918  3475  3475 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"canGoBack":false}
+12-03 04:01:50.370  7496  7496 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:50.432  7496  7496 I AndroidRuntime: Using default boot image
+12-03 04:01:50.432  7496  7496 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:50.970  7496  7496 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:55.658  7496  7496 D AndroidRuntime: Shutting down VM
+12-03 04:01:56.840  7521  7521 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:56.841  7521  7521 I AndroidRuntime: Using default boot image
+12-03 04:01:56.841  7521  7521 I AndroidRuntime: Leaving lock profiling enabled
+12-03 04:01:57.337  7521  7521 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:01:57.469  7521  7521 D AndroidRuntime: Shutting down VM

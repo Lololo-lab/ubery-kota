@@ -1,0 +1,8 @@
+tapped Play 540 1218
+NOT FOUND: Got it
+NOT FOUND: go!
+tapped Menu 540 1294
+NOT FOUND: Claim
+tapped Ranking 906 1593
+tapped Map 174 1593
+tapped Quests 417 1593
