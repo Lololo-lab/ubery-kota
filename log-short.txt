@@ -1,0 +1,207 @@
+12-03 03:58:08.251  4056  4056 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:08.255  4056  4056 D AndroidRuntime: CheckJNI is OFF
+12-03 03:58:08.334  4056  4056 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-03 03:58:08.371  1644  2006 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=kg.lololo.uberikota/.MainActivity} from uid 2000 on display 0
+12-03 03:58:08.405  4066  4066 I chatty  : uid=10078(kg.lololo.uberikota) expire 133 lines
+12-03 03:58:08.416  1644  2116 I ActivityManager: Start proc 4066:kg.lololo.uberikota/u0a78 for activity kg.lololo.uberikota/.MainActivity
+12-03 03:58:08.429  4056  4056 I AndroidRuntime: VM exiting with result code 0.
+12-03 03:58:08.879  4066  4091 I chatty  : uid=10078(kg.lololo.uberikota) expire 4 lines
+12-03 03:58:09.076  4066  4112 I chatty  : uid=10078(kg.lololo.uberikota) AudioThread expire 1 line
+12-03 03:58:09.085  4066  4130 I chatty  : uid=10078(kg.lololo.uberikota) Chrome_InProcGp expire 19 lines
+12-03 03:58:09.086  4066  4116 I chatty  : uid=10078(kg.lololo.uberikota) TaskSchedulerFo expire 2 lines
+12-03 03:58:09.148  4066  4076 I chatty  : uid=10078(kg.lololo.uberikota) HeapTaskDaemon expire 2 lines
+12-03 03:58:09.209  4066  4135 I chatty  : uid=10078(kg.lololo.uberikota) RenderThread expire 48 lines
+12-03 03:58:09.553  1644  1667 I ActivityManager: Displayed kg.lololo.uberikota/.MainActivity: +1s162ms
+12-03 03:58:09.575  1644  1667 I WindowManager: Destroying surface Surface(name=Starting kg.lololo.uberikota) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.destroyOrSaveSurface:2100 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-03 03:58:09.636  4066  4087 I chatty  : uid=10078(kg.lololo.uberikota) expire 1 line
+12-03 03:58:10.759  4066  4142 I chatty  : uid=10078(kg.lololo.uberikota) JavaBridge expire 14 lines
+12-03 03:58:17.962  4066  4157 I chatty  : uid=10078(kg.lololo.uberikota) expire 2 lines
+12-03 03:58:17.992  4066  4164 I chatty  : uid=10078(kg.lololo.uberikota) expire 1 line
+12-03 03:58:18.002  4066  4169 I chatty  : uid=10078(kg.lololo.uberikota) expire 1 line
+12-03 03:58:18.007  4066  4170 I chatty  : uid=10078(kg.lololo.uberikota) GoogleApiHandle expire 2 lines
+12-03 03:58:18.086  4066  4175 I chatty  : uid=10078(kg.lololo.uberikota) expire 6 lines
+12-03 03:58:18.753  4066  4183 I chatty  : uid=10078(kg.lololo.uberikota) expire 1 line
+12-03 03:58:18.767  4066  4182 I chatty  : uid=10078(kg.lololo.uberikota) AdWorker(Client expire 2 lines
+12-03 03:58:18.833  4190  4190 I chatty  : uid=10078(kg.lololo.uberikota) /system/bin/dex2oat expire 3 lines
+12-03 03:58:18.952  4066  4186 I chatty  : uid=10078(kg.lololo.uberikota) expire 2 lines
+12-03 03:58:19.035  4066  4184 I chatty  : uid=10078(kg.lololo.uberikota) expire 11 lines
+12-03 03:58:19.066  4066  4184 I art     : Caused by: java.lang.ClassNotFoundException: Didn't find class "android.content.pm.PackageManager$OnChecksumsReadyListener" on path: DexPathList[[zip file "/data/app/kg.lololo.uberikota-1/base.apk"],nativeLibraryDirectories=[/data/app/kg.lololo.uberikota-1/lib/x86_64, /system/lib64, /vendor/lib64]]
+12-03 03:58:19.150  4066  4242 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 202414023
+12-03 03:58:19.170  4066  4245 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 202414023
+12-03 03:58:22.352  4066  4184 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=Android%20SDK%20built%20for%20x86_64&adid_p=0&format=interstitial_mb&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=21400&ev=25.4.0&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoACMIqKUlboHI_2_tvkTLA-wE-bijzRxdgxUlr_cIgG1NrowYEDag1E0l3sMioIGNkX_Zp1YFF4HZODo_4c2mLt8FmA5IclE-uHa9vpNjoZRpUqS62ny-HzKnV3B5f6XnVSgny071kRLiDmnJ5SFc7II37e1DtsX3iTQJIg1mEWpGisP62pcEb22bvlUhAojmw_4dFtFPbanrgRNXK3D_v0vD5md7xNVTZcDcBDAizLAVkY_27Br1K6IFN5xlRc956lJq2V49Utp4m4yYFGXX4JL0Jl-husoNegbeSPX6QWwdtn3ii0zDYNtuBXMX4TfuYuwNSKRy4hwTZMZZO8H5No7BIQMq6Px3mBe119S34bnmsgIBgEIAE&lft=0&vnm=1.1.7&plbs=0&plcs=0&risd=1&u_sd=3&request_id=1902881969&target_api=36&carrier=310260&seq_num=1&eid=318484910&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&u_w=360&u_h=592&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=ed&u_so=p&loeid=44766145%2C318502621&preqs_in_session=0&preqs=0&time_in_session=0&pcc=0&sst=1796270280000&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=3521756577&gsb=4g&lite=0&num_ads=1&vpt=8&vfmt=18&vst=0&sdkv=o.262180000.262180000.0&sdmax=0&dmax=1&sdki=3c4d&stbg=1&bisch=true&blev=1&canm=true&mv=1801.com.android.vending&heap_free=1798992&heap_max=536870912&heap_total=15955424&wv_count=1&avail_mem_tier=0&avail_proc_tier=0&rdps=5750&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&rdidl=36&idtypel=4&blob=ABPQqLFf2mOpaAPFn5RIugnHo20q2vtNg-6k_pILPZFJNcUD-xv0nF6Y7ZpxQLlxGk1rsNKGuj12stt65s_KNDRhHS6i4JbFqjAOkux9Qz9weXoHCKiTQAXw6PatyN2KlWYxIhni0wmd4jamRmQtKqw_9UyipDJeBPKBFPIqbgN_0DSRFgBDgy0kZ8XLGQSSfUBwDTo8KXdZ14AGGkRAHzez0H5PxJ-ZxKRcMPEju449MZCOsQXMPuUSFg7eck-06t_yqNkxHCd5qDFtO3YBpjCrsOJU2y7AOp4HS56u8cJlt0iLEd0bJ1u1q7A34w0BS249VIQiRj4-UKv-UhN9Iv2X_bJ3piUFkg7f_nd1lculQC7gcJoOH0qFELRvvSuFr6Z9KUhg2HbZM8ZIGwY&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eid=318484910&format=interstitial_mb&heap_free=1798992&heap_max=536870912&heap_total=15955424&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=0&seq_num=1&target_api=36'
+12-03 03:58:22.356  4066  4168 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=Android%20SDK%20built%20for%20x86_64&adid_p=0&format=interstitial_mb&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=21400&ev=25.4.0&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoACiqEVHVkUnsxNSClTIYnFtCv5-lSLEq3qgwT3z0nzz8pnGKvbH1xvwAAIkrfp4h0zGf2BeuiFCyA0edRaLeKtolNQxYB15djWqk1IzAAQ7I9GTZsq4LX-adHAjy6McbSStp_A4oL7BFdmu3QxOZd7Amyo3NWd0vG9pQ9pTnO5vga0D2cM5w8a2luV98LsmT1XUrd9PDwD0v88J8Bautx3jlwXhA5N_QDBIN38ZnxrpGtvFODxT1epwFpI98VF_qxcZHKFW5qa1-gffHNAEo3h69rZNxj_oz6xhQzBY4lfDqO3TLzTxBrG2Tw63dNs1Wleg-jjnf5yQead31opcr7YTRIQMq6Px3mBe119S34bnmsgIBgEIAE&lft=0&vnm=1.1.7&plbs=0&plcs=0&risd=1&u_sd=3&request_id=180962588&target_api=36&carrier=310260&seq_num=2&eid=318484910&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&u_w=360&u_h=592&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=ed&u_so=p&rbv=1&loeid=44766145%2C318502621&preqs_in_session=1&preqs=1&time_in_session=90&pcc=0&sst=1796270280000&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=4324023154&gsb=4g&lite=0&num_ads=1&vpt=8&vfmt=18&vst=0&sdkv=o.262180000.262180000.0&sdmax=0&dmax=1&sdki=3c4d&stbg=1&bisch=true&blev=1&canm=true&mv=1801.com.android.vending&heap_free=1443360&heap_max=536870912&heap_total=15955424&wv_count=1&avail_mem_tier=0&avail_proc_tier=0&rdps=5750&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&rdidl=36&idtypel=4&blob=ABPQqLEmCHjj-QNmawUpimKkuxVrUYBT8QMrYbKZG-7V7RlGgTEh4XN77wp9RHcKmYm4Dz8tDFMnAUF1kc7Tb9sX1utjnr_F9Mq2cYOPSjvATtpNA3-k32ffKcbZuMWpX4YQsYverefyeB3LM1eEVa-wPEx1p5bACCaTI3dyN3Zzs0w9fQCQJZ_z1Ceb1Ag56S9b0rHVF1fvRMZX5WZjRcqQrmufGpAQ2F58U-B6kD4FOF4BG2OIAWNdLQ4wBhe9EyxL6okuvezaCWU6T-nhyIm8elv-dEh5YKKCmng7Vr6D3lctkN2A3ih7OpeIMKmELtF7jWsn18KdLtlXawtfmMIoOgoqJ_QLGN4-_iAb5PusOLJIaIyEbzJolm9n-zG-OMHgT_9uN3FJuPLBjok&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eid=318484910&format=interstitial_mb&heap_free=1443360&heap_max=536870912&heap_total=15955424&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=1&seq_num=2&target_api=36'
+12-03 03:58:25.828  4066  4262 I CapacitorCookies: Getting cookies at: 'https://pagead2.googlesyndication.com/pagead/interaction/?ai=C4Xvj3ugQa8aBOv6ppccP-7adgQIA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEBqAMByAOKBJgECKoEvQJP0LRTs4YsN9IX3xnzIwOGI8M4R__ySdsR5EObYocE8N4kxTpbyPmmiA45Bkao5BmjJcHQUScwOYKDsVzCKu5xH3uOju9Y1-2jNOJboQtM6VRECXsGHh9UYen3e8brp1pKH2cspPHsDyR7OmBMoWixOXxgH6y1yghEDyCqlluPlSMWUGGsLOy5GJcEL5YBZUwyGAtNvIOd36CI2mNbgw9LJlsFzVer_HR0r-MmkUWbKWFTCPch-E21wh-t7_ZXj5gMbBMPk5A-ybWibUoGQbzs4DX1uTADMvLMEkIUb0Ot1nnlrmuf9gDNQ-z0DqwszFopwwc0hsYKgTRVsclTR8mmL3tV_Vvvg4sGS9NJszFWu7el5SiS-AsSw_xI84m9f_ypkdKTJ2m_HOzEsrriy_q41W08Gq4FkYcMus0p98AE1KKpwYQGiAXwsfacW6AGLtgGAoAHqvqh8xiYBwGoB6jrsQKoB6fMsQKoB_H0sQKoB7a5sQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgH98KxAtgHAfIHBRC5h5IhoAiKFrAIAtIINwiR4YBQEAEY3wMyCauLgICAgICqAToQgECAwICAgICogAKog4CYAUi9_cE6WKOiz6qstpgDYAGACgLICwGiDAgqBgoE9vKxAqoNAkdC6g0TCNHsz6qstpgDFf5U6QIde1snIIgOBLgTmifYEwyCFCIaIG1vYmlsZWFwcDo6Mi1rZy5sb2xvbG8udWJlcmlrb3Rh0BUByhYCCgD4FgGAFwGyF04KGggBEhRwdWItMjY2MTc0Mzc4NjgwNzY5OBgAGAEqCjQzMjQwMjMxNTQyIG1vYmlsZWFwcDo6Mi1rZy5sb2xvbG8udWJlcmlrb3RhUAa6FwI4AaoYFwkAAADkDpKQQRIKNDMyNDAyMzE1NBgEshgJEgLiThguIgEA0BgBwhkCCAE&sigh=WXiVA3ACP6c&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.2502.-3&ttr=2504&smc_index=0'
+12-03 03:58:25.838  4066  4066 V Capacitor/AdMob: Notifying listeners for event onRewardedVideoAdLoaded
+12-03 03:58:25.838  4066  4066 D Capacitor/AdMob: No listeners found for event onRewardedVideoAdLoaded
+12-03 03:58:26.176  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"adUnitId":"ca-app-pub-2661743786807698/4324023154"}
+12-03 03:58:26.675  4066  4066 V Capacitor/AdMob: Notifying listeners for event interstitialAdLoaded
+12-03 03:58:26.675  4066  4066 D Capacitor/AdMob: No listeners found for event interstitialAdLoaded
+12-03 03:58:26.680  4066  4265 I CapacitorCookies: Getting cookies at: 'https://pagead2.googlesyndication.com/pagead/interaction/?ai=Co4cX3ugQa5SROrbspccPh6Sk0A0Ax7Tx7aMWoab489AdEAEggaHIsAFguwaIAQGgAey7mdEByAEBqAMByAOKBJgECKoEtgJP0GkzAH4W27jWQLL5s0MUSmF40-lNyzlWYLmMM7JcpODdKyNsn6Iz-cpQmtd8fLMOMKDQpbkU2XgRGWbXg4kauieZT3x9frXXKbAeKmMYxETTf-D2v0nuSUPGtdh9UwZ4ojdTMf8qk6h-0iHLrXmm9GkntXz8vuX4plxbHPTu2aC5SsNldgOodI8hZ5-vW0yRbeU4qxa8tgbr6rOyje5EHvh9NcRpvlBKZTDtsSyvc8c5LkRh28z5Fb6yB_JSq0nGEeEQ2WlBBSFNwAicKp9XicODbMRtcL8sDpi3fw7-w_pLDhQCUrgCgptBdkCF3nLrkOZ0MQ8hXp6FYLpoCv5no9pG2gmJROdaHNH8OXP5wtDi_rY-kjP-oa_gcHNVtc2ay02z8Lih0zB8fJaE5OE21ap1_47zwATksKfxgwaIBcrhyLla2AYCgAf8w-auApgHAagHqOuxAqgHp8yxAqgH8fSxAqgH4tixAqgHqO2xAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgHr76xAqgHn-GxAqgHpuuxAqgH1ckbqAfZtrECqAf3wrEC2AcB8gcFEI7q50n6BxNjb20ubGFicGl4aWVzLmZsb29koAiKFrAIAtIINwiR4YBQEAEY3wMyCauLgICAgICqAToQgECAwICAgICogAKog4CYAUi9_cE6WMa-z6qstpgDYAGACgLICwGiDD4qBgoE9vKxAkgBYhMKEWNvbS5nb29nbGUuZmxvb2QyahUKE2NvbS5sYWJwaXhpZXMuZmxvb2R4AYgBAZABAaoNAkdC6g0TCK_7z6qstpgDFTZ26QIdBxIJ2ogOBLAO08e2khm4E6cn2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAZgWAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozNTIxNzU2NTc3MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAHOpzokESCjM1MjE3NTY1NzcYArIYCRICsFMYASIBANAYAegYAcIZAggB&sigh=UCP-37ERve8&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.2573.-3&ttr=2575&smc_index=0'
+12-03 03:58:26.917  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"adUnitId":"ca-app-pub-2661743786807698/3521756577"}
+12-03 03:58:27.519  4285  4285 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:27.520  4285  4285 D AndroidRuntime: CheckJNI is OFF
+12-03 03:58:28.032  4285  4285 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:29.467  4285  4285 D AndroidRuntime: Shutting down VM
+12-03 03:58:31.737  4303  4303 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:31.740  4303  4303 D AndroidRuntime: CheckJNI is OFF
+12-03 03:58:31.815  4303  4303 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:35.601  4303  4303 D AndroidRuntime: Shutting down VM
+12-03 03:58:35.858  4316  4316 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:35.862  4316  4316 D AndroidRuntime: CheckJNI is OFF
+12-03 03:58:35.941  4316  4316 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 03:58:36.053  4316  4316 D AndroidRuntime: Shutting down VM
+12-03 03:58:36.258  4066  4066 W Capacitor/Console: File: https://localhost/ - Line 1784 - Msg: The Web Audio autoplay policy will be re-enabled in Chrome 70 (October 2018). Please check that your website is compatible with it. https://goo.gl/7K7WLu
+12-03 03:58:36.277  4066  4142 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 118053952, pluginId: AdMob, methodName: showBanner
+12-03 03:58:36.277  4066  4142 V Capacitor: callback: 118053952, pluginId: AdMob, methodName: showBanner, methodData: {"adId":"ca-app-pub-2661743786807698\/3202513174","adSize":"ADAPTIVE_BANNER","position":"BOTTOM_CENTER","margin":0,"isTesting":false}
+12-03 03:58:36.356  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 352 - Msg: [object Object]
+12-03 03:58:36.464  4066  4066 D Capacitor/AdMob|BannerExecutor: Ad ID: ca-app-pub-2661743786807698/3202513174
+12-03 03:58:36.528  4066  4333 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 202414023
+12-03 03:58:36.925  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: undefined
+12-03 03:58:39.368  4066  4160 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=Android%20SDK%20built%20for%20x86_64&adid_p=0&format=360x56_as&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=21400&ev=25.4.0&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoACcFLNZn-SEWkG2FMQX8Hul8Q-nqWBWjRNtMP2Kh63p9E07EwNSZFyIqOK_oyot1K2zQaXzbwmRiuFpov9A74pXLo1sKypg5OT9frNsvxv2xu2qnkWrMwXXMtlABiGx0LQECOeuC4NCv1IU6DRA9Pf_9hcOhgGsaJgVlQw-SvKyK8cuTrQ-tnpq1AiPQfbnX_X16Zbg7A1X8eeq0LITSfLvLtLhSsiKjbtnycfgkltya-R0v_s1xa5kkbc305MjkP3t37UfXqipr5N1ArWNXuBnAvYxgCpaFLqNakWo9rrSuSVcyaSKVw6kzS5zlzoSgMxhX2gTqHuPPpilkXvACy_WAqAAjdRJSIfcaAIpE4gOtvD3lbmG4ZKBO1UJi5cglgHfwOogwHONr5L4JDZTQNXYfW-cDITwDG4oyByElOk6AgDgDeiQGhiN-tzDH0E3UHr5yUccMUGQuCh-MWxcZXMmC-0UKWsbAOhcB_dr4DpLn75yCIInxt9IEY8gQbADQjSGYz3dTqqc_VuCXuoyT_2pwD9v-JGkWhFQ8YLDYXRSf-9gRt2AA6GSc8PCBEuPZmHQfnwksCv_8LmlTxL3E3jXa6Es3H7cIOjdAtqaNFaJYQwvIvEetZrPISQrySi_a_ft496ww73WTKbbuEup3OYV8mHyGy1YyRAy1A-CXn3sZGZpRsSED9_OPl1W_D0lkqbD0_zvX4&lft=0&vnm=1.1.7&plbs=0&plcs=0&risd=1&u_sd=3&request_id=174564803&rafmt=102&target_api=36&carrier=310260&seq_num=3&eid=318484910&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&u_w=360&u_h=592&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=ed&u_so=p&loeid=44766145%2C318502621&preqs_in_session=2&preqs=2&time_in_session=17560&pcc=0&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=3202513174&gsb=4g&lite=0&app_wp_code=ca-app-pub-2661743786807698&app_code=6339491603&stbg=1&bisch=true&blev=1&canm=true&mv=1801.com.android.vending&heap_free=3001416&heap_max=536870912&heap_total=17509848&wv_count=5&avail_mem_tier=0&avail_proc_tier=0&rdps=5750&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&blob=ABPQqLFiuTUjMtCIE0wB2zUqPTwNMVKQNvsZJUnrrwwB9a7pSaGk9k-mQOYIkpGnqoLqhz04qqOM3GUkOJIDFM3Q2DZ7vaoHUIJ7orsZkUjuiqNKXkhY85MgdD0CgbCGX64ZJdTxEnHEwGa0kdU_H_IcaOTFBE6WodoSaW_VCzWHE9kuQAAU7Tso5uFT2UutSQq17hRiPwr9sB5NfQ_V1YtWcTZt4i_5H5CIkZswWYoBAdrdGn-8PMV9kNra-jPAJCihNBETshEZA9pqy2lvtgiKNm5sBde1l8v_6TIAd5Hw6P7EVxmLzKZ8bNhb2w&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eid=318484910&format=360x56_as&heap_free=3001416&heap_max=536870912&heap_total=17509848&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=2&seq_num=3&target_api=36'
+12-03 03:58:39.535  4336  4336 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:39.536  4336  4336 D AndroidRuntime: CheckJNI is OFF
+12-03 03:58:39.652  4336  4336 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:41.135  4336  4336 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8000961d; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(0, 1776 - 0, 1776); packageName: kg.lololo.uberikota; className: android.widget.RelativeLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-03 03:58:41.142  4336  4336 D AndroidRuntime: Shutting down VM
+12-03 03:58:41.354  4066  4066 V Capacitor/AdMob: Notifying listeners for event bannerAdSizeChanged
+12-03 03:58:41.354  4066  4066 V Capacitor/AdMob: Notifying listeners for event bannerAdLoaded
+12-03 03:58:41.354  4066  4066 D Capacitor/AdMob: No listeners found for event bannerAdLoaded
+12-03 03:58:41.357  4066  4262 I CapacitorCookies: Getting cookies at: 'https://pagead2.googlesyndication.com/pagead/interaction/?ai=Ccao-7-gQa6uaN4D7pccP6NTrkQcAupupp-EWoab489AdEAEggaHIsAFguwaIAQGgAb6opqUpyAEJqQJ13lBlIdW1PqgDAcgDigSYBAiqBLMCT9DHisfrXeFI69MZ6w3fRrMdJcGE788WOylR2ksoelDM1P7yl5CK5A5opdQpML1bg87ZfRH1wFMbHKxlQON_pMzVmfgVb2R8imI35h36bhCj3p3r4F-Y3OhZ5uYlgEq3LwAPTAafUker5UDKlgT-7rV-eQQtQ7sgTo1NwFEzhCihGFy7x_tMxuc6cGORsOJVnkdZVv5LdML6htZGpaLYQbUWkEyMgt3kJwGaAT7Il-t5nXS6fj0fYok7qg-MqEOQwEo0cvrnqCqzdLXOn6U8AbUWKO3kM3S8fgpU99GOYAcHRbvuFGLt2oEFrxk1Le1k2-t0zomSYUx2kZ3gSmb5RSGTzPc07WE-6-ZTs5iC1u18TDkWe1FjcVRBFafeUU92oZ54Asx7iDnvK5uFSrRD5039L8AE_Mzq5eoFiAX44dLsUqAGLtgGAoAHvuD2hASYBwGoB6jrsQKoB6fMsQKoB_H0sQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgH98KxAtgHAPIHBRCO_5oWoAiKFrAIAtIINwiR4YBQEAEY3wMyCauLgICAgICqAToQgECAwICAgICogAKog4CYAUi9_cE6WN622rKstpgDYAGACgLICwGiDAsqBgoE9vKxApABAaoNAkdC6g0TCPXR2rKstpgDFYB96QIdaOo6cogOBLAOpor0ixm4E-QD2BMLghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAZgWAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAcPw1hkESCjMyMDI1MTMxNzQYAbIYCRICkk8YLiIBANAYAcIZAggB&sigh=SUUzJRYuC6Q&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.804.-3&ttr=805&smc_index=0'
+12-03 03:58:41.370  4066  4066 V Capacitor/AdMob: Notifying listeners for event bannerAdImpression
+12-03 03:58:41.370  4066  4066 D Capacitor/AdMob: No listeners found for event bannerAdImpression
+12-03 03:58:41.459  4066  4265 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/pagead/adview?ai=Ccao-7-gQa6uaN4D7pccP6NTrkQcAupupp-EWoab489AdEAEggaHIsAFguwaIAQGgAb6opqUpyAEJqQJ13lBlIdW1PqgDAcgDigSYBAiqBLMCT9DHisfrXeFI69MZ6w3fRrMdJcGE788WOylR2ksoelDM1P7yl5CK5A5opdQpML1bg87ZfRH1wFMbHKxlQON_pMzVmfgVb2R8imI35h36bhCj3p3r4F-Y3OhZ5uYlgEq3LwAPTAafUker5UDKlgT-7rV-eQQtQ7sgTo1NwFEzhCihGFy7x_tMxuc6cGORsOJVnkdZVv5LdML6htZGpaLYQbUWkEyMgt3kJwGaAT7Il-t5nXS6fj0fYok7qg-MqEOQwEo0cvrnqCqzdLXOn6U8AbUWKO3kM3S8fgpU99GOYAcHRbvuFGLt2oEFrxk1Le1k2-t0zomSYUx2kZ3gSmb5RSGTzPc07WE-6-ZTs5iC1u18TDkWe1FjcVRBFafeUU92oZ54Asx7iDnvK5uFSrRD5039L8AE_Mzq5eoFiAX44dLsUqAGLtgGAoAHvuD2hASYBwGoB6jrsQKoB6fMsQKoB_H0sQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgH98KxAtgHAPIHBRCO_5oWoAiKFrAIAtIINwiR4YBQEAEY3wMyCauLgICAgICqAToQgECAwICAgICogAKog4CYAUi9_cE6WN622rKstpgDYAGACgLICwGiDAsqBgoE9vKxApABAaoNAkdC6g0TCPXR2rKstpgDFYB96QIdaOo6cogOBLAOpor0ixm4E-QD2BMLghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAZgWAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAcPw1hkESCjMyMDI1MTMxNzQYAbIYCRICkk8YLiIBANAYAcIZAggB&sigh=NgMguq1OMRg&cmd=ChtjYS1hcHAtcHViLTI2NjE3NDM3ODY4MDc2OTgQ5AMYAQ&uach_m=%5BUACH%5D&plcmtid=&template_id=484&is=@gw_is@&fis=@gw_fis@&sfis=@gw_sfis@&ms=CoAC-mugArWDXRjCq-PypTEx0jXF0viu0dJC1mmR6hlGAGNmZWMpEw-UyIohVD89j4jGdPxFaK6Ig-JWOaoaqzl4q_XWinGwr2SvUfLYbV6OaeChMpZrg583by7-1DQVa0TUsBFJqIyti4Qu0E-7fy2wqlSKONgzY9TD1mKWrCjRlwSBqv2wnFMXwZ1C29QOIeojBdfJ-tFZu6Ryd73apmfogtXgHCYetkod1ccfhNRqn3VypVTg8kHwEasc8MuxREfhcskXyJM8QXayv2CykNu3gppfkVecQYg_qOmkLyRztiWNTARRPAYLUn7ebIxhJVvq-BzAbZywR1fefRQOeMGpmwqAApsolXL2PBCyvIW2rdgrz2jej2IGsr3LJubFItyJEWvztXZqeke110TLz1etYXnST2a4c13yl0TmlgNkl4_frC_NQAIngVKJYNRjiNFwnWhNsuk-cnmvaKe04tqTDBOCxZuHnNywLjH3j2jiQKFKYqupygElgQT68AMoUB1AA7cQmEk9poCDi5rWHixu3xbHGNaSft5t_RTwkvbOoeGiDkvSFWaEDm84YkXxxN42k17xP02_iTHSWEL125TeH0_zd2KX-mrnxeLwhTjuEf-BiQU4vjaRmz9XljiL-tX2yAlSiPO9n4NYQZxCECj9ma4wT13XUuFxacY04-5m2yJLyuUSEBWDACWSXlVH1A-tmA81qOY'
+12-03 03:58:41.739  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"width":360,"height":56}
+12-03 03:58:43.416  4360  4360 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:43.419  4360  4360 D AndroidRuntime: CheckJNI is OFF
+12-03 03:58:43.497  4360  4360 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:47.986  4360  4360 D AndroidRuntime: Shutting down VM
+12-03 03:58:50.250  4375  4375 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:50.251  4375  4375 D AndroidRuntime: CheckJNI is OFF
+12-03 03:58:50.314  4375  4375 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:53.442  4375  4375 D AndroidRuntime: Shutting down VM
+12-03 03:58:55.694  4394  4394 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:58:55.695  4394  4394 D AndroidRuntime: CheckJNI is OFF
+12-03 03:58:55.775  4394  4394 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:58:58.972  4394  4394 D AndroidRuntime: Shutting down VM
+12-03 03:59:01.224  4424  4424 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:01.225  4424  4424 D AndroidRuntime: CheckJNI is OFF
+12-03 03:59:01.295  4424  4424 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:04.459  4424  4424 D AndroidRuntime: Shutting down VM
+12-03 03:59:06.684  4437  4437 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:06.685  4437  4437 D AndroidRuntime: CheckJNI is OFF
+12-03 03:59:06.767  4437  4437 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:10.130  4437  4437 D AndroidRuntime: Shutting down VM
+12-03 03:59:15.921  4460  4460 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:15.923  4460  4460 D AndroidRuntime: CheckJNI is OFF
+12-03 03:59:15.987  4460  4460 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:19.133  4460  4460 D AndroidRuntime: Shutting down VM
+12-03 03:59:21.406  4549  4549 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:21.407  4549  4549 D AndroidRuntime: CheckJNI is OFF
+12-03 03:59:21.465  4549  4549 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:24.777  4549  4549 D AndroidRuntime: Shutting down VM
+12-03 03:59:27.029  4562  4562 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:27.030  4562  4562 D AndroidRuntime: CheckJNI is OFF
+12-03 03:59:27.091  4562  4562 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:30.209  4562  4562 D AndroidRuntime: Shutting down VM
+12-03 03:59:32.479  4577  4577 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:32.481  4577  4577 D AndroidRuntime: CheckJNI is OFF
+12-03 03:59:32.553  4577  4577 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:35.518  4577  4577 D AndroidRuntime: Shutting down VM
+12-03 03:59:37.752  4590  4590 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:37.753  4590  4590 D AndroidRuntime: CheckJNI is OFF
+12-03 03:59:37.805  4590  4590 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:41.083  4590  4590 D AndroidRuntime: Shutting down VM
+12-03 03:59:43.365  4604  4604 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:43.366  4604  4604 D AndroidRuntime: CheckJNI is OFF
+12-03 03:59:43.419  4604  4604 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:46.576  4604  4604 D AndroidRuntime: Shutting down VM
+12-03 03:59:51.611  4066  4647 W GooglePlayServicesUtil: Google Play services out of date for kg.lololo.uberikota.  Requires 254730000 but found 202414023
+12-03 03:59:52.020  4066  4643 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/mads/gma?submodel=Android%20SDK%20built%20for%20x86_64&adid_p=0&format=360x56_as&omid_v=a.1.5.2-google_20241009&client_purpose_one=false&dv=21400&ev=25.4.0&gl=US&hl=en&js=afma-sdk-a-v262180000.262180000.0&lv=262180000&ms=CoACclKPLX6SFykG2BgaXMGn1cU-l--CWnlNtsP6ax234NM17EAXSZE5OaGK8syqtx2kzAbclr0mCjGHpo_mAb5rFro1t_Wpg5TQ9_qP6P5vmAG1qn4XrcwVDcllS1iGx0qTECOY4C4NDqRIU6fQAtOf5tlcdhEEseNiVlR96ijKj-8fuXWS-dniolEiMFzYnXLN1qZV0LA1GY6cqwXYTyeHvbtLgGsiKj6mnCdWk0htjbeQ0rX91hazykTc3kxMjg_1tn7fJnui7f9M1ADUNXuFlAvYgFuraBvqNalZqtjrTryUcyfbK1w3yDa5i1_qSg4zhH3nRKPuN6BjlgisACy2UAqAAuS3Ic3eg154qilF-FiLyAGGWYDtIjImRZyOq9o4mWSO2Pa1UlEYfDiCJdNcCctAarz7qAxJzeuruOwJM9VdKGgcrh_MdrvhB4n7qVsqeHcco75z8erG8XuPj6fUABoPP5o6EUJeBKUzhCVJmX3PqWeKowfM20tLqbieQup9dqM-CXh6frn_jdO3nKPi3JKNcofcD_XEHFPQ7GTJnN2d0IYZjVBg28HzHWBNQmmN9VZa3KWWATat-lAr-beufzR9-hP_K7-akH7MQRUAzJbaCXuewxvr4ZtQQmsLAG9pcZ9TCWTSiPTpe6qyX3Hbn0uasw9KH3YuGRRFiBKypblv-58SEHSgDtSLqI8D4GCJDDN_fxA&lft=0&vnm=1.1.7&ibrr=1&plbs=0&plcs=0&risd=1&u_sd=3&request_id=1875745607&rafmt=102&target_api=36&carrier=310260&seq_num=4&eid=318484910&guci=0.0.0.0.0.0.0.0&adtest=on&sdk_apis=7%2C8&omid_p=Google%2Fafma-sdk-a-v262180000.262180000.0&u_w=360&u_h=592&msid=kg.lololo.uberikota&an=10.android.kg.lololo.uberikota&u_audio=4&net=ed&u_so=p&loeid=44766145%2C318502621&preqs_in_session=3&preqs=3&time_in_session=92620&pcc=0&dload=4852&output=html&region=mobile_app&u_tz=0&client=ca-app-pub-2661743786807698&slotname=3202513174&gsb=4g&lite=0&app_wp_code=ca-app-pub-2661743786807698&app_code=6339491603&stbg=1&bisch=true&blev=1&canm=true&mv=1801.com.android.vending&heap_free=133624&heap_max=536870912&heap_total=18381496&wv_count=6&avail_mem_tier=0&avail_proc_tier=0&rdps=5750&caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eo_idl=36&eo_id_tsl=10&is_lat=false&blob=ABPQqLEA2d_3lSEZucUMh4G2Jrwk0s1fzNfYebllh3tP8QGcMm92Bmw27xLMV74irvmMn-0Q4fBSU7zsvAVTIzm25gCz0UtP4i4-xchJkoX71priRhfGbzwsp_Cgt9BHwGsJAu0laW2qvhuXw6H2MFm3OYKoKJN2ZfaCz2po1oYEV1rQVwByWg_b9WbuSWtvRffrP0ixEPjdN0GdWuue6VtLUVdsCH4DSUzfqTAk4QJ0QStmjNjswu1jH1bxN4Xywd6U9waYjSEP-CczCR5SASCpwcaKaAq-gHLoquym6CjMtGpk-X98eVZoUSHLyw&jsv=sdk_20190107_RC02-production-sdk_20261117_RC00#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_xSeconds&eid=318484910&format=360x56_as&heap_free=133624&heap_max=536870912&heap_total=18381496&js=afma-sdk-a-v262180000.262180000.0&msid=kg.lololo.uberikota&preqs=3&seq_num=4&target_api=36'
+12-03 03:59:53.349  4655  4655 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:53.350  4655  4655 D AndroidRuntime: CheckJNI is OFF
+12-03 03:59:53.382  4655  4655 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 03:59:53.615  4066  4066 V Capacitor/AppPlugin: Notifying listeners for event backButton
+12-03 03:59:53.618  4655  4655 D AndroidRuntime: Shutting down VM
+12-03 03:59:54.757  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"canGoBack":false}
+12-03 03:59:56.041  4666  4666 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 03:59:56.042  4666  4666 D AndroidRuntime: CheckJNI is OFF
+12-03 03:59:56.144  4666  4666 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 03:59:56.433  4066  4262 I CapacitorCookies: Getting cookies at: 'https://pagead2.googlesyndication.com/pagead/interaction/?ai=CIUIfOOkQa_PkIb2SpccPm57M2QkA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEJqAMByAOKBJgECKoEtQJP0OiIbQZ-1kFrYDmSeTE11OGYr2FeK45wrAUI0uTx_0PWZa1OidZzYifpDFnfMu8jeDbovE651dQeyLPwbz8GvhIyB52gfELFRsbREoBrfL2YEFWX5MY7A3vINpw4CMVkKkDWB4vtraVeIbNBi82synZJZFgCWz2TFx0hZqs4pJlIzuL1wIVzAz6H8iN6fwQeTqII1zk2riNxS5pN5XwMyqMXBcooph7aF-02ezoRGhfFyVZtaaHWddMel-2eGaEhURiWLPn-A_UQDCnpgIjzOcnHrQa_bRueePd1Y9YbWJ9Yg6uQrhzcFz1sqp-5FsJt3fn84X3HttI5Xf4dq04EPXAD_tzjfE6V_YnnCIjEYZ0e0WvcFg3HcauJP_YUJGeGDUgHPQkYbZPD2k-X_kj2Jaenb53ABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAenzLECqAfx9LECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwDyBwUQyv_-IqAIihawCALSCDcIkeGAUBABGN8DMgmri4CAgICAqgE6EIBAgMCAgICAqIACqIOAmAFIvf3BOlj7xazVrLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwik5azVrLaYAxU9SekCHRsPM5uIDgS4E-QD2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAKP9-kUESCjMyMDI1MTMxNzQYAbIYCRIC4k4YLiIBANAYAcIZAggB&sigh=xHQ48uadm60&label=admob_mediation_request_fill_result&mediation_fill_status=-3.0.3020.-3&ttr=3025&smc_index=0'
+12-03 03:59:56.434  4066  4066 V Capacitor/AdMob: Notifying listeners for event bannerAdSizeChanged
+12-03 03:59:56.436  4066  4066 V Capacitor/AdMob: Notifying listeners for event bannerAdLoaded
+12-03 03:59:56.436  4066  4066 D Capacitor/AdMob: No listeners found for event bannerAdLoaded
+12-03 03:59:56.451  4066  4066 V Capacitor/AdMob: Notifying listeners for event bannerAdImpression
+12-03 03:59:56.451  4066  4066 D Capacitor/AdMob: No listeners found for event bannerAdImpression
+12-03 03:59:56.704  4066  4265 I CapacitorCookies: Getting cookies at: 'https://googleads.g.doubleclick.net/pagead/adview?ai=CIUIfOOkQa_PkIb2SpccPm57M2QkA3eHByacWoab489AdEAEggaHIsAFguwaIAQGgAarC0ZM-yAEJqAMByAOKBJgECKoEtQJP0OiIbQZ-1kFrYDmSeTE11OGYr2FeK45wrAUI0uTx_0PWZa1OidZzYifpDFnfMu8jeDbovE651dQeyLPwbz8GvhIyB52gfELFRsbREoBrfL2YEFWX5MY7A3vINpw4CMVkKkDWB4vtraVeIbNBi82synZJZFgCWz2TFx0hZqs4pJlIzuL1wIVzAz6H8iN6fwQeTqII1zk2riNxS5pN5XwMyqMXBcooph7aF-02ezoRGhfFyVZtaaHWddMel-2eGaEhURiWLPn-A_UQDCnpgIjzOcnHrQa_bRueePd1Y9YbWJ9Yg6uQrhzcFz1sqp-5FsJt3fn84X3HttI5Xf4dq04EPXAD_tzjfE6V_YnnCIjEYZ0e0WvcFg3HcauJP_YUJGeGDUgHPQkYbZPD2k-X_kj2Jaenb53ABNSiqcGEBogF8LH2nFugBi7YBgKAB6r6ofMYmAcBqAeo67ECqAenzLECqAfx9LECqAeo7bECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAevvrECqAef4bECqAem67ECqAfVyRuoB9m2sQKoB_fCsQLYBwDyBwUQyv_-IqAIihawCALSCDcIkeGAUBABGN8DMgmri4CAgICAqgE6EIBAgMCAgICAqIACqIOAmAFIvf3BOlj7xazVrLaYA2ABgAoCyAsBogwIKgYKBPbysQKqDQJHQuoNEwik5azVrLaYAxU9SekCHRsPM5uIDgS4E-QD2BMMghQiGiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YdAVAcoWAgoA-BYBgBcBshdOChoIARIUcHViLTI2NjE3NDM3ODY4MDc2OTgYABgBKgozMjAyNTEzMTc0MiBtb2JpbGVhcHA6OjIta2cubG9sb2xvLnViZXJpa290YVAGuhcCOAGqGBcJAAAAKP9-kUESCjMyMDI1MTMxNzQYAbIYCRIC4k4YLiIBANAYAcIZAggB&sigh=BVK_ib6MzQw&cmd=ChtjYS1hcHAtcHViLTI2NjE3NDM3ODY4MDc2OTgQ5AMYAQ&uach_m=%5BUACH%5D&plcmtid=&template_id=484&is=@gw_is@&fis=@gw_fis@&sfis=@gw_sfis@&ms=CoACWVsEb6cazXeDg1f3EX2u-KOkYgVO2VBd5nmdNI1k3VoFt2NLJewBhtVByEyfaceeO2eZ6Smz_-rcQWdAnp7GSPitYOkTU7_aVhGrDoFY-P47DcEq6ktEqjW56DQBg385xkVwl0rCc65DNpT7JvFOijQ0wVpIPrpgRFJ9VKlwEPa2Lhu1WDKbEQEjcFSlrrRkgDSOnKyxQa1kqlNmcydso5_zrP7oMvAU7zlcFWpWOeBpjvF8A6CHlndt9hN8aL3iWeS5BSrmTgfqRoUoIdxI9DiQjn8xddKk1xaYYnoEFS-snohyjae6STivVrUKf_Ib6cxSLiDqufXrWGaeom93SAqAAg4oDyboZdDjJoEDtgXDMbyj21piLybdhe19KbMhYaGqXiQZz3CxSKszH6HOE4UTMpbeixaSQXYryJsm_deTSz56MCjnSfOUYLIZdYTjGD903Orh72U0Q_Uwye0gH1N7VFnkMYXjVkkpX1qOVY5S3YaztkjAWz8h3CPEyl6rkFwNquKbiD7ALveI9hlflVbLPMLoBKwMhH0OVDU6CwI0ZGc4BG-bB_TBUOicdioAI0dptc_KP44wmoBXl-woBLll61TqCHQNGIAYSHrasjeycYFccBj9RdCch4_x7rv1teWfEwY40Tw-lucSFIZg7GVuHEOoBGWAiYNxkYvsJsoM4lISEMnII64B_Z3mNtmQrCT97us'
+12-03 03:59:56.816  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"width":360,"height":56}
+12-03 04:00:01.459  4666  4666 D AndroidRuntime: Shutting down VM
+12-03 04:00:01.745  4686  4686 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:01.747  4686  4686 D AndroidRuntime: CheckJNI is OFF
+12-03 04:00:01.811  4686  4686 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:00:01.977  4686  4686 D AndroidRuntime: Shutting down VM
+12-03 04:00:02.171  4066  4142 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 118053953, pluginId: AdMob, methodName: hideBanner
+12-03 04:00:02.171  4066  4142 V Capacitor: callback: 118053953, pluginId: AdMob, methodName: hideBanner, methodData: {}
+12-03 04:00:02.293  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 352 - Msg: [object Object]
+12-03 04:00:02.450  4066  4066 V Capacitor/AdMob: Notifying listeners for event bannerAdSizeChanged
+12-03 04:00:02.652  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"width":0,"height":0}
+12-03 04:00:02.652  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: undefined
+12-03 04:00:05.297  4696  4696 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:05.300  4696  4696 D AndroidRuntime: CheckJNI is OFF
+12-03 04:00:05.377  4696  4696 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:09.976  4696  4696 D AndroidRuntime: Shutting down VM
+12-03 04:00:12.261  4712  4712 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:12.264  4712  4712 D AndroidRuntime: CheckJNI is OFF
+12-03 04:00:12.356  4712  4712 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:16.819  4712  4712 D AndroidRuntime: Shutting down VM
+12-03 04:00:19.074  4725  4725 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:19.075  4725  4725 D AndroidRuntime: CheckJNI is OFF
+12-03 04:00:19.171  4725  4725 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:23.392  4725  4725 D AndroidRuntime: Shutting down VM
+12-03 04:00:25.664  4744  4744 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:25.666  4744  4744 D AndroidRuntime: CheckJNI is OFF
+12-03 04:00:25.719  4744  4744 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:29.838  4744  4744 D AndroidRuntime: Shutting down VM
+12-03 04:00:32.085  4758  4758 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:32.088  4758  4758 D AndroidRuntime: CheckJNI is OFF
+12-03 04:00:32.166  4758  4758 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:36.358  4758  4758 D AndroidRuntime: Shutting down VM
+12-03 04:00:38.598  4771  4771 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:38.599  4771  4771 D AndroidRuntime: CheckJNI is OFF
+12-03 04:00:38.675  4771  4771 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:42.816  4771  4771 D AndroidRuntime: Shutting down VM
+12-03 04:00:47.100  4785  4785 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:47.101  4785  4785 D AndroidRuntime: CheckJNI is OFF
+12-03 04:00:47.192  4785  4785 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:00:51.429  4785  4785 D AndroidRuntime: Shutting down VM
+12-03 04:00:51.655  4799  4799 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:51.656  4799  4799 D AndroidRuntime: CheckJNI is OFF
+12-03 04:00:51.719  4799  4799 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:00:51.939  4799  4799 D AndroidRuntime: Shutting down VM
+12-03 04:00:55.597  4814  4814 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:55.598  4814  4814 D AndroidRuntime: CheckJNI is OFF
+12-03 04:00:55.650  4814  4814 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:00:55.931  4066  4066 V Capacitor/AppPlugin: Notifying listeners for event backButton
+12-03 04:00:55.932  4814  4814 D AndroidRuntime: Shutting down VM
+12-03 04:00:56.183  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"canGoBack":false}
+12-03 04:00:58.200  4824  4824 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:00:58.201  4824  4824 D AndroidRuntime: CheckJNI is OFF
+12-03 04:00:58.279  4824  4824 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:02.817  4824  4824 D AndroidRuntime: Shutting down VM
+12-03 04:01:03.056  4852  4852 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:03.057  4852  4852 D AndroidRuntime: CheckJNI is OFF
+12-03 04:01:03.131  4852  4852 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:01:03.326  4852  4852 D AndroidRuntime: Shutting down VM
+12-03 04:01:07.093  4868  4868 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:07.095  4868  4868 D AndroidRuntime: CheckJNI is OFF
+12-03 04:01:07.162  4868  4868 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:01:07.413  4066  4066 V Capacitor/AppPlugin: Notifying listeners for event backButton
+12-03 04:01:07.414  4868  4868 D AndroidRuntime: Shutting down VM
+12-03 04:01:07.685  4066  4066 I Capacitor/Console: File: https://localhost/ - Line 336 - Msg: {"canGoBack":false}
+12-03 04:01:09.742  4878  4878 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:09.744  4878  4878 D AndroidRuntime: CheckJNI is OFF
+12-03 04:01:09.814  4878  4878 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 04:01:14.236  4878  4878 D AndroidRuntime: Shutting down VM
+12-03 04:01:14.493  4898  4898 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 04:01:14.494  4898  4898 D AndroidRuntime: CheckJNI is OFF
+12-03 04:01:14.565  4898  4898 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-03 04:01:14.746  4898  4898 D AndroidRuntime: Shutting down VM
